@@ -54,6 +54,7 @@ var strDictEmitted atomic.Int64
 // back to per-value WriteString. Encode-side scratch is reused across
 // columns to avoid per-column allocation.
 func (e *Encoder) tryWriteStringColumnDict(strs []string) bool {
+	e.strColCardKnown = false
 	n := len(strs)
 	if n < qpackStrDictMinElems {
 		return false
@@ -115,10 +116,16 @@ func (e *Encoder) tryWriteStringColumnDict(strs []string) bool {
 		idx = append(idx, uint64(id))
 		// High-cardinality bail: after the sample, if the column is mostly
 		// distinct it will not dict-compress — stop before scanning the rest.
-		if i+1 == qpackStrDictSampleN && len(table)*100 > qpackStrDictSampleN*qpackStrDictSampleMaxPct {
-			e.state.colDictTable = table
-			e.state.colScratchU64 = idx
-			return false
+		if i+1 == qpackStrDictSampleN {
+			// The same distinct count over the same rows dictSampleHighCard
+			// computes — keep it for the codecs that would ask again.
+			high := len(table)*100 > qpackStrDictSampleN*qpackStrDictSampleMaxPct
+			e.strColCardKnown, e.strColHighCard = true, high
+			if high {
+				e.state.colDictTable = table
+				e.state.colScratchU64 = idx
+				return false
+			}
 		}
 	}
 	e.state.colDictTable = table
