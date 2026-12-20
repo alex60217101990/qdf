@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/alex60217101990/qdf v0.0.0
-	github.com/google/flatbuffers v25.12.19+incompatible
+	github.com/google/flatbuffers v26.12.11+incompatible
 	github.com/vmihailenco/msgpack/v5 v5.4.1
 	google.golang.org/protobuf v1.36.12
 )
