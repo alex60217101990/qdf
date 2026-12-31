@@ -98,7 +98,7 @@ func TestFrontCodedDictFires(t *testing.T) {
 	}
 	prev := ""
 	for _, s := range sorted {
-		p := commonPrefixLen(prev, s)
+		p := frontDeltaCommonPrefix(prev, s)
 		fcTbl += uvarintLen(uint64(p)) + uvarintLen(uint64(len(s)-p)) + (len(s) - p)
 		prev = s
 	}

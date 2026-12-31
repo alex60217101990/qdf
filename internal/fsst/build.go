@@ -1,6 +1,9 @@
 package fsst
 
-import "slices"
+import (
+	"encoding/binary"
+	"slices"
+)
 
 const (
 	buildRounds = 3 // refinement iterations
@@ -30,6 +33,22 @@ func packKey(b []byte) symKey {
 		lo |= uint64(b[i]) << (8 * i)
 	}
 	return symKey{lo, uint8(len(b))}
+}
+
+// keyMask[n] keeps the low n bytes of a little-endian word: the bytes packKey
+// would OR in one at a time.
+var keyMask = [maxSymLen + 1]uint64{
+	0, 0xff, 0xffff, 0xffffff, 0xffffffff,
+	0xffffffffff, 0xffffffffffff, 0xffffffffffffff, 0xffffffffffffffff,
+}
+
+// packKeyAt is packKey(s[start:start+n]), read as one masked word when eight
+// bytes remain.
+func packKeyAt(s []byte, start, n int) symKey {
+	if start+8 <= len(s) {
+		return symKey{binary.LittleEndian.Uint64(s[start:]) & keyMask[n], uint8(n)}
+	}
+	return packKey(s[start : start+n])
 }
 
 // counter is a flat open-addressed frequency table for symKeys. It replaces a
@@ -230,9 +249,9 @@ func tokenizeCount(t *SymbolTable, s []byte, c *counter, empty bool) {
 				n = m
 			}
 		}
-		c.add(packKey(s[i : i+n]))
+		c.add(packKeyAt(s, i, n))
 		if prevLen != 0 && prevLen+n <= maxSymLen {
-			c.add(packKey(s[prevStart : i+n])) // prev+cur, contiguous
+			c.add(packKeyAt(s, prevStart, prevLen+n)) // prev+cur, contiguous
 		}
 		prevStart, prevLen = i, n
 		i += n
