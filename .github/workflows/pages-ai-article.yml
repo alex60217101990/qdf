@@ -36,6 +36,8 @@ jobs:
       contents: write # push the rendered article to the gh-pages branch
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - name: stage AI article into ./public
         run: |

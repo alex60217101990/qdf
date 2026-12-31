@@ -24,6 +24,8 @@ jobs:
         target: [FuzzDecoder_NeverPanics, FuzzRoundTrip_StringSlice]
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         with:
@@ -70,11 +72,11 @@ jobs:
           code=$?
           echo "$out"
           [ $code -eq 0 ] && exit 0
-          if echo "$out" | grep -q 'Failing input written to'; then
+          if grep -q 'Failing input written to' <<<"$out"; then
             echo "::error::${{ matrix.target }}: reproducer written — real fuzz finding"
             exit 1
           fi
-          if echo "$out" | grep -q 'context deadline exceeded'; then
+          if grep -q 'context deadline exceeded' <<<"$out"; then
             echo "::warning::${{ matrix.target }}: fuzztime-boundary flake (golang/go#51484), no reproducer written — tolerated"
             exit 0
           fi

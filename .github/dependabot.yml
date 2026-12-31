@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # A release has to be a week old before Dependabot proposes it: most
+    # malicious package versions are caught and pulled within days.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     groups:
       go-deps:
@@ -14,28 +18,48 @@ updates:
     directory: "/bench"
     schedule:
       interval: "weekly"
+    # A release has to be a week old before Dependabot proposes it: most
+    # malicious package versions are caught and pulled within days.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
 
   - package-ecosystem: "gomod"
     directory: "/cmd/qdfgen"
     schedule:
       interval: "weekly"
+    # A release has to be a week old before Dependabot proposes it: most
+    # malicious package versions are caught and pulled within days.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
 
   - package-ecosystem: "gomod"
     directory: "/cmd/qdf-bench"
     schedule:
       interval: "weekly"
+    # A release has to be a week old before Dependabot proposes it: most
+    # malicious package versions are caught and pulled within days.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
 
   - package-ecosystem: "gomod"
     directory: "/internal/codegen_test"
     schedule:
       interval: "weekly"
+    # A release has to be a week old before Dependabot proposes it: most
+    # malicious package versions are caught and pulled within days.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
 
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "monthly"
+    # A release has to be a week old before Dependabot proposes it: most
+    # malicious package versions are caught and pulled within days.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
