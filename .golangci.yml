@@ -186,7 +186,10 @@ linters:
       #
       # It stays enabled so a future enum without these properties is still
       # covered.
-      ignore-enum-types: "colKind|qpackCodec|reflect\\.Kind"
+      ignore-types:
+        - colKind
+        - qpackCodec
+        - reflect\.Kind
 
     gocritic:
       disable-all: true
