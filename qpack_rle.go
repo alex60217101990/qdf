@@ -22,9 +22,12 @@ func (e *Encoder) writePackedRLEUint64Slice(s []uint64) {
 	// 1M-element constant run would reserve ~20MB for ~22 bytes). One extra scan
 	// (cheap next to the encode) sizes the reservation to 20 bytes per run.
 	runs := 0
-	for i := range n {
-		if i == 0 || s[i] != s[i-1] {
-			runs++
+	if n > 0 {
+		runs = 1
+		for i := 1; i < n; i++ {
+			if s[i] != s[i-1] {
+				runs++
+			}
 		}
 	}
 	out := slices.Grow(e.buf, 2+10+20*runs)
@@ -64,9 +67,12 @@ func (e *Encoder) writePackedRLEInt64Slice(s []int64) {
 	n := len(s)
 	// Pre-grow by run count, not n (see writePackedRLEUint64Slice).
 	runs := 0
-	for i := range n {
-		if i == 0 || s[i] != s[i-1] {
-			runs++
+	if n > 0 {
+		runs = 1
+		for i := 1; i < n; i++ {
+			if s[i] != s[i-1] {
+				runs++
+			}
 		}
 	}
 	out := slices.Grow(e.buf, 2+10+20*runs)
