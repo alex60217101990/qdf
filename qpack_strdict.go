@@ -100,8 +100,10 @@ func (e *Encoder) tryWriteStringColumnDict(strs []string) bool {
 				table = append(table, s)
 				if len(table) == 1 {
 					gp = len(s)
-				} else {
-					gp = commonPrefixLen(table[0][:gp], s)
+				} else if gp >= 2 {
+					// gp only shrinks, and below 2 front-coding is off for good,
+					// so there is nothing left to measure.
+					gp = frontDeltaCommonPrefix(table[0][:gp], s)
 				}
 				break
 			}
@@ -174,7 +176,7 @@ func (e *Encoder) tryWriteStringColumnDict(strs []string) bool {
 		fcTbl, prevS := 0, ""
 		for k := range d {
 			s := table[order[k]]
-			pfx := commonPrefixLen(prevS, s)
+			pfx := frontDeltaCommonPrefix(prevS, s)
 			fcTbl += uvarintLen(uint64(pfx)) + uvarintLen(uint64(len(s)-pfx)) + (len(s) - pfx)
 			inv[order[k]] = uint16(k)
 			prevS = s
@@ -186,7 +188,7 @@ func (e *Encoder) tryWriteStringColumnDict(strs []string) bool {
 			prevS = ""
 			for k := range d {
 				s := table[order[k]]
-				pfx := commonPrefixLen(prevS, s)
+				pfx := frontDeltaCommonPrefix(prevS, s)
 				out = appendUvarint(out, uint64(pfx))
 				out = appendUvarint(out, uint64(len(s)-pfx))
 				out = append(out, s[pfx:]...)
@@ -309,20 +311,15 @@ func dictSampleHighCard(strs []string) bool {
 			seen[distinct] = s
 			keys[distinct] = k
 			distinct++
+			// The count only grows, so once past the bar the answer is in.
+			if distinct*100 > sampleN*qpackStrDictSampleMaxPct {
+				return true
+			}
+		} else if (distinct+sampleN-i-1)*100 <= sampleN*qpackStrDictSampleMaxPct {
+			return false // even every remaining row fresh would not reach it
 		}
 	}
 	return distinct*100 > sampleN*qpackStrDictSampleMaxPct
-}
-
-// commonPrefixLen returns the length of the longest byte prefix shared by a and
-// b. Used by the front-coded string-dictionary codec.
-func commonPrefixLen(a, b string) int {
-	n := min(len(a), len(b))
-	i := 0
-	for i < n && a[i] == b[i] {
-		i++
-	}
-	return i
 }
 
 // readStringColumn decodes a string column of n values written by
