@@ -38,9 +38,9 @@ jobs:
           - module: codegen_test
             working-directory: internal/codegen_test
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6
+      - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v6
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
           cache: true
@@ -52,7 +52,7 @@ jobs:
             internal/codegen_test/go.sum
 
       - name: install govulncheck
-        run: go install golang.org/x/vuln/cmd/govulncheck@latest
+        run: go install golang.org/x/vuln/cmd/govulncheck@v1.11.0
 
       - name: scan ${{ matrix.module }}
         working-directory: ${{ matrix.working-directory }}
