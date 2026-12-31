@@ -418,7 +418,7 @@ There's no partial mode.
 
 **What happens if the wire has a column `T` doesn't declare?** Same as a
 normal decode: schema evolution is supported. An unmatched wire column is
-skipped (seeked past when `colIndex` is on, fully decoded-and-discarded
+skipped (jumped past when `colIndex` is on, fully decoded-and-discarded
 otherwise) and a plan field absent from the wire keeps its Go zero value —
 the `rowsBuf` backing is zeroed on every reuse specifically so this holds
 even when the slab is recycled from a previous, differently-shaped decode.

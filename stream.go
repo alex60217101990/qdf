@@ -378,7 +378,7 @@ func (s *StreamDecoder) readFrameLen() (int, error) {
 // other case a stream that ends before need bytes returns ErrShortBuffer.
 func (s *StreamDecoder) fill(need int, boundary bool) error {
 	for len(s.dec.buf)-s.dec.i < need {
-		if cap(*s.buf)-len(s.dec.buf) == 0 {
+		if cap(*s.buf) == len(s.dec.buf) {
 			// Grow geometrically. We deliberately do NOT pre-size to s.dec.i+need:
 			// readFrameLen accepts any frame length below maxStreamMsg (~2 GiB), so
 			// a hostile ~5-byte length prefix could otherwise force a ~2 GiB
@@ -404,7 +404,7 @@ func (s *StreamDecoder) fill(need int, boundary bool) error {
 				continue // no progress but no error: retry
 			}
 			if errors.Is(rerr, io.EOF) {
-				if boundary && len(s.dec.buf)-s.dec.i == 0 {
+				if boundary && len(s.dec.buf) == s.dec.i {
 					return io.EOF // clean end of stream at a message boundary
 				}
 				return ErrShortBuffer // truncated mid-message
