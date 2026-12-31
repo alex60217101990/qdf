@@ -211,7 +211,7 @@ func batchPlanOf(t reflect.Type) (*batchPlan, error) {
 // qdf/json tag rules as appendStructFields (reflect_desc.go): qdf:"-" or
 // json:"-" (first comma segment) skips the field; qdf:"name" or json:"name"
 // names it; otherwise the Go field name is used.
-func wireFieldKey(sf reflect.StructField) (string, bool) {
+func wireFieldKey(sf *reflect.StructField) (string, bool) {
 	if tag, ok := sf.Tag.Lookup("qdf"); ok {
 		if tag == "-" {
 			return "", true
@@ -262,7 +262,7 @@ func appendBatchFields(p *batchPlan, t reflect.Type, base uintptr, path string) 
 			sf.Type != timeType &&
 			!reflect.PointerTo(sf.Type).Implements(reflect.TypeFor[Marshaler]()) &&
 			!reflect.PointerTo(sf.Type).Implements(reflect.TypeFor[Unmarshaler]()) {
-			if _, skip := wireFieldKey(sf); skip {
+			if _, skip := wireFieldKey(&sf); skip {
 				continue
 			}
 			if err := appendBatchFields(p, sf.Type, base+sf.Offset, path); err != nil {
@@ -273,7 +273,7 @@ func appendBatchFields(p *batchPlan, t reflect.Type, base uintptr, path string) 
 		if !sf.IsExported() {
 			continue
 		}
-		key, skip := wireFieldKey(sf)
+		key, skip := wireFieldKey(&sf)
 		if skip {
 			continue
 		}

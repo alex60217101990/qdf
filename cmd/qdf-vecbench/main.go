@@ -756,7 +756,8 @@ func runPerfComparison(corpus [][]float64, dim int) {
 		bestErr := math.Inf(1)
 		for _, eps := range []float64{0.05, 0.07, 0.09, 0.12, 0.15} {
 			cand := vecquant.Budget{Kind: vecquant.KindRelError, Val: eps}
-			r := avgRelError(corpus, vecquant.EncodeWith(corpus, cand, &sc).Decode())
+			blk := vecquant.EncodeWith(corpus, cand, &sc)
+			r := avgRelError(corpus, blk.Decode())
 			if e := math.Abs(r - target); e < bestErr {
 				bestErr, qb = e, cand
 			}
