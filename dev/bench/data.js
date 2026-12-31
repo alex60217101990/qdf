@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1794383190179,
+  "lastUpdate": 1798705553681,
   "repoUrl": "https://github.com/alex60217101990/qdf",
   "entries": {
     "qdf Go Benchmarks": [
@@ -1528689,6 +1528689,13560 @@ window.BENCHMARK_DATA = {
             "value": 61,
             "unit": "allocs/op",
             "extra": "25599 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alex6021710@gmail.com",
+            "name": "alex60217101990",
+            "username": "alex60217101990"
+          },
+          "committer": {
+            "email": "33520849+alex60217101990@users.noreply.github.com",
+            "name": "alex60217101990",
+            "username": "alex60217101990"
+          },
+          "distinct": true,
+          "id": "5d2c0e26fdc906e4fdb8ac460f06eb6f0459ffd7",
+          "message": "fix(qdf): clear the findings golangci-lint v2.16.0 adds\n\ngosec G602 flagged s[i-1] in the RLE run counters. It was guarded by\ni == 0, but counting from 1 with the first run taken up front says the\nsame thing without a per-element branch.\n\nexhaustive renamed ignore-enum-types to ignore-types, which takes a list.",
+          "timestamp": "2026-12-31T10:05:46+02:00",
+          "tree_id": "337c9e0ccd4b70ae1cf870650213a2fee2a0f98e",
+          "url": "https://github.com/alex60217101990/qdf/commit/5d2c0e26fdc906e4fdb8ac460f06eb6f0459ffd7"
+        },
+        "date": 1798705544943,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkLEArenaOff",
+            "value": 619.6,
+            "unit": "ns/op\t     426 B/op\t       9 allocs/op",
+            "extra": "3807484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOff - ns/op",
+            "value": 619.6,
+            "unit": "ns/op",
+            "extra": "3807484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOff - B/op",
+            "value": 426,
+            "unit": "B/op",
+            "extra": "3807484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOff - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "3807484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOn",
+            "value": 563,
+            "unit": "ns/op\t     371 B/op\t       3 allocs/op",
+            "extra": "4424762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOn - ns/op",
+            "value": 563,
+            "unit": "ns/op",
+            "extra": "4424762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOn - B/op",
+            "value": 371,
+            "unit": "B/op",
+            "extra": "4424762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOn - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "4424762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOffPar",
+            "value": 335.1,
+            "unit": "ns/op\t     426 B/op\t       9 allocs/op",
+            "extra": "6989798 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOffPar - ns/op",
+            "value": 335.1,
+            "unit": "ns/op",
+            "extra": "6989798 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOffPar - B/op",
+            "value": 426,
+            "unit": "B/op",
+            "extra": "6989798 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOffPar - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "6989798 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOnPar",
+            "value": 306.3,
+            "unit": "ns/op\t     371 B/op\t       3 allocs/op",
+            "extra": "8037187 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOnPar - ns/op",
+            "value": 306.3,
+            "unit": "ns/op",
+            "extra": "8037187 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOnPar - B/op",
+            "value": 371,
+            "unit": "B/op",
+            "extra": "8037187 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLEArenaOnPar - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "8037187 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_Off",
+            "value": 229503,
+            "unit": "ns/op\t  224515 B/op\t    4856 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_Off - ns/op",
+            "value": 229503,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_Off - B/op",
+            "value": 224515,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_Off - allocs/op",
+            "value": 4856,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_On",
+            "value": 181122,
+            "unit": "ns/op\t  195669 B/op\t     605 allocs/op",
+            "extra": "13248 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_On - ns/op",
+            "value": 181122,
+            "unit": "ns/op",
+            "extra": "13248 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_On - B/op",
+            "value": 195669,
+            "unit": "B/op",
+            "extra": "13248 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_AD_On - allocs/op",
+            "value": 605,
+            "unit": "allocs/op",
+            "extra": "13248 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_Off",
+            "value": 48962,
+            "unit": "ns/op\t   64579 B/op\t     291 allocs/op",
+            "extra": "49270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_Off - ns/op",
+            "value": 48962,
+            "unit": "ns/op",
+            "extra": "49270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_Off - B/op",
+            "value": 64579,
+            "unit": "B/op",
+            "extra": "49270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_Off - allocs/op",
+            "value": 291,
+            "unit": "allocs/op",
+            "extra": "49270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_On",
+            "value": 47634,
+            "unit": "ns/op\t   63212 B/op\t     164 allocs/op",
+            "extra": "50616 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_On - ns/op",
+            "value": 47634,
+            "unit": "ns/op",
+            "extra": "50616 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_On - B/op",
+            "value": 63212,
+            "unit": "B/op",
+            "extra": "50616 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_IoT_On - allocs/op",
+            "value": 164,
+            "unit": "allocs/op",
+            "extra": "50616 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_Off",
+            "value": 62192,
+            "unit": "ns/op\t   56264 B/op\t    1003 allocs/op",
+            "extra": "38418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_Off - ns/op",
+            "value": 62192,
+            "unit": "ns/op",
+            "extra": "38418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_Off - B/op",
+            "value": 56264,
+            "unit": "B/op",
+            "extra": "38418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_Off - allocs/op",
+            "value": 1003,
+            "unit": "allocs/op",
+            "extra": "38418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_On",
+            "value": 56203,
+            "unit": "ns/op\t   50032 B/op\t     504 allocs/op",
+            "extra": "42621 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_On - ns/op",
+            "value": 56203,
+            "unit": "ns/op",
+            "extra": "42621 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_On - B/op",
+            "value": 50032,
+            "unit": "B/op",
+            "extra": "42621 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Event_On - allocs/op",
+            "value": 504,
+            "unit": "allocs/op",
+            "extra": "42621 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_Off",
+            "value": 51845,
+            "unit": "ns/op\t  107033 B/op\t      35 allocs/op",
+            "extra": "47174 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_Off - ns/op",
+            "value": 51845,
+            "unit": "ns/op",
+            "extra": "47174 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_Off - B/op",
+            "value": 107033,
+            "unit": "B/op",
+            "extra": "47174 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_Off - allocs/op",
+            "value": 35,
+            "unit": "allocs/op",
+            "extra": "47174 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_On",
+            "value": 50056,
+            "unit": "ns/op\t  106906 B/op\t      19 allocs/op",
+            "extra": "47820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_On - ns/op",
+            "value": 50056,
+            "unit": "ns/op",
+            "extra": "47820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_On - B/op",
+            "value": 106906,
+            "unit": "B/op",
+            "extra": "47820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaReal_Log_On - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "47820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_Off",
+            "value": 255340,
+            "unit": "ns/op\t  185059 B/op\t    3304 allocs/op",
+            "extra": "9106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_Off - ns/op",
+            "value": 255340,
+            "unit": "ns/op",
+            "extra": "9106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_Off - B/op",
+            "value": 185059,
+            "unit": "B/op",
+            "extra": "9106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_Off - allocs/op",
+            "value": 3304,
+            "unit": "allocs/op",
+            "extra": "9106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_On",
+            "value": 209493,
+            "unit": "ns/op\t  131017 B/op\t     608 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_On - ns/op",
+            "value": 209493,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_On - B/op",
+            "value": 131017,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_AD_On - allocs/op",
+            "value": 608,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_Off",
+            "value": 41063,
+            "unit": "ns/op\t  107043 B/op\t      35 allocs/op",
+            "extra": "57927 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_Off - ns/op",
+            "value": 41063,
+            "unit": "ns/op",
+            "extra": "57927 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_Off - B/op",
+            "value": 107043,
+            "unit": "B/op",
+            "extra": "57927 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_Off - allocs/op",
+            "value": 35,
+            "unit": "allocs/op",
+            "extra": "57927 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_On",
+            "value": 40881,
+            "unit": "ns/op\t  106911 B/op\t      19 allocs/op",
+            "extra": "59474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_On - ns/op",
+            "value": 40881,
+            "unit": "ns/op",
+            "extra": "59474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_On - B/op",
+            "value": 106911,
+            "unit": "B/op",
+            "extra": "59474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_Log_On - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "59474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_Off",
+            "value": 28321,
+            "unit": "ns/op\t   63920 B/op\t     188 allocs/op",
+            "extra": "79520 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_Off - ns/op",
+            "value": 28321,
+            "unit": "ns/op",
+            "extra": "79520 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_Off - B/op",
+            "value": 63920,
+            "unit": "B/op",
+            "extra": "79520 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_Off - allocs/op",
+            "value": 188,
+            "unit": "allocs/op",
+            "extra": "79520 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_On",
+            "value": 28099,
+            "unit": "ns/op\t   63801 B/op\t     175 allocs/op",
+            "extra": "85778 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_On - ns/op",
+            "value": 28099,
+            "unit": "ns/op",
+            "extra": "85778 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_On - B/op",
+            "value": 63801,
+            "unit": "B/op",
+            "extra": "85778 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkArenaDense_IoT_On - allocs/op",
+            "value": 175,
+            "unit": "allocs/op",
+            "extra": "85778 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json",
+            "value": 200.2,
+            "unit": "ns/op\t 124.85 MB/s\t      48 B/op\t       2 allocs/op",
+            "extra": "11987748 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json - ns/op",
+            "value": 200.2,
+            "unit": "ns/op",
+            "extra": "11987748 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json - MB/s",
+            "value": 124.85,
+            "unit": "MB/s",
+            "extra": "11987748 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json - B/op",
+            "value": 48,
+            "unit": "B/op",
+            "extra": "11987748 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "11987748 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json_marshal",
+            "value": 213,
+            "unit": "ns/op\t 112.70 MB/s\t      72 B/op\t       3 allocs/op",
+            "extra": "11247525 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json_marshal - ns/op",
+            "value": 213,
+            "unit": "ns/op",
+            "extra": "11247525 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json_marshal - MB/s",
+            "value": 112.7,
+            "unit": "MB/s",
+            "extra": "11247525 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json_marshal - B/op",
+            "value": 72,
+            "unit": "B/op",
+            "extra": "11247525 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/json_marshal - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "11247525 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/msgpack",
+            "value": 170.5,
+            "unit": "ns/op\t  93.82 MB/s\t     136 B/op\t       3 allocs/op",
+            "extra": "14099116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/msgpack - ns/op",
+            "value": 170.5,
+            "unit": "ns/op",
+            "extra": "14099116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/msgpack - MB/s",
+            "value": 93.82,
+            "unit": "MB/s",
+            "extra": "14099116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/msgpack - B/op",
+            "value": 136,
+            "unit": "B/op",
+            "extra": "14099116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/msgpack - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "14099116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_fast",
+            "value": 120.4,
+            "unit": "ns/op\t 182.77 MB/s\t      48 B/op\t       2 allocs/op",
+            "extra": "20023545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_fast - ns/op",
+            "value": 120.4,
+            "unit": "ns/op",
+            "extra": "20023545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_fast - MB/s",
+            "value": 182.77,
+            "unit": "MB/s",
+            "extra": "20023545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_fast - B/op",
+            "value": 48,
+            "unit": "B/op",
+            "extra": "20023545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "20023545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_dense",
+            "value": 217.3,
+            "unit": "ns/op\t 115.07 MB/s\t      56 B/op\t       2 allocs/op",
+            "extra": "11116716 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_dense - ns/op",
+            "value": 217.3,
+            "unit": "ns/op",
+            "extra": "11116716 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_dense - MB/s",
+            "value": 115.07,
+            "unit": "MB/s",
+            "extra": "11116716 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_dense - B/op",
+            "value": 56,
+            "unit": "B/op",
+            "extra": "11116716 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Tiny/Tiny/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "11116716 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json",
+            "value": 1056,
+            "unit": "ns/op\t 199.80 MB/s\t     384 B/op\t       2 allocs/op",
+            "extra": "2269126 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json - ns/op",
+            "value": 1056,
+            "unit": "ns/op",
+            "extra": "2269126 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json - MB/s",
+            "value": 199.8,
+            "unit": "MB/s",
+            "extra": "2269126 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json - B/op",
+            "value": 384,
+            "unit": "B/op",
+            "extra": "2269126 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2269126 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json_marshal",
+            "value": 1125,
+            "unit": "ns/op\t 186.62 MB/s\t     608 B/op\t       3 allocs/op",
+            "extra": "2125090 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json_marshal - ns/op",
+            "value": 1125,
+            "unit": "ns/op",
+            "extra": "2125090 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json_marshal - MB/s",
+            "value": 186.62,
+            "unit": "MB/s",
+            "extra": "2125090 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json_marshal - B/op",
+            "value": 608,
+            "unit": "B/op",
+            "extra": "2125090 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/json_marshal - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "2125090 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/msgpack",
+            "value": 782.3,
+            "unit": "ns/op\t 171.29 MB/s\t     688 B/op\t       5 allocs/op",
+            "extra": "3055784 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/msgpack - ns/op",
+            "value": 782.3,
+            "unit": "ns/op",
+            "extra": "3055784 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/msgpack - MB/s",
+            "value": 171.29,
+            "unit": "MB/s",
+            "extra": "3055784 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/msgpack - B/op",
+            "value": 688,
+            "unit": "B/op",
+            "extra": "3055784 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/msgpack - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "3055784 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_fast",
+            "value": 340.2,
+            "unit": "ns/op\t 387.95 MB/s\t     336 B/op\t       2 allocs/op",
+            "extra": "7060036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_fast - ns/op",
+            "value": 340.2,
+            "unit": "ns/op",
+            "extra": "7060036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_fast - MB/s",
+            "value": 387.95,
+            "unit": "MB/s",
+            "extra": "7060036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_fast - B/op",
+            "value": 336,
+            "unit": "B/op",
+            "extra": "7060036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "7060036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_dense",
+            "value": 500.5,
+            "unit": "ns/op\t 275.71 MB/s\t     336 B/op\t       2 allocs/op",
+            "extra": "4806079 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_dense - ns/op",
+            "value": 500.5,
+            "unit": "ns/op",
+            "extra": "4806079 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_dense - MB/s",
+            "value": 275.71,
+            "unit": "MB/s",
+            "extra": "4806079 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_dense - B/op",
+            "value": 336,
+            "unit": "B/op",
+            "extra": "4806079 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Flat/Flat/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "4806079 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json",
+            "value": 548.6,
+            "unit": "ns/op\t 189.58 MB/s\t     160 B/op\t       2 allocs/op",
+            "extra": "4361902 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json - ns/op",
+            "value": 548.6,
+            "unit": "ns/op",
+            "extra": "4361902 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json - MB/s",
+            "value": 189.58,
+            "unit": "MB/s",
+            "extra": "4361902 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json - B/op",
+            "value": 160,
+            "unit": "B/op",
+            "extra": "4361902 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "4361902 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json_marshal",
+            "value": 608,
+            "unit": "ns/op\t 169.41 MB/s\t     272 B/op\t       3 allocs/op",
+            "extra": "3944706 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json_marshal - ns/op",
+            "value": 608,
+            "unit": "ns/op",
+            "extra": "3944706 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json_marshal - MB/s",
+            "value": 169.41,
+            "unit": "MB/s",
+            "extra": "3944706 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json_marshal - B/op",
+            "value": 272,
+            "unit": "B/op",
+            "extra": "3944706 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/json_marshal - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3944706 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/msgpack",
+            "value": 545.7,
+            "unit": "ns/op\t 139.26 MB/s\t     320 B/op\t       4 allocs/op",
+            "extra": "4385067 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/msgpack - ns/op",
+            "value": 545.7,
+            "unit": "ns/op",
+            "extra": "4385067 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/msgpack - MB/s",
+            "value": 139.26,
+            "unit": "MB/s",
+            "extra": "4385067 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/msgpack - B/op",
+            "value": 320,
+            "unit": "B/op",
+            "extra": "4385067 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/msgpack - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "4385067 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_fast",
+            "value": 227.6,
+            "unit": "ns/op\t 377.90 MB/s\t     176 B/op\t       2 allocs/op",
+            "extra": "10511841 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_fast - ns/op",
+            "value": 227.6,
+            "unit": "ns/op",
+            "extra": "10511841 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_fast - MB/s",
+            "value": 377.9,
+            "unit": "MB/s",
+            "extra": "10511841 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_fast - B/op",
+            "value": 176,
+            "unit": "B/op",
+            "extra": "10511841 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "10511841 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_dense",
+            "value": 399.1,
+            "unit": "ns/op\t 240.55 MB/s\t     176 B/op\t       2 allocs/op",
+            "extra": "5947773 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_dense - ns/op",
+            "value": 399.1,
+            "unit": "ns/op",
+            "extra": "5947773 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_dense - MB/s",
+            "value": 240.55,
+            "unit": "MB/s",
+            "extra": "5947773 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_dense - B/op",
+            "value": 176,
+            "unit": "B/op",
+            "extra": "5947773 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Nested/Nested/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "5947773 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json",
+            "value": 1506,
+            "unit": "ns/op\t 159.39 MB/s\t       0 B/op\t       0 allocs/op",
+            "extra": "1596288 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json - ns/op",
+            "value": 1506,
+            "unit": "ns/op",
+            "extra": "1596288 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json - MB/s",
+            "value": 159.39,
+            "unit": "MB/s",
+            "extra": "1596288 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1596288 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1596288 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json_marshal",
+            "value": 1564,
+            "unit": "ns/op\t 152.80 MB/s\t     240 B/op\t       1 allocs/op",
+            "extra": "1534123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json_marshal - ns/op",
+            "value": 1564,
+            "unit": "ns/op",
+            "extra": "1534123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json_marshal - MB/s",
+            "value": 152.8,
+            "unit": "MB/s",
+            "extra": "1534123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json_marshal - B/op",
+            "value": 240,
+            "unit": "B/op",
+            "extra": "1534123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/json_marshal - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "1534123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/msgpack",
+            "value": 2170,
+            "unit": "ns/op\t  64.05 MB/s\t     752 B/op\t      20 allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/msgpack - ns/op",
+            "value": 2170,
+            "unit": "ns/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/msgpack - MB/s",
+            "value": 64.05,
+            "unit": "MB/s",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/msgpack - B/op",
+            "value": 752,
+            "unit": "B/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/msgpack - allocs/op",
+            "value": 20,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_fast",
+            "value": 549,
+            "unit": "ns/op\t 302.36 MB/s\t     176 B/op\t       1 allocs/op",
+            "extra": "4429936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_fast - ns/op",
+            "value": 549,
+            "unit": "ns/op",
+            "extra": "4429936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_fast - MB/s",
+            "value": 302.36,
+            "unit": "MB/s",
+            "extra": "4429936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_fast - B/op",
+            "value": 176,
+            "unit": "B/op",
+            "extra": "4429936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_fast - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "4429936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_dense",
+            "value": 522.1,
+            "unit": "ns/op\t 120.67 MB/s\t      64 B/op\t       1 allocs/op",
+            "extra": "4649832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_dense - ns/op",
+            "value": 522.1,
+            "unit": "ns/op",
+            "extra": "4649832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_dense - MB/s",
+            "value": 120.67,
+            "unit": "MB/s",
+            "extra": "4649832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_dense - B/op",
+            "value": 64,
+            "unit": "B/op",
+            "extra": "4649832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Deep16/Deep16/qdf_dense - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "4649832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json",
+            "value": 855570,
+            "unit": "ns/op\t 248.84 MB/s\t     442 B/op\t       2 allocs/op",
+            "extra": "2852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json - ns/op",
+            "value": 855570,
+            "unit": "ns/op",
+            "extra": "2852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json - MB/s",
+            "value": 248.84,
+            "unit": "MB/s",
+            "extra": "2852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json - B/op",
+            "value": 442,
+            "unit": "B/op",
+            "extra": "2852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json_marshal",
+            "value": 859439,
+            "unit": "ns/op\t 247.72 MB/s\t  213410 B/op\t       3 allocs/op",
+            "extra": "2696 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json_marshal - ns/op",
+            "value": 859439,
+            "unit": "ns/op",
+            "extra": "2696 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json_marshal - MB/s",
+            "value": 247.72,
+            "unit": "MB/s",
+            "extra": "2696 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json_marshal - B/op",
+            "value": 213410,
+            "unit": "B/op",
+            "extra": "2696 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/json_marshal - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "2696 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/msgpack",
+            "value": 609591,
+            "unit": "ns/op\t 222.49 MB/s\t  524389 B/op\t      15 allocs/op",
+            "extra": "3873 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/msgpack - ns/op",
+            "value": 609591,
+            "unit": "ns/op",
+            "extra": "3873 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/msgpack - MB/s",
+            "value": 222.49,
+            "unit": "MB/s",
+            "extra": "3873 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/msgpack - B/op",
+            "value": 524389,
+            "unit": "B/op",
+            "extra": "3873 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/msgpack - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "3873 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_fast",
+            "value": 199353,
+            "unit": "ns/op\t 645.25 MB/s\t  131159 B/op\t       2 allocs/op",
+            "extra": "12032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_fast - ns/op",
+            "value": 199353,
+            "unit": "ns/op",
+            "extra": "12032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_fast - MB/s",
+            "value": 645.25,
+            "unit": "MB/s",
+            "extra": "12032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_fast - B/op",
+            "value": 131159,
+            "unit": "B/op",
+            "extra": "12032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "12032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_dense",
+            "value": 233587,
+            "unit": "ns/op\t 126.62 MB/s\t   32928 B/op\t       2 allocs/op",
+            "extra": "9986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_dense - ns/op",
+            "value": 233587,
+            "unit": "ns/op",
+            "extra": "9986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_dense - MB/s",
+            "value": 126.62,
+            "unit": "MB/s",
+            "extra": "9986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_dense - B/op",
+            "value": 32928,
+            "unit": "B/op",
+            "extra": "9986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Wide_x1000/Wide1k/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "9986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json",
+            "value": 588830,
+            "unit": "ns/op\t 419.31 MB/s\t     405 B/op\t       2 allocs/op",
+            "extra": "4056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json - ns/op",
+            "value": 588830,
+            "unit": "ns/op",
+            "extra": "4056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json - MB/s",
+            "value": 419.31,
+            "unit": "MB/s",
+            "extra": "4056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json - B/op",
+            "value": 405,
+            "unit": "B/op",
+            "extra": "4056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "4056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json_marshal",
+            "value": 609599,
+            "unit": "ns/op\t 405.02 MB/s\t  254663 B/op\t       3 allocs/op",
+            "extra": "3814 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json_marshal - ns/op",
+            "value": 609599,
+            "unit": "ns/op",
+            "extra": "3814 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json_marshal - MB/s",
+            "value": 405.02,
+            "unit": "MB/s",
+            "extra": "3814 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json_marshal - B/op",
+            "value": 254663,
+            "unit": "B/op",
+            "extra": "3814 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/json_marshal - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3814 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/msgpack",
+            "value": 441508,
+            "unit": "ns/op\t 420.47 MB/s\t  548391 B/op\t    1015 allocs/op",
+            "extra": "5364 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/msgpack - ns/op",
+            "value": 441508,
+            "unit": "ns/op",
+            "extra": "5364 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/msgpack - MB/s",
+            "value": 420.47,
+            "unit": "MB/s",
+            "extra": "5364 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/msgpack - B/op",
+            "value": 548391,
+            "unit": "B/op",
+            "extra": "5364 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/msgpack - allocs/op",
+            "value": 1015,
+            "unit": "allocs/op",
+            "extra": "5364 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_fast",
+            "value": 150095,
+            "unit": "ns/op\t 317.36 MB/s\t   49308 B/op\t       2 allocs/op",
+            "extra": "15984 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_fast - ns/op",
+            "value": 150095,
+            "unit": "ns/op",
+            "extra": "15984 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_fast - MB/s",
+            "value": 317.36,
+            "unit": "MB/s",
+            "extra": "15984 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_fast - B/op",
+            "value": 49308,
+            "unit": "B/op",
+            "extra": "15984 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "15984 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_dense",
+            "value": 140766,
+            "unit": "ns/op\t 248.65 MB/s\t   41145 B/op\t       2 allocs/op",
+            "extra": "17047 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_dense - ns/op",
+            "value": 140766,
+            "unit": "ns/op",
+            "extra": "17047 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_dense - MB/s",
+            "value": 248.65,
+            "unit": "MB/s",
+            "extra": "17047 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_dense - B/op",
+            "value": 41145,
+            "unit": "B/op",
+            "extra": "17047 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k/LogBatch1k/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "17047 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/json",
+            "value": 263.6,
+            "unit": "ns/op\t  91.06 MB/s\t      24 B/op\t       1 allocs/op",
+            "extra": "9103336 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/json - ns/op",
+            "value": 263.6,
+            "unit": "ns/op",
+            "extra": "9103336 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/json - MB/s",
+            "value": 91.06,
+            "unit": "MB/s",
+            "extra": "9103336 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/json - B/op",
+            "value": 24,
+            "unit": "B/op",
+            "extra": "9103336 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/json - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "9103336 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/msgpack",
+            "value": 196.7,
+            "unit": "ns/op\t  81.35 MB/s\t      77 B/op\t       3 allocs/op",
+            "extra": "12125928 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/msgpack - ns/op",
+            "value": 196.7,
+            "unit": "ns/op",
+            "extra": "12125928 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/msgpack - MB/s",
+            "value": 81.35,
+            "unit": "MB/s",
+            "extra": "12125928 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/msgpack - B/op",
+            "value": 77,
+            "unit": "B/op",
+            "extra": "12125928 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/msgpack - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "12125928 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast",
+            "value": 102.2,
+            "unit": "ns/op\t 215.20 MB/s\t      29 B/op\t       2 allocs/op",
+            "extra": "23737711 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast - ns/op",
+            "value": 102.2,
+            "unit": "ns/op",
+            "extra": "23737711 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast - MB/s",
+            "value": 215.2,
+            "unit": "MB/s",
+            "extra": "23737711 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast - B/op",
+            "value": 29,
+            "unit": "B/op",
+            "extra": "23737711 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "23737711 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense",
+            "value": 210.3,
+            "unit": "ns/op\t 118.86 MB/s\t      61 B/op\t       3 allocs/op",
+            "extra": "11367660 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense - ns/op",
+            "value": 210.3,
+            "unit": "ns/op",
+            "extra": "11367660 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense - MB/s",
+            "value": 118.86,
+            "unit": "MB/s",
+            "extra": "11367660 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense - B/op",
+            "value": 61,
+            "unit": "B/op",
+            "extra": "11367660 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "11367660 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast_nocopy",
+            "value": 117.9,
+            "unit": "ns/op\t 186.57 MB/s\t      72 B/op\t       2 allocs/op",
+            "extra": "20438311 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast_nocopy - ns/op",
+            "value": 117.9,
+            "unit": "ns/op",
+            "extra": "20438311 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast_nocopy - MB/s",
+            "value": 186.57,
+            "unit": "MB/s",
+            "extra": "20438311 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast_nocopy - B/op",
+            "value": 72,
+            "unit": "B/op",
+            "extra": "20438311 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_fast_nocopy - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "20438311 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense_nocopy",
+            "value": 216.3,
+            "unit": "ns/op\t 115.60 MB/s\t     104 B/op\t       3 allocs/op",
+            "extra": "11119515 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense_nocopy - ns/op",
+            "value": 216.3,
+            "unit": "ns/op",
+            "extra": "11119515 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense_nocopy - MB/s",
+            "value": 115.6,
+            "unit": "MB/s",
+            "extra": "11119515 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense_nocopy - B/op",
+            "value": 104,
+            "unit": "B/op",
+            "extra": "11119515 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Tiny/Tiny/qdf_dense_nocopy - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "11119515 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/json",
+            "value": 1840,
+            "unit": "ns/op\t 114.13 MB/s\t     192 B/op\t       1 allocs/op",
+            "extra": "1304361 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/json - ns/op",
+            "value": 1840,
+            "unit": "ns/op",
+            "extra": "1304361 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/json - MB/s",
+            "value": 114.13,
+            "unit": "MB/s",
+            "extra": "1304361 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/json - B/op",
+            "value": 192,
+            "unit": "B/op",
+            "extra": "1304361 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/json - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "1304361 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/msgpack",
+            "value": 1201,
+            "unit": "ns/op\t 111.59 MB/s\t     272 B/op\t       7 allocs/op",
+            "extra": "2003818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/msgpack - ns/op",
+            "value": 1201,
+            "unit": "ns/op",
+            "extra": "2003818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/msgpack - MB/s",
+            "value": 111.59,
+            "unit": "MB/s",
+            "extra": "2003818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/msgpack - B/op",
+            "value": 272,
+            "unit": "B/op",
+            "extra": "2003818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/msgpack - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "2003818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast",
+            "value": 487.7,
+            "unit": "ns/op\t 270.65 MB/s\t     224 B/op\t       6 allocs/op",
+            "extra": "4915800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast - ns/op",
+            "value": 487.7,
+            "unit": "ns/op",
+            "extra": "4915800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast - MB/s",
+            "value": 270.65,
+            "unit": "MB/s",
+            "extra": "4915800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast - B/op",
+            "value": 224,
+            "unit": "B/op",
+            "extra": "4915800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "4915800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense",
+            "value": 921.5,
+            "unit": "ns/op\t 149.75 MB/s\t     544 B/op\t       7 allocs/op",
+            "extra": "2599788 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense - ns/op",
+            "value": 921.5,
+            "unit": "ns/op",
+            "extra": "2599788 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense - MB/s",
+            "value": 149.75,
+            "unit": "MB/s",
+            "extra": "2599788 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense - B/op",
+            "value": 544,
+            "unit": "B/op",
+            "extra": "2599788 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "2599788 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast_nocopy",
+            "value": 484.5,
+            "unit": "ns/op\t 272.47 MB/s\t     240 B/op\t       2 allocs/op",
+            "extra": "4912478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast_nocopy - ns/op",
+            "value": 484.5,
+            "unit": "ns/op",
+            "extra": "4912478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast_nocopy - MB/s",
+            "value": 272.47,
+            "unit": "MB/s",
+            "extra": "4912478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast_nocopy - B/op",
+            "value": 240,
+            "unit": "B/op",
+            "extra": "4912478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_fast_nocopy - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "4912478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense_nocopy",
+            "value": 882.5,
+            "unit": "ns/op\t 156.38 MB/s\t     560 B/op\t       3 allocs/op",
+            "extra": "2723792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense_nocopy - ns/op",
+            "value": 882.5,
+            "unit": "ns/op",
+            "extra": "2723792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense_nocopy - MB/s",
+            "value": 156.38,
+            "unit": "MB/s",
+            "extra": "2723792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense_nocopy - B/op",
+            "value": 560,
+            "unit": "B/op",
+            "extra": "2723792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Flat/Flat/qdf_dense_nocopy - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "2723792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/json",
+            "value": 894.5,
+            "unit": "ns/op\t 115.15 MB/s\t     112 B/op\t       5 allocs/op",
+            "extra": "2676259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/json - ns/op",
+            "value": 894.5,
+            "unit": "ns/op",
+            "extra": "2676259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/json - MB/s",
+            "value": 115.15,
+            "unit": "MB/s",
+            "extra": "2676259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/json - B/op",
+            "value": 112,
+            "unit": "B/op",
+            "extra": "2676259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/json - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "2676259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/msgpack",
+            "value": 713.4,
+            "unit": "ns/op\t 106.54 MB/s\t     160 B/op\t       6 allocs/op",
+            "extra": "3383439 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/msgpack - ns/op",
+            "value": 713.4,
+            "unit": "ns/op",
+            "extra": "3383439 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/msgpack - MB/s",
+            "value": 106.54,
+            "unit": "MB/s",
+            "extra": "3383439 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/msgpack - B/op",
+            "value": 160,
+            "unit": "B/op",
+            "extra": "3383439 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/msgpack - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "3383439 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast",
+            "value": 280.4,
+            "unit": "ns/op\t 306.71 MB/s\t     112 B/op\t       5 allocs/op",
+            "extra": "8453809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast - ns/op",
+            "value": 280.4,
+            "unit": "ns/op",
+            "extra": "8453809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast - MB/s",
+            "value": 306.71,
+            "unit": "MB/s",
+            "extra": "8453809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast - B/op",
+            "value": 112,
+            "unit": "B/op",
+            "extra": "8453809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "8453809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense",
+            "value": 582.2,
+            "unit": "ns/op\t 164.88 MB/s\t     256 B/op\t      10 allocs/op",
+            "extra": "4126666 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense - ns/op",
+            "value": 582.2,
+            "unit": "ns/op",
+            "extra": "4126666 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense - MB/s",
+            "value": 164.88,
+            "unit": "MB/s",
+            "extra": "4126666 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense - B/op",
+            "value": 256,
+            "unit": "B/op",
+            "extra": "4126666 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "4126666 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast_nocopy",
+            "value": 258.8,
+            "unit": "ns/op\t 332.32 MB/s\t     128 B/op\t       2 allocs/op",
+            "extra": "9229800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast_nocopy - ns/op",
+            "value": 258.8,
+            "unit": "ns/op",
+            "extra": "9229800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast_nocopy - MB/s",
+            "value": 332.32,
+            "unit": "MB/s",
+            "extra": "9229800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast_nocopy - B/op",
+            "value": 128,
+            "unit": "B/op",
+            "extra": "9229800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_fast_nocopy - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "9229800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense_nocopy",
+            "value": 567.3,
+            "unit": "ns/op\t 169.21 MB/s\t     272 B/op\t       7 allocs/op",
+            "extra": "4322326 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense_nocopy - ns/op",
+            "value": 567.3,
+            "unit": "ns/op",
+            "extra": "4322326 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense_nocopy - MB/s",
+            "value": 169.21,
+            "unit": "MB/s",
+            "extra": "4322326 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense_nocopy - B/op",
+            "value": 272,
+            "unit": "B/op",
+            "extra": "4322326 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Nested/Nested/qdf_dense_nocopy - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "4322326 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/json",
+            "value": 3017,
+            "unit": "ns/op\t  79.21 MB/s\t     264 B/op\t      17 allocs/op",
+            "extra": "774919 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/json - ns/op",
+            "value": 3017,
+            "unit": "ns/op",
+            "extra": "774919 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/json - MB/s",
+            "value": 79.21,
+            "unit": "MB/s",
+            "extra": "774919 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/json - B/op",
+            "value": 264,
+            "unit": "B/op",
+            "extra": "774919 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/json - allocs/op",
+            "value": 17,
+            "unit": "allocs/op",
+            "extra": "774919 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/msgpack",
+            "value": 2630,
+            "unit": "ns/op\t  52.85 MB/s\t     312 B/op\t      18 allocs/op",
+            "extra": "901862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/msgpack - ns/op",
+            "value": 2630,
+            "unit": "ns/op",
+            "extra": "901862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/msgpack - MB/s",
+            "value": 52.85,
+            "unit": "MB/s",
+            "extra": "901862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/msgpack - B/op",
+            "value": 312,
+            "unit": "B/op",
+            "extra": "901862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/msgpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "901862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast",
+            "value": 1450,
+            "unit": "ns/op\t 114.48 MB/s\t     264 B/op\t      17 allocs/op",
+            "extra": "1652034 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast - ns/op",
+            "value": 1450,
+            "unit": "ns/op",
+            "extra": "1652034 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast - MB/s",
+            "value": 114.48,
+            "unit": "MB/s",
+            "extra": "1652034 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast - B/op",
+            "value": 264,
+            "unit": "B/op",
+            "extra": "1652034 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast - allocs/op",
+            "value": 17,
+            "unit": "allocs/op",
+            "extra": "1652034 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense",
+            "value": 1385,
+            "unit": "ns/op\t  45.50 MB/s\t     296 B/op\t      18 allocs/op",
+            "extra": "1739792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense - ns/op",
+            "value": 1385,
+            "unit": "ns/op",
+            "extra": "1739792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense - MB/s",
+            "value": 45.5,
+            "unit": "MB/s",
+            "extra": "1739792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense - B/op",
+            "value": 296,
+            "unit": "B/op",
+            "extra": "1739792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "1739792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast_nocopy",
+            "value": 1493,
+            "unit": "ns/op\t 111.19 MB/s\t     312 B/op\t      18 allocs/op",
+            "extra": "1596990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast_nocopy - ns/op",
+            "value": 1493,
+            "unit": "ns/op",
+            "extra": "1596990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast_nocopy - MB/s",
+            "value": 111.19,
+            "unit": "MB/s",
+            "extra": "1596990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast_nocopy - B/op",
+            "value": 312,
+            "unit": "B/op",
+            "extra": "1596990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_fast_nocopy - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "1596990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense_nocopy",
+            "value": 1423,
+            "unit": "ns/op\t  44.27 MB/s\t     344 B/op\t      19 allocs/op",
+            "extra": "1685742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense_nocopy - ns/op",
+            "value": 1423,
+            "unit": "ns/op",
+            "extra": "1685742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense_nocopy - MB/s",
+            "value": 44.27,
+            "unit": "MB/s",
+            "extra": "1685742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense_nocopy - B/op",
+            "value": 344,
+            "unit": "B/op",
+            "extra": "1685742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Deep16/Deep16/qdf_dense_nocopy - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "1685742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/json",
+            "value": 1742113,
+            "unit": "ns/op\t 122.21 MB/s\t  606158 B/op\t      13 allocs/op",
+            "extra": "1368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/json - ns/op",
+            "value": 1742113,
+            "unit": "ns/op",
+            "extra": "1368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/json - MB/s",
+            "value": 122.21,
+            "unit": "MB/s",
+            "extra": "1368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/json - B/op",
+            "value": 606158,
+            "unit": "B/op",
+            "extra": "1368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/json - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/msgpack",
+            "value": 1190279,
+            "unit": "ns/op\t 113.94 MB/s\t  409050 B/op\t    5007 allocs/op",
+            "extra": "2019 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/msgpack - ns/op",
+            "value": 1190279,
+            "unit": "ns/op",
+            "extra": "2019 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/msgpack - MB/s",
+            "value": 113.94,
+            "unit": "MB/s",
+            "extra": "2019 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/msgpack - B/op",
+            "value": 409050,
+            "unit": "B/op",
+            "extra": "2019 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/msgpack - allocs/op",
+            "value": 5007,
+            "unit": "allocs/op",
+            "extra": "2019 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast",
+            "value": 445630,
+            "unit": "ns/op\t 288.65 MB/s\t  220501 B/op\t    5003 allocs/op",
+            "extra": "5269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast - ns/op",
+            "value": 445630,
+            "unit": "ns/op",
+            "extra": "5269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast - MB/s",
+            "value": 288.65,
+            "unit": "MB/s",
+            "extra": "5269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast - B/op",
+            "value": 220501,
+            "unit": "B/op",
+            "extra": "5269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast - allocs/op",
+            "value": 5003,
+            "unit": "allocs/op",
+            "extra": "5269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense",
+            "value": 95175,
+            "unit": "ns/op\t 310.75 MB/s\t  189047 B/op\t      12 allocs/op",
+            "extra": "25233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense - ns/op",
+            "value": 95175,
+            "unit": "ns/op",
+            "extra": "25233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense - MB/s",
+            "value": 310.75,
+            "unit": "MB/s",
+            "extra": "25233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense - B/op",
+            "value": 189047,
+            "unit": "B/op",
+            "extra": "25233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "25233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast_nocopy",
+            "value": 407812,
+            "unit": "ns/op\t 315.42 MB/s\t  188541 B/op\t       4 allocs/op",
+            "extra": "5934 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast_nocopy - ns/op",
+            "value": 407812,
+            "unit": "ns/op",
+            "extra": "5934 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast_nocopy - MB/s",
+            "value": 315.42,
+            "unit": "MB/s",
+            "extra": "5934 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast_nocopy - B/op",
+            "value": 188541,
+            "unit": "B/op",
+            "extra": "5934 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_fast_nocopy - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "5934 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense_nocopy",
+            "value": 89042,
+            "unit": "ns/op\t 332.16 MB/s\t  189064 B/op\t       8 allocs/op",
+            "extra": "26574 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense_nocopy - ns/op",
+            "value": 89042,
+            "unit": "ns/op",
+            "extra": "26574 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense_nocopy - MB/s",
+            "value": 332.16,
+            "unit": "MB/s",
+            "extra": "26574 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense_nocopy - B/op",
+            "value": 189064,
+            "unit": "B/op",
+            "extra": "26574 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Wide_x1000/Wide1k/qdf_dense_nocopy - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "26574 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/json",
+            "value": 1336304,
+            "unit": "ns/op\t 184.76 MB/s\t  401576 B/op\t    2912 allocs/op",
+            "extra": "1789 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/json - ns/op",
+            "value": 1336304,
+            "unit": "ns/op",
+            "extra": "1789 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/json - MB/s",
+            "value": 184.76,
+            "unit": "MB/s",
+            "extra": "1789 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/json - B/op",
+            "value": 401576,
+            "unit": "B/op",
+            "extra": "1789 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/json - allocs/op",
+            "value": 2912,
+            "unit": "allocs/op",
+            "extra": "1789 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/msgpack",
+            "value": 779025,
+            "unit": "ns/op\t 238.30 MB/s\t  407507 B/op\t    7007 allocs/op",
+            "extra": "3076 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/msgpack - ns/op",
+            "value": 779025,
+            "unit": "ns/op",
+            "extra": "3076 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/msgpack - MB/s",
+            "value": 238.3,
+            "unit": "MB/s",
+            "extra": "3076 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/msgpack - B/op",
+            "value": 407507,
+            "unit": "B/op",
+            "extra": "3076 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/msgpack - allocs/op",
+            "value": 7007,
+            "unit": "allocs/op",
+            "extra": "3076 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast",
+            "value": 106609,
+            "unit": "ns/op\t 446.81 MB/s\t  205361 B/op\t      35 allocs/op",
+            "extra": "22122 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast - ns/op",
+            "value": 106609,
+            "unit": "ns/op",
+            "extra": "22122 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast - MB/s",
+            "value": 446.81,
+            "unit": "MB/s",
+            "extra": "22122 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast - B/op",
+            "value": 205361,
+            "unit": "B/op",
+            "extra": "22122 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast - allocs/op",
+            "value": 35,
+            "unit": "allocs/op",
+            "extra": "22122 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense",
+            "value": 85337,
+            "unit": "ns/op\t 410.15 MB/s\t  205354 B/op\t      35 allocs/op",
+            "extra": "28105 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense - ns/op",
+            "value": 85337,
+            "unit": "ns/op",
+            "extra": "28105 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense - MB/s",
+            "value": 410.15,
+            "unit": "MB/s",
+            "extra": "28105 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense - B/op",
+            "value": 205354,
+            "unit": "B/op",
+            "extra": "28105 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense - allocs/op",
+            "value": 35,
+            "unit": "allocs/op",
+            "extra": "28105 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast_nocopy",
+            "value": 104683,
+            "unit": "ns/op\t 455.03 MB/s\t  205229 B/op\t      19 allocs/op",
+            "extra": "22995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast_nocopy - ns/op",
+            "value": 104683,
+            "unit": "ns/op",
+            "extra": "22995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast_nocopy - MB/s",
+            "value": 455.03,
+            "unit": "MB/s",
+            "extra": "22995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast_nocopy - B/op",
+            "value": 205229,
+            "unit": "B/op",
+            "extra": "22995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_fast_nocopy - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "22995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense_nocopy",
+            "value": 84581,
+            "unit": "ns/op\t 413.82 MB/s\t  205225 B/op\t      19 allocs/op",
+            "extra": "28417 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense_nocopy - ns/op",
+            "value": 84581,
+            "unit": "ns/op",
+            "extra": "28417 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense_nocopy - MB/s",
+            "value": 413.82,
+            "unit": "MB/s",
+            "extra": "28417 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense_nocopy - B/op",
+            "value": 205225,
+            "unit": "B/op",
+            "extra": "28417 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k/LogBatch1k/qdf_dense_nocopy - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "28417 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k_Codegen",
+            "value": 190876,
+            "unit": "ns/op\t 249.56 MB/s\t  229672 B/op\t      37 allocs/op",
+            "extra": "12566 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k_Codegen - ns/op",
+            "value": 190876,
+            "unit": "ns/op",
+            "extra": "12566 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k_Codegen - MB/s",
+            "value": 249.56,
+            "unit": "MB/s",
+            "extra": "12566 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k_Codegen - B/op",
+            "value": 229672,
+            "unit": "B/op",
+            "extra": "12566 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_LogBatch1k_Codegen - allocs/op",
+            "value": 37,
+            "unit": "allocs/op",
+            "extra": "12566 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k_Codegen",
+            "value": 116868,
+            "unit": "ns/op\t 407.59 MB/s\t  269066 B/op\t      53 allocs/op",
+            "extra": "20407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k_Codegen - ns/op",
+            "value": 116868,
+            "unit": "ns/op",
+            "extra": "20407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k_Codegen - MB/s",
+            "value": 407.59,
+            "unit": "MB/s",
+            "extra": "20407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k_Codegen - B/op",
+            "value": 269066,
+            "unit": "B/op",
+            "extra": "20407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_LogBatch1k_Codegen - allocs/op",
+            "value": 53,
+            "unit": "allocs/op",
+            "extra": "20407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/json",
+            "value": 114043,
+            "unit": "ns/op\t 236.10 MB/s\t   27604 B/op\t       3 allocs/op",
+            "extra": "21312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/json - ns/op",
+            "value": 114043,
+            "unit": "ns/op",
+            "extra": "21312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/json - MB/s",
+            "value": 236.1,
+            "unit": "MB/s",
+            "extra": "21312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/json - B/op",
+            "value": 27604,
+            "unit": "B/op",
+            "extra": "21312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "21312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/msgpack",
+            "value": 149215,
+            "unit": "ns/op\t 254.63 MB/s\t  131236 B/op\t      13 allocs/op",
+            "extra": "16038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/msgpack - ns/op",
+            "value": 149215,
+            "unit": "ns/op",
+            "extra": "16038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/msgpack - MB/s",
+            "value": 254.63,
+            "unit": "MB/s",
+            "extra": "16038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/msgpack - B/op",
+            "value": 131236,
+            "unit": "B/op",
+            "extra": "16038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/msgpack - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "16038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/qdf",
+            "value": 16016,
+            "unit": "ns/op\t 541.76 MB/s\t    9636 B/op\t       2 allocs/op",
+            "extra": "149488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/qdf - ns/op",
+            "value": 16016,
+            "unit": "ns/op",
+            "extra": "149488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/qdf - MB/s",
+            "value": 541.76,
+            "unit": "MB/s",
+            "extra": "149488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/qdf - B/op",
+            "value": 9636,
+            "unit": "B/op",
+            "extra": "149488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "149488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/json",
+            "value": 224256,
+            "unit": "ns/op\t 120.06 MB/s\t  104329 B/op\t      58 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/json - ns/op",
+            "value": 224256,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/json - MB/s",
+            "value": 120.06,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/json - B/op",
+            "value": 104329,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/json - allocs/op",
+            "value": 58,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/msgpack",
+            "value": 185585,
+            "unit": "ns/op\t 204.73 MB/s\t   68194 B/op\t      29 allocs/op",
+            "extra": "12943 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/msgpack - ns/op",
+            "value": 185585,
+            "unit": "ns/op",
+            "extra": "12943 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/msgpack - MB/s",
+            "value": 204.73,
+            "unit": "MB/s",
+            "extra": "12943 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/msgpack - B/op",
+            "value": 68194,
+            "unit": "B/op",
+            "extra": "12943 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/msgpack - allocs/op",
+            "value": 29,
+            "unit": "allocs/op",
+            "extra": "12943 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/qdf",
+            "value": 10195,
+            "unit": "ns/op\t 851.08 MB/s\t   34107 B/op\t       9 allocs/op",
+            "extra": "229651 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/qdf - ns/op",
+            "value": 10195,
+            "unit": "ns/op",
+            "extra": "229651 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/qdf - MB/s",
+            "value": 851.08,
+            "unit": "MB/s",
+            "extra": "229651 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/qdf - B/op",
+            "value": 34107,
+            "unit": "B/op",
+            "extra": "229651 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_WebRequest/webreq_1024/decode/qdf - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "229651 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/json",
+            "value": 46785,
+            "unit": "ns/op\t 370.08 MB/s\t   18631 B/op\t       3 allocs/op",
+            "extra": "51268 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/json - ns/op",
+            "value": 46785,
+            "unit": "ns/op",
+            "extra": "51268 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/json - MB/s",
+            "value": 370.08,
+            "unit": "MB/s",
+            "extra": "51268 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/json - B/op",
+            "value": 18631,
+            "unit": "B/op",
+            "extra": "51268 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "51268 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/msgpack",
+            "value": 90376,
+            "unit": "ns/op\t 306.61 MB/s\t   65626 B/op\t      12 allocs/op",
+            "extra": "26685 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/msgpack - ns/op",
+            "value": 90376,
+            "unit": "ns/op",
+            "extra": "26685 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/msgpack - MB/s",
+            "value": 306.61,
+            "unit": "MB/s",
+            "extra": "26685 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/msgpack - B/op",
+            "value": 65626,
+            "unit": "B/op",
+            "extra": "26685 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/msgpack - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "26685 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/qdf",
+            "value": 13319,
+            "unit": "ns/op\t  34.39 MB/s\t     576 B/op\t       2 allocs/op",
+            "extra": "178360 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/qdf - ns/op",
+            "value": 13319,
+            "unit": "ns/op",
+            "extra": "178360 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/qdf - MB/s",
+            "value": 34.39,
+            "unit": "MB/s",
+            "extra": "178360 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/qdf - B/op",
+            "value": 576,
+            "unit": "B/op",
+            "extra": "178360 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "178360 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/json",
+            "value": 130769,
+            "unit": "ns/op\t 132.40 MB/s\t   75733 B/op\t      37 allocs/op",
+            "extra": "18292 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/json - ns/op",
+            "value": 130769,
+            "unit": "ns/op",
+            "extra": "18292 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/json - MB/s",
+            "value": 132.4,
+            "unit": "MB/s",
+            "extra": "18292 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/json - B/op",
+            "value": 75733,
+            "unit": "B/op",
+            "extra": "18292 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/json - allocs/op",
+            "value": 37,
+            "unit": "allocs/op",
+            "extra": "18292 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/msgpack",
+            "value": 119646,
+            "unit": "ns/op\t 231.60 MB/s\t   49543 B/op\t      18 allocs/op",
+            "extra": "19999 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/msgpack - ns/op",
+            "value": 119646,
+            "unit": "ns/op",
+            "extra": "19999 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/msgpack - MB/s",
+            "value": 231.6,
+            "unit": "MB/s",
+            "extra": "19999 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/msgpack - B/op",
+            "value": 49543,
+            "unit": "B/op",
+            "extra": "19999 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/msgpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "19999 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/qdf",
+            "value": 6993,
+            "unit": "ns/op\t  65.50 MB/s\t   24703 B/op\t       5 allocs/op",
+            "extra": "341383 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/qdf - ns/op",
+            "value": 6993,
+            "unit": "ns/op",
+            "extra": "341383 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/qdf - MB/s",
+            "value": 65.5,
+            "unit": "MB/s",
+            "extra": "341383 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/qdf - B/op",
+            "value": 24703,
+            "unit": "B/op",
+            "extra": "341383 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Counters/counters_1024/decode/qdf - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "341383 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/json",
+            "value": 17496,
+            "unit": "ns/op\t 390.20 MB/s\t    7009 B/op\t       3 allocs/op",
+            "extra": "137689 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/json - ns/op",
+            "value": 17496,
+            "unit": "ns/op",
+            "extra": "137689 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/json - MB/s",
+            "value": 390.2,
+            "unit": "MB/s",
+            "extra": "137689 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/json - B/op",
+            "value": 7009,
+            "unit": "B/op",
+            "extra": "137689 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "137689 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/msgpack",
+            "value": 32007,
+            "unit": "ns/op\t 288.97 MB/s\t   32805 B/op\t      11 allocs/op",
+            "extra": "73924 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/msgpack - ns/op",
+            "value": 32007,
+            "unit": "ns/op",
+            "extra": "73924 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/msgpack - MB/s",
+            "value": 288.97,
+            "unit": "MB/s",
+            "extra": "73924 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/msgpack - B/op",
+            "value": 32805,
+            "unit": "B/op",
+            "extra": "73924 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/msgpack - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "73924 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/qdf",
+            "value": 6873,
+            "unit": "ns/op\t  44.81 MB/s\t     368 B/op\t       2 allocs/op",
+            "extra": "343353 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/qdf - ns/op",
+            "value": 6873,
+            "unit": "ns/op",
+            "extra": "343353 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/qdf - MB/s",
+            "value": 44.81,
+            "unit": "MB/s",
+            "extra": "343353 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/qdf - B/op",
+            "value": 368,
+            "unit": "B/op",
+            "extra": "343353 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "343353 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/json",
+            "value": 47528,
+            "unit": "ns/op\t 143.64 MB/s\t   25260 B/op\t      13 allocs/op",
+            "extra": "50073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/json - ns/op",
+            "value": 47528,
+            "unit": "ns/op",
+            "extra": "50073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/json - MB/s",
+            "value": 143.64,
+            "unit": "MB/s",
+            "extra": "50073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/json - B/op",
+            "value": 25260,
+            "unit": "B/op",
+            "extra": "50073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/json - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "50073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/msgpack",
+            "value": 40047,
+            "unit": "ns/op\t 230.95 MB/s\t   16570 B/op\t       8 allocs/op",
+            "extra": "59936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/msgpack - ns/op",
+            "value": 40047,
+            "unit": "ns/op",
+            "extra": "59936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/msgpack - MB/s",
+            "value": 230.95,
+            "unit": "MB/s",
+            "extra": "59936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/msgpack - B/op",
+            "value": 16570,
+            "unit": "B/op",
+            "extra": "59936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/msgpack - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "59936 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/qdf",
+            "value": 3546,
+            "unit": "ns/op\t  86.87 MB/s\t    8258 B/op\t       3 allocs/op",
+            "extra": "683148 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/qdf - ns/op",
+            "value": 3546,
+            "unit": "ns/op",
+            "extra": "683148 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/qdf - MB/s",
+            "value": 86.87,
+            "unit": "MB/s",
+            "extra": "683148 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/qdf - B/op",
+            "value": 8258,
+            "unit": "B/op",
+            "extra": "683148 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_SpreadEnum/spread_enum_1024/decode/qdf - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "683148 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/json",
+            "value": 153031,
+            "unit": "ns/op\t 480.00 MB/s\t   73805 B/op\t       3 allocs/op",
+            "extra": "15684 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/json - ns/op",
+            "value": 153031,
+            "unit": "ns/op",
+            "extra": "15684 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/json - MB/s",
+            "value": 480,
+            "unit": "MB/s",
+            "extra": "15684 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/json - B/op",
+            "value": 73805,
+            "unit": "B/op",
+            "extra": "15684 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "15684 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/msgpack",
+            "value": 118733,
+            "unit": "ns/op\t 502.91 MB/s\t  131102 B/op\t      13 allocs/op",
+            "extra": "20100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/msgpack - ns/op",
+            "value": 118733,
+            "unit": "ns/op",
+            "extra": "20100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/msgpack - MB/s",
+            "value": 502.91,
+            "unit": "MB/s",
+            "extra": "20100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/msgpack - B/op",
+            "value": 131102,
+            "unit": "B/op",
+            "extra": "20100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/msgpack - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "20100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/qdf",
+            "value": 54754,
+            "unit": "ns/op\t 299.83 MB/s\t   18489 B/op\t       3 allocs/op",
+            "extra": "46732 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/qdf - ns/op",
+            "value": 54754,
+            "unit": "ns/op",
+            "extra": "46732 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/qdf - MB/s",
+            "value": 299.83,
+            "unit": "MB/s",
+            "extra": "46732 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/qdf - B/op",
+            "value": 18489,
+            "unit": "B/op",
+            "extra": "46732 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/encode/qdf - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "46732 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/json",
+            "value": 343030,
+            "unit": "ns/op\t 214.14 MB/s\t  116203 B/op\t    1026 allocs/op",
+            "extra": "7008 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/json - ns/op",
+            "value": 343030,
+            "unit": "ns/op",
+            "extra": "7008 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/json - MB/s",
+            "value": 214.14,
+            "unit": "MB/s",
+            "extra": "7008 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/json - B/op",
+            "value": 116203,
+            "unit": "B/op",
+            "extra": "7008 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/json - allocs/op",
+            "value": 1026,
+            "unit": "allocs/op",
+            "extra": "7008 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/msgpack",
+            "value": 201241,
+            "unit": "ns/op\t 296.72 MB/s\t  114786 B/op\t    2007 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/msgpack - ns/op",
+            "value": 201241,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/msgpack - MB/s",
+            "value": 296.72,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/msgpack - B/op",
+            "value": 114786,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/msgpack - allocs/op",
+            "value": 2007,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/qdf",
+            "value": 28978,
+            "unit": "ns/op\t 566.53 MB/s\t   65864 B/op\t      17 allocs/op",
+            "extra": "83691 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/qdf - ns/op",
+            "value": 28978,
+            "unit": "ns/op",
+            "extra": "83691 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/qdf - MB/s",
+            "value": 566.53,
+            "unit": "MB/s",
+            "extra": "83691 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/qdf - B/op",
+            "value": 65864,
+            "unit": "B/op",
+            "extra": "83691 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkCorpusCodec_Traces/traces_500/decode/qdf - allocs/op",
+            "value": 17,
+            "unit": "allocs/op",
+            "extra": "83691 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/encode/fb",
+            "value": 80266,
+            "unit": "ns/op\t 518.57 MB/s\t     41624 wire-B\t   65920 B/op\t       6 allocs/op",
+            "extra": "29827 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/encode/fb - ns/op",
+            "value": 80266,
+            "unit": "ns/op",
+            "extra": "29827 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/encode/fb - MB/s",
+            "value": 518.57,
+            "unit": "MB/s",
+            "extra": "29827 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/encode/fb - wire-B",
+            "value": 41624,
+            "unit": "wire-B",
+            "extra": "29827 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/encode/fb - B/op",
+            "value": 65920,
+            "unit": "B/op",
+            "extra": "29827 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/encode/fb - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "29827 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/decode/fb",
+            "value": 9115,
+            "unit": "ns/op\t4566.55 MB/s\t     41624 wire-B\t    4096 B/op\t     128 allocs/op",
+            "extra": "266398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/decode/fb - ns/op",
+            "value": 9115,
+            "unit": "ns/op",
+            "extra": "266398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/decode/fb - MB/s",
+            "value": 4566.55,
+            "unit": "MB/s",
+            "extra": "266398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/decode/fb - wire-B",
+            "value": 41624,
+            "unit": "wire-B",
+            "extra": "266398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/decode/fb - B/op",
+            "value": 4096,
+            "unit": "B/op",
+            "extra": "266398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_FB/RTB_64/decode/fb - allocs/op",
+            "value": 128,
+            "unit": "allocs/op",
+            "extra": "266398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/encode/fb",
+            "value": 1350586,
+            "unit": "ns/op\t 480.39 MB/s\t    648808 wire-B\t 1052806 B/op\t       6 allocs/op",
+            "extra": "1672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/encode/fb - ns/op",
+            "value": 1350586,
+            "unit": "ns/op",
+            "extra": "1672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/encode/fb - MB/s",
+            "value": 480.39,
+            "unit": "MB/s",
+            "extra": "1672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/encode/fb - wire-B",
+            "value": 648808,
+            "unit": "wire-B",
+            "extra": "1672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/encode/fb - B/op",
+            "value": 1052806,
+            "unit": "B/op",
+            "extra": "1672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/encode/fb - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "1672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/decode/fb",
+            "value": 148870,
+            "unit": "ns/op\t4358.23 MB/s\t    648808 wire-B\t   65536 B/op\t    2048 allocs/op",
+            "extra": "16116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/decode/fb - ns/op",
+            "value": 148870,
+            "unit": "ns/op",
+            "extra": "16116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/decode/fb - MB/s",
+            "value": 4358.23,
+            "unit": "MB/s",
+            "extra": "16116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/decode/fb - wire-B",
+            "value": 648808,
+            "unit": "wire-B",
+            "extra": "16116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/decode/fb - B/op",
+            "value": 65536,
+            "unit": "B/op",
+            "extra": "16116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_FB/RTB_1024/decode/fb - allocs/op",
+            "value": 2048,
+            "unit": "allocs/op",
+            "extra": "16116 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/encode/fb",
+            "value": 299820,
+            "unit": "ns/op\t 677.82 MB/s\t    203224 wire-B\t  835812 B/op\t      11 allocs/op",
+            "extra": "8578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/encode/fb - ns/op",
+            "value": 299820,
+            "unit": "ns/op",
+            "extra": "8578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/encode/fb - MB/s",
+            "value": 677.82,
+            "unit": "MB/s",
+            "extra": "8578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/encode/fb - wire-B",
+            "value": 203224,
+            "unit": "wire-B",
+            "extra": "8578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/encode/fb - B/op",
+            "value": 835812,
+            "unit": "B/op",
+            "extra": "8578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/encode/fb - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "8578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/decode/fb",
+            "value": 51052,
+            "unit": "ns/op\t3980.72 MB/s\t    203224 wire-B\t       0 B/op\t       0 allocs/op",
+            "extra": "46958 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/decode/fb - ns/op",
+            "value": 51052,
+            "unit": "ns/op",
+            "extra": "46958 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/decode/fb - MB/s",
+            "value": 3980.72,
+            "unit": "MB/s",
+            "extra": "46958 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/decode/fb - wire-B",
+            "value": 203224,
+            "unit": "wire-B",
+            "extra": "46958 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/decode/fb - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "46958 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_FB/IoT_32x256/decode/fb - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "46958 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/encode/fb",
+            "value": 2062256,
+            "unit": "ns/op\t 465.59 MB/s\t    960160 wire-B\t 3620225 B/op\t      25 allocs/op",
+            "extra": "1137 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/encode/fb - ns/op",
+            "value": 2062256,
+            "unit": "ns/op",
+            "extra": "1137 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/encode/fb - MB/s",
+            "value": 465.59,
+            "unit": "MB/s",
+            "extra": "1137 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/encode/fb - wire-B",
+            "value": 960160,
+            "unit": "wire-B",
+            "extra": "1137 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/encode/fb - B/op",
+            "value": 3620225,
+            "unit": "B/op",
+            "extra": "1137 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/encode/fb - allocs/op",
+            "value": 25,
+            "unit": "allocs/op",
+            "extra": "1137 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/decode/fb",
+            "value": 231053,
+            "unit": "ns/op\t4155.58 MB/s\t    960160 wire-B\t       0 B/op\t       0 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/decode/fb - ns/op",
+            "value": 231053,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/decode/fb - MB/s",
+            "value": 4155.58,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/decode/fb - wire-B",
+            "value": 960160,
+            "unit": "wire-B",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/decode/fb - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_FB/OTLP_4x512/decode/fb - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/encode/fb",
+            "value": 650781,
+            "unit": "ns/op\t 427.34 MB/s\t    278104 wire-B\t 1175657 B/op\t       7 allocs/op",
+            "extra": "3655 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/encode/fb - ns/op",
+            "value": 650781,
+            "unit": "ns/op",
+            "extra": "3655 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/encode/fb - MB/s",
+            "value": 427.34,
+            "unit": "MB/s",
+            "extra": "3655 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/encode/fb - wire-B",
+            "value": 278104,
+            "unit": "wire-B",
+            "extra": "3655 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/encode/fb - B/op",
+            "value": 1175657,
+            "unit": "B/op",
+            "extra": "3655 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/encode/fb - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "3655 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/decode/fb",
+            "value": 80260,
+            "unit": "ns/op\t3465.05 MB/s\t    278104 wire-B\t       0 B/op\t       0 allocs/op",
+            "extra": "29940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/decode/fb - ns/op",
+            "value": 80260,
+            "unit": "ns/op",
+            "extra": "29940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/decode/fb - MB/s",
+            "value": 3465.05,
+            "unit": "MB/s",
+            "extra": "29940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/decode/fb - wire-B",
+            "value": 278104,
+            "unit": "wire-B",
+            "extra": "29940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/decode/fb - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "29940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_FB/Logs_1024/decode/fb - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "29940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/encode/fb",
+            "value": 95328,
+            "unit": "ns/op\t 933.03 MB/s\t     88944 wire-B\t  135248 B/op\t       4 allocs/op",
+            "extra": "26152 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/encode/fb - ns/op",
+            "value": 95328,
+            "unit": "ns/op",
+            "extra": "26152 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/encode/fb - MB/s",
+            "value": 933.03,
+            "unit": "MB/s",
+            "extra": "26152 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/encode/fb - wire-B",
+            "value": 88944,
+            "unit": "wire-B",
+            "extra": "26152 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/encode/fb - B/op",
+            "value": 135248,
+            "unit": "B/op",
+            "extra": "26152 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/encode/fb - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "26152 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/decode/fb",
+            "value": 31491,
+            "unit": "ns/op\t2824.40 MB/s\t     88944 wire-B\t       0 B/op\t       0 allocs/op",
+            "extra": "76188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/decode/fb - ns/op",
+            "value": 31491,
+            "unit": "ns/op",
+            "extra": "76188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/decode/fb - MB/s",
+            "value": 2824.4,
+            "unit": "MB/s",
+            "extra": "76188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/decode/fb - wire-B",
+            "value": 88944,
+            "unit": "wire-B",
+            "extra": "76188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/decode/fb - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "76188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_FB/Events_1024/decode/fb - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "76188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json",
+            "value": 22094,
+            "unit": "ns/op\t    2785 B/op\t       3 allocs/op",
+            "extra": "108416 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json - ns/op",
+            "value": 22094,
+            "unit": "ns/op",
+            "extra": "108416 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json - B/op",
+            "value": 2785,
+            "unit": "B/op",
+            "extra": "108416 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "108416 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json-v2",
+            "value": 22315,
+            "unit": "ns/op\t    2784 B/op\t       3 allocs/op",
+            "extra": "107170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json-v2 - ns/op",
+            "value": 22315,
+            "unit": "ns/op",
+            "extra": "107170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json-v2 - B/op",
+            "value": 2784,
+            "unit": "B/op",
+            "extra": "107170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/json-v2 - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "107170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/msgpack",
+            "value": 15636,
+            "unit": "ns/op\t    8225 B/op\t       9 allocs/op",
+            "extra": "151909 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/msgpack - ns/op",
+            "value": 15636,
+            "unit": "ns/op",
+            "extra": "151909 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/msgpack - B/op",
+            "value": 8225,
+            "unit": "B/op",
+            "extra": "151909 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/msgpack - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "151909 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/qdf_fast",
+            "value": 2153,
+            "unit": "ns/op\t    2736 B/op\t       2 allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/qdf_fast - ns/op",
+            "value": 2153,
+            "unit": "ns/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/qdf_fast - B/op",
+            "value": 2736,
+            "unit": "B/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float32Vec512/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json",
+            "value": 24147,
+            "unit": "ns/op\t    2784 B/op\t       3 allocs/op",
+            "extra": "99967 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json - ns/op",
+            "value": 24147,
+            "unit": "ns/op",
+            "extra": "99967 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json - B/op",
+            "value": 2784,
+            "unit": "B/op",
+            "extra": "99967 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "99967 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json-v2",
+            "value": 23845,
+            "unit": "ns/op\t    2784 B/op\t       3 allocs/op",
+            "extra": "100405 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json-v2 - ns/op",
+            "value": 23845,
+            "unit": "ns/op",
+            "extra": "100405 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json-v2 - B/op",
+            "value": 2784,
+            "unit": "B/op",
+            "extra": "100405 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/json-v2 - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "100405 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/msgpack",
+            "value": 17634,
+            "unit": "ns/op\t   16418 B/op\t      10 allocs/op",
+            "extra": "135639 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/msgpack - ns/op",
+            "value": 17634,
+            "unit": "ns/op",
+            "extra": "135639 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/msgpack - B/op",
+            "value": 16418,
+            "unit": "B/op",
+            "extra": "135639 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/msgpack - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "135639 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/qdf_fast",
+            "value": 2380,
+            "unit": "ns/op\t    4913 B/op\t       2 allocs/op",
+            "extra": "861582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/qdf_fast - ns/op",
+            "value": 2380,
+            "unit": "ns/op",
+            "extra": "861582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/qdf_fast - B/op",
+            "value": 4913,
+            "unit": "B/op",
+            "extra": "861582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_Float64Vec512/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "861582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json",
+            "value": 33384,
+            "unit": "ns/op\t    4136 B/op\t      10 allocs/op",
+            "extra": "72081 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json - ns/op",
+            "value": 33384,
+            "unit": "ns/op",
+            "extra": "72081 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json - B/op",
+            "value": 4136,
+            "unit": "B/op",
+            "extra": "72081 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "72081 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json-v2",
+            "value": 27838,
+            "unit": "ns/op\t    4136 B/op\t      10 allocs/op",
+            "extra": "87812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json-v2 - ns/op",
+            "value": 27838,
+            "unit": "ns/op",
+            "extra": "87812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json-v2 - B/op",
+            "value": 4136,
+            "unit": "B/op",
+            "extra": "87812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/json-v2 - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "87812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/msgpack",
+            "value": 19718,
+            "unit": "ns/op\t    4280 B/op\t       8 allocs/op",
+            "extra": "123082 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/msgpack - ns/op",
+            "value": 19718,
+            "unit": "ns/op",
+            "extra": "123082 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/msgpack - B/op",
+            "value": 4280,
+            "unit": "B/op",
+            "extra": "123082 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/msgpack - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "123082 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/qdf_fast",
+            "value": 2779,
+            "unit": "ns/op\t    2112 B/op\t       3 allocs/op",
+            "extra": "881170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/qdf_fast - ns/op",
+            "value": 2779,
+            "unit": "ns/op",
+            "extra": "881170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/qdf_fast - B/op",
+            "value": 2112,
+            "unit": "B/op",
+            "extra": "881170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_Float32Vec512/qdf_fast - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "881170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json",
+            "value": 642535,
+            "unit": "ns/op\t 647.14 MB/s\t    415810 wire-B\t  422208 B/op\t       3 allocs/op",
+            "extra": "3705 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json - ns/op",
+            "value": 642535,
+            "unit": "ns/op",
+            "extra": "3705 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json - MB/s",
+            "value": 647.14,
+            "unit": "MB/s",
+            "extra": "3705 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json - wire-B",
+            "value": 415810,
+            "unit": "wire-B",
+            "extra": "3705 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json - B/op",
+            "value": 422208,
+            "unit": "B/op",
+            "extra": "3705 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3705 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json",
+            "value": 1527999,
+            "unit": "ns/op\t 272.13 MB/s\t  743195 B/op\t    4937 allocs/op",
+            "extra": "1474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json - ns/op",
+            "value": 1527999,
+            "unit": "ns/op",
+            "extra": "1474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json - MB/s",
+            "value": 272.13,
+            "unit": "MB/s",
+            "extra": "1474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json - B/op",
+            "value": 743195,
+            "unit": "B/op",
+            "extra": "1474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json - allocs/op",
+            "value": 4937,
+            "unit": "allocs/op",
+            "extra": "1474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2",
+            "value": 585018,
+            "unit": "ns/op\t 702.01 MB/s\t    410690 wire-B\t  419905 B/op\t       3 allocs/op",
+            "extra": "3998 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2 - ns/op",
+            "value": 585018,
+            "unit": "ns/op",
+            "extra": "3998 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2 - MB/s",
+            "value": 702.01,
+            "unit": "MB/s",
+            "extra": "3998 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2 - wire-B",
+            "value": 410690,
+            "unit": "wire-B",
+            "extra": "3998 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2 - B/op",
+            "value": 419905,
+            "unit": "B/op",
+            "extra": "3998 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2 - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3998 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2",
+            "value": 1007247,
+            "unit": "ns/op\t 407.74 MB/s\t  635228 B/op\t    3913 allocs/op",
+            "extra": "2352 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2 - ns/op",
+            "value": 1007247,
+            "unit": "ns/op",
+            "extra": "2352 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2 - MB/s",
+            "value": 407.74,
+            "unit": "MB/s",
+            "extra": "2352 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2 - B/op",
+            "value": 635228,
+            "unit": "B/op",
+            "extra": "2352 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2 - allocs/op",
+            "value": 3913,
+            "unit": "allocs/op",
+            "extra": "2352 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2-compat",
+            "value": 632608,
+            "unit": "ns/op\t 657.30 MB/s\t    415810 wire-B\t  422173 B/op\t       3 allocs/op",
+            "extra": "3736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2-compat - ns/op",
+            "value": 632608,
+            "unit": "ns/op",
+            "extra": "3736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2-compat - MB/s",
+            "value": 657.3,
+            "unit": "MB/s",
+            "extra": "3736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2-compat - wire-B",
+            "value": 415810,
+            "unit": "wire-B",
+            "extra": "3736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2-compat - B/op",
+            "value": 422173,
+            "unit": "B/op",
+            "extra": "3736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/json-v2-compat - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3736 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2-compat",
+            "value": 1534872,
+            "unit": "ns/op\t 270.91 MB/s\t  743196 B/op\t    4937 allocs/op",
+            "extra": "1564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2-compat - ns/op",
+            "value": 1534872,
+            "unit": "ns/op",
+            "extra": "1564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2-compat - MB/s",
+            "value": 270.91,
+            "unit": "MB/s",
+            "extra": "1564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2-compat - B/op",
+            "value": 743196,
+            "unit": "B/op",
+            "extra": "1564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/json-v2-compat - allocs/op",
+            "value": 4937,
+            "unit": "allocs/op",
+            "extra": "1564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/msgpack",
+            "value": 432230,
+            "unit": "ns/op\t 903.00 MB/s\t    390306 wire-B\t  780698 B/op\t      15 allocs/op",
+            "extra": "5074 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/msgpack - ns/op",
+            "value": 432230,
+            "unit": "ns/op",
+            "extra": "5074 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/msgpack - MB/s",
+            "value": 903,
+            "unit": "MB/s",
+            "extra": "5074 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/msgpack - wire-B",
+            "value": 390306,
+            "unit": "wire-B",
+            "extra": "5074 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/msgpack - B/op",
+            "value": 780698,
+            "unit": "B/op",
+            "extra": "5074 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/msgpack - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "5074 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/msgpack",
+            "value": 625018,
+            "unit": "ns/op\t 624.47 MB/s\t  512715 B/op\t    3910 allocs/op",
+            "extra": "3753 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/msgpack - ns/op",
+            "value": 625018,
+            "unit": "ns/op",
+            "extra": "3753 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/msgpack - MB/s",
+            "value": 624.47,
+            "unit": "MB/s",
+            "extra": "3753 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/msgpack - B/op",
+            "value": 512715,
+            "unit": "B/op",
+            "extra": "3753 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/msgpack - allocs/op",
+            "value": 3910,
+            "unit": "allocs/op",
+            "extra": "3753 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_speed",
+            "value": 185608,
+            "unit": "ns/op\t2053.23 MB/s\t    381095 wire-B\t  483495 B/op\t       2 allocs/op",
+            "extra": "12562 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_speed - ns/op",
+            "value": 185608,
+            "unit": "ns/op",
+            "extra": "12562 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_speed - MB/s",
+            "value": 2053.23,
+            "unit": "MB/s",
+            "extra": "12562 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_speed - wire-B",
+            "value": 381095,
+            "unit": "wire-B",
+            "extra": "12562 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_speed - B/op",
+            "value": 483495,
+            "unit": "B/op",
+            "extra": "12562 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "12562 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_speed",
+            "value": 323052,
+            "unit": "ns/op\t1179.67 MB/s\t  422504 B/op\t    3906 allocs/op",
+            "extra": "7474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_speed - ns/op",
+            "value": 323052,
+            "unit": "ns/op",
+            "extra": "7474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_speed - MB/s",
+            "value": 1179.67,
+            "unit": "MB/s",
+            "extra": "7474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_speed - B/op",
+            "value": 422504,
+            "unit": "B/op",
+            "extra": "7474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_speed - allocs/op",
+            "value": 3906,
+            "unit": "allocs/op",
+            "extra": "7474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_balanced",
+            "value": 335044,
+            "unit": "ns/op\t 851.65 MB/s\t    285341 wire-B\t  360672 B/op\t       2 allocs/op",
+            "extra": "6661 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_balanced - ns/op",
+            "value": 335044,
+            "unit": "ns/op",
+            "extra": "6661 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_balanced - MB/s",
+            "value": 851.65,
+            "unit": "MB/s",
+            "extra": "6661 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_balanced - wire-B",
+            "value": 285341,
+            "unit": "wire-B",
+            "extra": "6661 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_balanced - B/op",
+            "value": 360672,
+            "unit": "B/op",
+            "extra": "6661 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_balanced - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "6661 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_balanced",
+            "value": 345818,
+            "unit": "ns/op\t 825.12 MB/s\t  424050 B/op\t    2746 allocs/op",
+            "extra": "6829 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_balanced - ns/op",
+            "value": 345818,
+            "unit": "ns/op",
+            "extra": "6829 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_balanced - MB/s",
+            "value": 825.12,
+            "unit": "MB/s",
+            "extra": "6829 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_balanced - B/op",
+            "value": 424050,
+            "unit": "B/op",
+            "extra": "6829 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_balanced - allocs/op",
+            "value": 2746,
+            "unit": "allocs/op",
+            "extra": "6829 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_qpack",
+            "value": 189806,
+            "unit": "ns/op\t2007.81 MB/s\t    381095 wire-B\t  483488 B/op\t       2 allocs/op",
+            "extra": "12792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_qpack - ns/op",
+            "value": 189806,
+            "unit": "ns/op",
+            "extra": "12792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_qpack - MB/s",
+            "value": 2007.81,
+            "unit": "MB/s",
+            "extra": "12792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_qpack - wire-B",
+            "value": 381095,
+            "unit": "wire-B",
+            "extra": "12792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_qpack - B/op",
+            "value": 483488,
+            "unit": "B/op",
+            "extra": "12792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "12792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_qpack",
+            "value": 321624,
+            "unit": "ns/op\t1184.91 MB/s\t  422503 B/op\t    3906 allocs/op",
+            "extra": "7339 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_qpack - ns/op",
+            "value": 321624,
+            "unit": "ns/op",
+            "extra": "7339 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_qpack - MB/s",
+            "value": 1184.91,
+            "unit": "MB/s",
+            "extra": "7339 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_qpack - B/op",
+            "value": 422503,
+            "unit": "B/op",
+            "extra": "7339 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_qpack - allocs/op",
+            "value": 3906,
+            "unit": "allocs/op",
+            "extra": "7339 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_compression",
+            "value": 5112892,
+            "unit": "ns/op\t  38.45 MB/s\t    196587 wire-B\t 2272717 B/op\t      47 allocs/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_compression - ns/op",
+            "value": 5112892,
+            "unit": "ns/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_compression - MB/s",
+            "value": 38.45,
+            "unit": "MB/s",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_compression - wire-B",
+            "value": 196587,
+            "unit": "wire-B",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_compression - B/op",
+            "value": 2272717,
+            "unit": "B/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/encode/qdf_compression - allocs/op",
+            "value": 47,
+            "unit": "allocs/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_compression",
+            "value": 1611195,
+            "unit": "ns/op\t 122.01 MB/s\t 1948014 B/op\t      29 allocs/op",
+            "extra": "1490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_compression - ns/op",
+            "value": 1611195,
+            "unit": "ns/op",
+            "extra": "1490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_compression - MB/s",
+            "value": 122.01,
+            "unit": "MB/s",
+            "extra": "1490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_compression - B/op",
+            "value": 1948014,
+            "unit": "B/op",
+            "extra": "1490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_1024/decode/qdf_compression - allocs/op",
+            "value": 29,
+            "unit": "allocs/op",
+            "extra": "1490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json",
+            "value": 4498154,
+            "unit": "ns/op\t 738.80 MB/s\t   3323235 wire-B\t 3451665 B/op\t       3 allocs/op",
+            "extra": "535 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json - ns/op",
+            "value": 4498154,
+            "unit": "ns/op",
+            "extra": "535 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json - MB/s",
+            "value": 738.8,
+            "unit": "MB/s",
+            "extra": "535 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json - wire-B",
+            "value": 3323235,
+            "unit": "wire-B",
+            "extra": "535 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json - B/op",
+            "value": 3451665,
+            "unit": "B/op",
+            "extra": "535 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "535 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json",
+            "value": 11503524,
+            "unit": "ns/op\t 288.89 MB/s\t 7099481 B/op\t   39332 allocs/op",
+            "extra": "205 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json - ns/op",
+            "value": 11503524,
+            "unit": "ns/op",
+            "extra": "205 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json - MB/s",
+            "value": 288.89,
+            "unit": "MB/s",
+            "extra": "205 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json - B/op",
+            "value": 7099481,
+            "unit": "B/op",
+            "extra": "205 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json - allocs/op",
+            "value": 39332,
+            "unit": "allocs/op",
+            "extra": "205 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2",
+            "value": 4920076,
+            "unit": "ns/op\t 667.12 MB/s\t   3282275 wire-B\t 3482314 B/op\t       3 allocs/op",
+            "extra": "511 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2 - ns/op",
+            "value": 4920076,
+            "unit": "ns/op",
+            "extra": "511 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2 - MB/s",
+            "value": 667.12,
+            "unit": "MB/s",
+            "extra": "511 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2 - wire-B",
+            "value": 3282275,
+            "unit": "wire-B",
+            "extra": "511 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2 - B/op",
+            "value": 3482314,
+            "unit": "B/op",
+            "extra": "511 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2 - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "511 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2",
+            "value": 7712413,
+            "unit": "ns/op\t 425.58 MB/s\t 6235070 B/op\t   31140 allocs/op",
+            "extra": "312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2 - ns/op",
+            "value": 7712413,
+            "unit": "ns/op",
+            "extra": "312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2 - MB/s",
+            "value": 425.58,
+            "unit": "MB/s",
+            "extra": "312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2 - B/op",
+            "value": 6235070,
+            "unit": "B/op",
+            "extra": "312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2 - allocs/op",
+            "value": 31140,
+            "unit": "allocs/op",
+            "extra": "312 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2-compat",
+            "value": 4805728,
+            "unit": "ns/op\t 691.52 MB/s\t   3323235 wire-B\t 3432394 B/op\t       3 allocs/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2-compat - ns/op",
+            "value": 4805728,
+            "unit": "ns/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2-compat - MB/s",
+            "value": 691.52,
+            "unit": "MB/s",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2-compat - wire-B",
+            "value": 3323235,
+            "unit": "wire-B",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2-compat - B/op",
+            "value": 3432394,
+            "unit": "B/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/json-v2-compat - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "474 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2-compat",
+            "value": 12360391,
+            "unit": "ns/op\t 268.86 MB/s\t 7099465 B/op\t   39332 allocs/op",
+            "extra": "196 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2-compat - ns/op",
+            "value": 12360391,
+            "unit": "ns/op",
+            "extra": "196 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2-compat - MB/s",
+            "value": 268.86,
+            "unit": "MB/s",
+            "extra": "196 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2-compat - B/op",
+            "value": 7099465,
+            "unit": "B/op",
+            "extra": "196 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/json-v2-compat - allocs/op",
+            "value": 39332,
+            "unit": "allocs/op",
+            "extra": "196 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/msgpack",
+            "value": 3093491,
+            "unit": "ns/op\t1008.29 MB/s\t   3119128 wire-B\t 6285819 B/op\t      19 allocs/op",
+            "extra": "762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/msgpack - ns/op",
+            "value": 3093491,
+            "unit": "ns/op",
+            "extra": "762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/msgpack - MB/s",
+            "value": 1008.29,
+            "unit": "MB/s",
+            "extra": "762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/msgpack - wire-B",
+            "value": 3119128,
+            "unit": "wire-B",
+            "extra": "762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/msgpack - B/op",
+            "value": 6285819,
+            "unit": "B/op",
+            "extra": "762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/msgpack - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "762 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/msgpack",
+            "value": 4999184,
+            "unit": "ns/op\t 623.93 MB/s\t 4097883 B/op\t   31140 allocs/op",
+            "extra": "476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/msgpack - ns/op",
+            "value": 4999184,
+            "unit": "ns/op",
+            "extra": "476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/msgpack - MB/s",
+            "value": 623.93,
+            "unit": "MB/s",
+            "extra": "476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/msgpack - B/op",
+            "value": 4097883,
+            "unit": "B/op",
+            "extra": "476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/msgpack - allocs/op",
+            "value": 31140,
+            "unit": "allocs/op",
+            "extra": "476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_speed",
+            "value": 1163531,
+            "unit": "ns/op\t2617.38 MB/s\t   3045401 wire-B\t 3866842 B/op\t       2 allocs/op",
+            "extra": "2007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_speed - ns/op",
+            "value": 1163531,
+            "unit": "ns/op",
+            "extra": "2007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_speed - MB/s",
+            "value": 2617.38,
+            "unit": "MB/s",
+            "extra": "2007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_speed - wire-B",
+            "value": 3045401,
+            "unit": "wire-B",
+            "extra": "2007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_speed - B/op",
+            "value": 3866842,
+            "unit": "B/op",
+            "extra": "2007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_speed",
+            "value": 2320811,
+            "unit": "ns/op\t1312.21 MB/s\t 3376825 B/op\t   31135 allocs/op",
+            "extra": "1056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_speed - ns/op",
+            "value": 2320811,
+            "unit": "ns/op",
+            "extra": "1056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_speed - MB/s",
+            "value": 1312.21,
+            "unit": "MB/s",
+            "extra": "1056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_speed - B/op",
+            "value": 3376825,
+            "unit": "B/op",
+            "extra": "1056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_speed - allocs/op",
+            "value": 31135,
+            "unit": "allocs/op",
+            "extra": "1056 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_balanced",
+            "value": 2203728,
+            "unit": "ns/op\t1051.98 MB/s\t   2318285 wire-B\t 2850944 B/op\t       2 allocs/op",
+            "extra": "1113 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_balanced - ns/op",
+            "value": 2203728,
+            "unit": "ns/op",
+            "extra": "1113 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_balanced - MB/s",
+            "value": 1051.98,
+            "unit": "MB/s",
+            "extra": "1113 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_balanced - wire-B",
+            "value": 2318285,
+            "unit": "wire-B",
+            "extra": "1113 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_balanced - B/op",
+            "value": 2850944,
+            "unit": "B/op",
+            "extra": "1113 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_balanced - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "1113 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_balanced",
+            "value": 2435678,
+            "unit": "ns/op\t 951.80 MB/s\t 3388182 B/op\t   23432 allocs/op",
+            "extra": "980 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_balanced - ns/op",
+            "value": 2435678,
+            "unit": "ns/op",
+            "extra": "980 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_balanced - MB/s",
+            "value": 951.8,
+            "unit": "MB/s",
+            "extra": "980 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_balanced - B/op",
+            "value": 3388182,
+            "unit": "B/op",
+            "extra": "980 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_balanced - allocs/op",
+            "value": 23432,
+            "unit": "allocs/op",
+            "extra": "980 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_qpack",
+            "value": 1141568,
+            "unit": "ns/op\t2667.73 MB/s\t   3045401 wire-B\t 3866842 B/op\t       2 allocs/op",
+            "extra": "1975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_qpack - ns/op",
+            "value": 1141568,
+            "unit": "ns/op",
+            "extra": "1975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_qpack - MB/s",
+            "value": 2667.73,
+            "unit": "MB/s",
+            "extra": "1975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_qpack - wire-B",
+            "value": 3045401,
+            "unit": "wire-B",
+            "extra": "1975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_qpack - B/op",
+            "value": 3866842,
+            "unit": "B/op",
+            "extra": "1975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "1975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_qpack",
+            "value": 2349064,
+            "unit": "ns/op\t1296.43 MB/s\t 3376821 B/op\t   31135 allocs/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_qpack - ns/op",
+            "value": 2349064,
+            "unit": "ns/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_qpack - MB/s",
+            "value": 1296.43,
+            "unit": "MB/s",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_qpack - B/op",
+            "value": 3376821,
+            "unit": "B/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_qpack - allocs/op",
+            "value": 31135,
+            "unit": "allocs/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_compression",
+            "value": 35481339,
+            "unit": "ns/op\t  43.91 MB/s\t   1558116 wire-B\t16270295 B/op\t      67 allocs/op",
+            "extra": "62 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_compression - ns/op",
+            "value": 35481339,
+            "unit": "ns/op",
+            "extra": "62 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_compression - MB/s",
+            "value": 43.91,
+            "unit": "MB/s",
+            "extra": "62 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_compression - wire-B",
+            "value": 1558116,
+            "unit": "wire-B",
+            "extra": "62 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_compression - B/op",
+            "value": 16270295,
+            "unit": "B/op",
+            "extra": "62 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/encode/qdf_compression - allocs/op",
+            "value": 67,
+            "unit": "allocs/op",
+            "extra": "62 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_compression",
+            "value": 11649940,
+            "unit": "ns/op\t 133.74 MB/s\t15313667 B/op\t      30 allocs/op",
+            "extra": "204 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_compression - ns/op",
+            "value": 11649940,
+            "unit": "ns/op",
+            "extra": "204 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_compression - MB/s",
+            "value": 133.74,
+            "unit": "MB/s",
+            "extra": "204 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_compression - B/op",
+            "value": 15313667,
+            "unit": "B/op",
+            "extra": "204 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAccess_8192/decode/qdf_compression - allocs/op",
+            "value": 30,
+            "unit": "allocs/op",
+            "extra": "204 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json",
+            "value": 1234736,
+            "unit": "ns/op\t 379.89 MB/s\t    469058 wire-B\t  480592 B/op\t     164 allocs/op",
+            "extra": "1921 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json - ns/op",
+            "value": 1234736,
+            "unit": "ns/op",
+            "extra": "1921 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json - MB/s",
+            "value": 379.89,
+            "unit": "MB/s",
+            "extra": "1921 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json - wire-B",
+            "value": 469058,
+            "unit": "wire-B",
+            "extra": "1921 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json - B/op",
+            "value": 480592,
+            "unit": "B/op",
+            "extra": "1921 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json - allocs/op",
+            "value": 164,
+            "unit": "allocs/op",
+            "extra": "1921 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json",
+            "value": 2874041,
+            "unit": "ns/op\t 163.21 MB/s\t  412303 B/op\t    1063 allocs/op",
+            "extra": "830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json - ns/op",
+            "value": 2874041,
+            "unit": "ns/op",
+            "extra": "830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json - MB/s",
+            "value": 163.21,
+            "unit": "MB/s",
+            "extra": "830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json - B/op",
+            "value": 412303,
+            "unit": "B/op",
+            "extra": "830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json - allocs/op",
+            "value": 1063,
+            "unit": "allocs/op",
+            "extra": "830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2",
+            "value": 1216458,
+            "unit": "ns/op\t 385.59 MB/s\t    469058 wire-B\t  478892 B/op\t      67 allocs/op",
+            "extra": "1960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2 - ns/op",
+            "value": 1216458,
+            "unit": "ns/op",
+            "extra": "1960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2 - MB/s",
+            "value": 385.59,
+            "unit": "MB/s",
+            "extra": "1960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2 - wire-B",
+            "value": 469058,
+            "unit": "wire-B",
+            "extra": "1960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2 - B/op",
+            "value": 478892,
+            "unit": "B/op",
+            "extra": "1960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2 - allocs/op",
+            "value": 67,
+            "unit": "allocs/op",
+            "extra": "1960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2",
+            "value": 2351483,
+            "unit": "ns/op\t 199.47 MB/s\t  412334 B/op\t    1063 allocs/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2 - ns/op",
+            "value": 2351483,
+            "unit": "ns/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2 - MB/s",
+            "value": 199.47,
+            "unit": "MB/s",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2 - B/op",
+            "value": 412334,
+            "unit": "B/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2 - allocs/op",
+            "value": 1063,
+            "unit": "allocs/op",
+            "extra": "1020 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2-compat",
+            "value": 1252125,
+            "unit": "ns/op\t 374.61 MB/s\t    469058 wire-B\t  481870 B/op\t     164 allocs/op",
+            "extra": "1944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2-compat - ns/op",
+            "value": 1252125,
+            "unit": "ns/op",
+            "extra": "1944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2-compat - MB/s",
+            "value": 374.61,
+            "unit": "MB/s",
+            "extra": "1944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2-compat - wire-B",
+            "value": 469058,
+            "unit": "wire-B",
+            "extra": "1944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2-compat - B/op",
+            "value": 481870,
+            "unit": "B/op",
+            "extra": "1944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/json-v2-compat - allocs/op",
+            "value": 164,
+            "unit": "allocs/op",
+            "extra": "1944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2-compat",
+            "value": 2894468,
+            "unit": "ns/op\t 162.05 MB/s\t  412312 B/op\t    1063 allocs/op",
+            "extra": "825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2-compat - ns/op",
+            "value": 2894468,
+            "unit": "ns/op",
+            "extra": "825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2-compat - MB/s",
+            "value": 162.05,
+            "unit": "MB/s",
+            "extra": "825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2-compat - B/op",
+            "value": 412312,
+            "unit": "B/op",
+            "extra": "825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/json-v2-compat - allocs/op",
+            "value": 1063,
+            "unit": "allocs/op",
+            "extra": "825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/msgpack",
+            "value": 799185,
+            "unit": "ns/op\t 280.95 MB/s\t    224534 wire-B\t  524647 B/op\t      47 allocs/op",
+            "extra": "3007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/msgpack - ns/op",
+            "value": 799185,
+            "unit": "ns/op",
+            "extra": "3007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/msgpack - MB/s",
+            "value": 280.95,
+            "unit": "MB/s",
+            "extra": "3007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/msgpack - wire-B",
+            "value": 224534,
+            "unit": "wire-B",
+            "extra": "3007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/msgpack - B/op",
+            "value": 524647,
+            "unit": "B/op",
+            "extra": "3007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/msgpack - allocs/op",
+            "value": 47,
+            "unit": "allocs/op",
+            "extra": "3007 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/msgpack",
+            "value": 1067627,
+            "unit": "ns/op\t 210.31 MB/s\t  419758 B/op\t     775 allocs/op",
+            "extra": "2240 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/msgpack - ns/op",
+            "value": 1067627,
+            "unit": "ns/op",
+            "extra": "2240 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/msgpack - MB/s",
+            "value": 210.31,
+            "unit": "MB/s",
+            "extra": "2240 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/msgpack - B/op",
+            "value": 419758,
+            "unit": "B/op",
+            "extra": "2240 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/msgpack - allocs/op",
+            "value": 775,
+            "unit": "allocs/op",
+            "extra": "2240 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_speed",
+            "value": 139587,
+            "unit": "ns/op\t1609.06 MB/s\t    224604 wire-B\t  278656 B/op\t       2 allocs/op",
+            "extra": "17318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_speed - ns/op",
+            "value": 139587,
+            "unit": "ns/op",
+            "extra": "17318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_speed - MB/s",
+            "value": 1609.06,
+            "unit": "MB/s",
+            "extra": "17318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_speed - wire-B",
+            "value": 224604,
+            "unit": "wire-B",
+            "extra": "17318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_speed - B/op",
+            "value": 278656,
+            "unit": "B/op",
+            "extra": "17318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "17318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_speed",
+            "value": 179539,
+            "unit": "ns/op\t1251.00 MB/s\t  212012 B/op\t     291 allocs/op",
+            "extra": "13243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_speed - ns/op",
+            "value": 179539,
+            "unit": "ns/op",
+            "extra": "13243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_speed - MB/s",
+            "value": 1251,
+            "unit": "MB/s",
+            "extra": "13243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_speed - B/op",
+            "value": 212012,
+            "unit": "B/op",
+            "extra": "13243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_speed - allocs/op",
+            "value": 291,
+            "unit": "allocs/op",
+            "extra": "13243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_balanced",
+            "value": 86586,
+            "unit": "ns/op\t1827.37 MB/s\t    158224 wire-B\t  164484 B/op\t       3 allocs/op",
+            "extra": "27602 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_balanced - ns/op",
+            "value": 86586,
+            "unit": "ns/op",
+            "extra": "27602 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_balanced - MB/s",
+            "value": 1827.37,
+            "unit": "MB/s",
+            "extra": "27602 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_balanced - wire-B",
+            "value": 158224,
+            "unit": "wire-B",
+            "extra": "27602 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_balanced - B/op",
+            "value": 164484,
+            "unit": "B/op",
+            "extra": "27602 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_balanced - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "27602 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_balanced",
+            "value": 93849,
+            "unit": "ns/op\t1685.95 MB/s\t  211416 B/op\t     188 allocs/op",
+            "extra": "26392 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_balanced - ns/op",
+            "value": 93849,
+            "unit": "ns/op",
+            "extra": "26392 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_balanced - MB/s",
+            "value": 1685.95,
+            "unit": "MB/s",
+            "extra": "26392 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_balanced - B/op",
+            "value": 211416,
+            "unit": "B/op",
+            "extra": "26392 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_balanced - allocs/op",
+            "value": 188,
+            "unit": "allocs/op",
+            "extra": "26392 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_qpack",
+            "value": 79155,
+            "unit": "ns/op\t2028.58 MB/s\t    160572 wire-B\t  164274 B/op\t       2 allocs/op",
+            "extra": "30294 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_qpack - ns/op",
+            "value": 79155,
+            "unit": "ns/op",
+            "extra": "30294 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_qpack - MB/s",
+            "value": 2028.58,
+            "unit": "MB/s",
+            "extra": "30294 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_qpack - wire-B",
+            "value": 160572,
+            "unit": "wire-B",
+            "extra": "30294 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_qpack - B/op",
+            "value": 164274,
+            "unit": "B/op",
+            "extra": "30294 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "30294 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_qpack",
+            "value": 89394,
+            "unit": "ns/op\t1796.24 MB/s\t  212037 B/op\t     291 allocs/op",
+            "extra": "26821 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_qpack - ns/op",
+            "value": 89394,
+            "unit": "ns/op",
+            "extra": "26821 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_qpack - MB/s",
+            "value": 1796.24,
+            "unit": "MB/s",
+            "extra": "26821 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_qpack - B/op",
+            "value": 212037,
+            "unit": "B/op",
+            "extra": "26821 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_qpack - allocs/op",
+            "value": 291,
+            "unit": "allocs/op",
+            "extra": "26821 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_compression",
+            "value": 1157099,
+            "unit": "ns/op\t 111.46 MB/s\t    128975 wire-B\t  635300 B/op\t       8 allocs/op",
+            "extra": "2029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_compression - ns/op",
+            "value": 1157099,
+            "unit": "ns/op",
+            "extra": "2029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_compression - MB/s",
+            "value": 111.46,
+            "unit": "MB/s",
+            "extra": "2029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_compression - wire-B",
+            "value": 128975,
+            "unit": "wire-B",
+            "extra": "2029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_compression - B/op",
+            "value": 635300,
+            "unit": "B/op",
+            "extra": "2029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/encode/qdf_compression - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "2029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_compression",
+            "value": 183845,
+            "unit": "ns/op\t 701.54 MB/s\t  211473 B/op\t     185 allocs/op",
+            "extra": "12883 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_compression - ns/op",
+            "value": 183845,
+            "unit": "ns/op",
+            "extra": "12883 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_compression - MB/s",
+            "value": 701.54,
+            "unit": "MB/s",
+            "extra": "12883 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_compression - B/op",
+            "value": 211473,
+            "unit": "B/op",
+            "extra": "12883 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_32x256/decode/qdf_compression - allocs/op",
+            "value": 185,
+            "unit": "allocs/op",
+            "extra": "12883 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json",
+            "value": 9171566,
+            "unit": "ns/op\t 407.28 MB/s\t   3735415 wire-B\t 4233313 B/op\t     645 allocs/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json - ns/op",
+            "value": 9171566,
+            "unit": "ns/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json - MB/s",
+            "value": 407.28,
+            "unit": "MB/s",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json - wire-B",
+            "value": 3735415,
+            "unit": "wire-B",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json - B/op",
+            "value": 4233313,
+            "unit": "B/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json - allocs/op",
+            "value": 645,
+            "unit": "allocs/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json",
+            "value": 21681231,
+            "unit": "ns/op\t 172.29 MB/s\t 3224184 B/op\t    4618 allocs/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json - ns/op",
+            "value": 21681231,
+            "unit": "ns/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json - MB/s",
+            "value": 172.29,
+            "unit": "MB/s",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json - B/op",
+            "value": 3224184,
+            "unit": "B/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json - allocs/op",
+            "value": 4618,
+            "unit": "allocs/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2",
+            "value": 8713728,
+            "unit": "ns/op\t 428.68 MB/s\t   3735415 wire-B\t 3817702 B/op\t     259 allocs/op",
+            "extra": "271 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2 - ns/op",
+            "value": 8713728,
+            "unit": "ns/op",
+            "extra": "271 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2 - MB/s",
+            "value": 428.68,
+            "unit": "MB/s",
+            "extra": "271 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2 - wire-B",
+            "value": 3735415,
+            "unit": "wire-B",
+            "extra": "271 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2 - B/op",
+            "value": 3817702,
+            "unit": "B/op",
+            "extra": "271 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2 - allocs/op",
+            "value": 259,
+            "unit": "allocs/op",
+            "extra": "271 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2",
+            "value": 17601613,
+            "unit": "ns/op\t 212.22 MB/s\t 3224092 B/op\t    4617 allocs/op",
+            "extra": "135 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2 - ns/op",
+            "value": 17601613,
+            "unit": "ns/op",
+            "extra": "135 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2 - MB/s",
+            "value": 212.22,
+            "unit": "MB/s",
+            "extra": "135 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2 - B/op",
+            "value": 3224092,
+            "unit": "B/op",
+            "extra": "135 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2 - allocs/op",
+            "value": 4617,
+            "unit": "allocs/op",
+            "extra": "135 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2-compat",
+            "value": 9013184,
+            "unit": "ns/op\t 414.44 MB/s\t   3735415 wire-B\t 3908521 B/op\t     645 allocs/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2-compat - ns/op",
+            "value": 9013184,
+            "unit": "ns/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2-compat - MB/s",
+            "value": 414.44,
+            "unit": "MB/s",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2-compat - wire-B",
+            "value": 3735415,
+            "unit": "wire-B",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2-compat - B/op",
+            "value": 3908521,
+            "unit": "B/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/json-v2-compat - allocs/op",
+            "value": 645,
+            "unit": "allocs/op",
+            "extra": "260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2-compat",
+            "value": 22075315,
+            "unit": "ns/op\t 169.21 MB/s\t 3224194 B/op\t    4618 allocs/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2-compat - ns/op",
+            "value": 22075315,
+            "unit": "ns/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2-compat - MB/s",
+            "value": 169.21,
+            "unit": "MB/s",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2-compat - B/op",
+            "value": 3224194,
+            "unit": "B/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/json-v2-compat - allocs/op",
+            "value": 4618,
+            "unit": "allocs/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/msgpack",
+            "value": 6129943,
+            "unit": "ns/op\t 290.85 MB/s\t   1782875 wire-B\t 4195598 B/op\t     147 allocs/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/msgpack - ns/op",
+            "value": 6129943,
+            "unit": "ns/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/msgpack - MB/s",
+            "value": 290.85,
+            "unit": "MB/s",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/msgpack - wire-B",
+            "value": 1782875,
+            "unit": "wire-B",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/msgpack - B/op",
+            "value": 4195598,
+            "unit": "B/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/msgpack - allocs/op",
+            "value": 147,
+            "unit": "allocs/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/msgpack",
+            "value": 8340731,
+            "unit": "ns/op\t 213.76 MB/s\t 3253189 B/op\t    3080 allocs/op",
+            "extra": "289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/msgpack - ns/op",
+            "value": 8340731,
+            "unit": "ns/op",
+            "extra": "289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/msgpack - MB/s",
+            "value": 213.76,
+            "unit": "MB/s",
+            "extra": "289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/msgpack - B/op",
+            "value": 3253189,
+            "unit": "B/op",
+            "extra": "289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/msgpack - allocs/op",
+            "value": 3080,
+            "unit": "allocs/op",
+            "extra": "289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_speed",
+            "value": 935797,
+            "unit": "ns/op\t1905.47 MB/s\t   1783137 wire-B\t 2122889 B/op\t       2 allocs/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_speed - ns/op",
+            "value": 935797,
+            "unit": "ns/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_speed - MB/s",
+            "value": 1905.47,
+            "unit": "MB/s",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_speed - wire-B",
+            "value": 1783137,
+            "unit": "wire-B",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_speed - B/op",
+            "value": 2122889,
+            "unit": "B/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_speed",
+            "value": 1329930,
+            "unit": "ns/op\t1340.77 MB/s\t 1635242 B/op\t    1155 allocs/op",
+            "extra": "1884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_speed - ns/op",
+            "value": 1329930,
+            "unit": "ns/op",
+            "extra": "1884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_speed - MB/s",
+            "value": 1340.77,
+            "unit": "MB/s",
+            "extra": "1884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_speed - B/op",
+            "value": 1635242,
+            "unit": "B/op",
+            "extra": "1884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_speed - allocs/op",
+            "value": 1155,
+            "unit": "allocs/op",
+            "extra": "1884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_balanced",
+            "value": 559698,
+            "unit": "ns/op\t2249.39 MB/s\t   1258980 wire-B\t 1402339 B/op\t       3 allocs/op",
+            "extra": "3898 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_balanced - ns/op",
+            "value": 559698,
+            "unit": "ns/op",
+            "extra": "3898 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_balanced - MB/s",
+            "value": 2249.39,
+            "unit": "MB/s",
+            "extra": "3898 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_balanced - wire-B",
+            "value": 1258980,
+            "unit": "wire-B",
+            "extra": "3898 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_balanced - B/op",
+            "value": 1402339,
+            "unit": "B/op",
+            "extra": "3898 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_balanced - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3898 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_balanced",
+            "value": 640629,
+            "unit": "ns/op\t1965.23 MB/s\t 1631058 B/op\t     666 allocs/op",
+            "extra": "3699 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_balanced - ns/op",
+            "value": 640629,
+            "unit": "ns/op",
+            "extra": "3699 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_balanced - MB/s",
+            "value": 1965.23,
+            "unit": "MB/s",
+            "extra": "3699 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_balanced - B/op",
+            "value": 1631058,
+            "unit": "B/op",
+            "extra": "3699 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_balanced - allocs/op",
+            "value": 666,
+            "unit": "allocs/op",
+            "extra": "3699 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_qpack",
+            "value": 553815,
+            "unit": "ns/op\t2291.31 MB/s\t   1268961 wire-B\t 1507841 B/op\t       2 allocs/op",
+            "extra": "4398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_qpack - ns/op",
+            "value": 553815,
+            "unit": "ns/op",
+            "extra": "4398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_qpack - MB/s",
+            "value": 2291.31,
+            "unit": "MB/s",
+            "extra": "4398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_qpack - wire-B",
+            "value": 1268961,
+            "unit": "wire-B",
+            "extra": "4398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_qpack - B/op",
+            "value": 1507841,
+            "unit": "B/op",
+            "extra": "4398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "4398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_qpack",
+            "value": 654386,
+            "unit": "ns/op\t1939.16 MB/s\t 1635271 B/op\t    1155 allocs/op",
+            "extra": "3694 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_qpack - ns/op",
+            "value": 654386,
+            "unit": "ns/op",
+            "extra": "3694 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_qpack - MB/s",
+            "value": 1939.16,
+            "unit": "MB/s",
+            "extra": "3694 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_qpack - B/op",
+            "value": 1635271,
+            "unit": "B/op",
+            "extra": "3694 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_qpack - allocs/op",
+            "value": 1155,
+            "unit": "allocs/op",
+            "extra": "3694 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_compression",
+            "value": 9698683,
+            "unit": "ns/op\t 105.52 MB/s\t   1023369 wire-B\t 4851839 B/op\t      22 allocs/op",
+            "extra": "254 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_compression - ns/op",
+            "value": 9698683,
+            "unit": "ns/op",
+            "extra": "254 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_compression - MB/s",
+            "value": 105.52,
+            "unit": "MB/s",
+            "extra": "254 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_compression - wire-B",
+            "value": 1023369,
+            "unit": "wire-B",
+            "extra": "254 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_compression - B/op",
+            "value": 4851839,
+            "unit": "B/op",
+            "extra": "254 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/encode/qdf_compression - allocs/op",
+            "value": 22,
+            "unit": "allocs/op",
+            "extra": "254 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_compression",
+            "value": 1745740,
+            "unit": "ns/op\t 586.21 MB/s\t 1631082 B/op\t     666 allocs/op",
+            "extra": "1376 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_compression - ns/op",
+            "value": 1745740,
+            "unit": "ns/op",
+            "extra": "1376 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_compression - MB/s",
+            "value": 586.21,
+            "unit": "MB/s",
+            "extra": "1376 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_compression - B/op",
+            "value": 1631082,
+            "unit": "B/op",
+            "extra": "1376 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_128x512/decode/qdf_compression - allocs/op",
+            "value": 666,
+            "unit": "allocs/op",
+            "extra": "1376 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/encode/jsontext",
+            "value": 1085400,
+            "unit": "ns/op\t 432.15 MB/s\t    469058 wire-B\t     949 B/op\t       0 allocs/op",
+            "extra": "2209 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/encode/jsontext - ns/op",
+            "value": 1085400,
+            "unit": "ns/op",
+            "extra": "2209 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/encode/jsontext - MB/s",
+            "value": 432.15,
+            "unit": "MB/s",
+            "extra": "2209 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/encode/jsontext - wire-B",
+            "value": 469058,
+            "unit": "wire-B",
+            "extra": "2209 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/encode/jsontext - B/op",
+            "value": 949,
+            "unit": "B/op",
+            "extra": "2209 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/encode/jsontext - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "2209 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/decode/jsontext",
+            "value": 2192998,
+            "unit": "ns/op\t 213.89 MB/s\t  400066 B/op\t     864 allocs/op",
+            "extra": "1104 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/decode/jsontext - ns/op",
+            "value": 2192998,
+            "unit": "ns/op",
+            "extra": "1104 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/decode/jsontext - MB/s",
+            "value": 213.89,
+            "unit": "MB/s",
+            "extra": "1104 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/decode/jsontext - B/op",
+            "value": 400066,
+            "unit": "B/op",
+            "extra": "1104 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_JSONText_32x256/decode/jsontext - allocs/op",
+            "value": 864,
+            "unit": "allocs/op",
+            "extra": "1104 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json",
+            "value": 135815472,
+            "unit": "ns/op\t 274.17 MB/s\t53811973 B/op\t  250113 allocs/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json - ns/op",
+            "value": 135815472,
+            "unit": "ns/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json - MB/s",
+            "value": 274.17,
+            "unit": "MB/s",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json - B/op",
+            "value": 53811973,
+            "unit": "B/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json - allocs/op",
+            "value": 250113,
+            "unit": "allocs/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json-v2",
+            "value": 120048025,
+            "unit": "ns/op\t 310.18 MB/s\t38841042 B/op\t  100003 allocs/op",
+            "extra": "19 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json-v2 - ns/op",
+            "value": 120048025,
+            "unit": "ns/op",
+            "extra": "19 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json-v2 - MB/s",
+            "value": 310.18,
+            "unit": "MB/s",
+            "extra": "19 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json-v2 - B/op",
+            "value": 38841042,
+            "unit": "B/op",
+            "extra": "19 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/json-v2 - allocs/op",
+            "value": 100003,
+            "unit": "allocs/op",
+            "extra": "19 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/msgpack",
+            "value": 69206542,
+            "unit": "ns/op\t 352.12 MB/s\t68709103 B/op\t  100022 allocs/op",
+            "extra": "36 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/msgpack - ns/op",
+            "value": 69206542,
+            "unit": "ns/op",
+            "extra": "36 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/msgpack - MB/s",
+            "value": 352.12,
+            "unit": "MB/s",
+            "extra": "36 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/msgpack - B/op",
+            "value": 68709103,
+            "unit": "B/op",
+            "extra": "36 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/msgpack - allocs/op",
+            "value": 100022,
+            "unit": "allocs/op",
+            "extra": "36 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_fast",
+            "value": 23597497,
+            "unit": "ns/op\t1021.62 MB/s\t29511962 B/op\t      18 allocs/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_fast - ns/op",
+            "value": 23597497,
+            "unit": "ns/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_fast - MB/s",
+            "value": 1021.62,
+            "unit": "MB/s",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_fast - B/op",
+            "value": 29511962,
+            "unit": "B/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_fast - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "100 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_qpack",
+            "value": 25436756,
+            "unit": "ns/op\t 915.35 MB/s\t28578077 B/op\t      18 allocs/op",
+            "extra": "99 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_qpack - ns/op",
+            "value": 25436756,
+            "unit": "ns/op",
+            "extra": "99 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_qpack - MB/s",
+            "value": 915.35,
+            "unit": "MB/s",
+            "extra": "99 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_qpack - B/op",
+            "value": 28578077,
+            "unit": "B/op",
+            "extra": "99 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_qpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "99 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_dense",
+            "value": 29229065,
+            "unit": "ns/op\t 611.54 MB/s\t18179972 B/op\t      18 allocs/op",
+            "extra": "79 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_dense - ns/op",
+            "value": 29229065,
+            "unit": "ns/op",
+            "extra": "79 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_dense - MB/s",
+            "value": 611.54,
+            "unit": "MB/s",
+            "extra": "79 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_dense - B/op",
+            "value": 18179972,
+            "unit": "B/op",
+            "extra": "79 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Encode/qdf_dense - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "79 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json",
+            "value": 294244868,
+            "unit": "ns/op\t 126.58 MB/s\t113419276 B/op\t 1023804 allocs/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json - ns/op",
+            "value": 294244868,
+            "unit": "ns/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json - MB/s",
+            "value": 126.58,
+            "unit": "MB/s",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json - B/op",
+            "value": 113419276,
+            "unit": "B/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json - allocs/op",
+            "value": 1023804,
+            "unit": "allocs/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json-v2",
+            "value": 257457280,
+            "unit": "ns/op\t 144.66 MB/s\t113419302 B/op\t 1023805 allocs/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json-v2 - ns/op",
+            "value": 257457280,
+            "unit": "ns/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json-v2 - MB/s",
+            "value": 144.66,
+            "unit": "MB/s",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json-v2 - B/op",
+            "value": 113419302,
+            "unit": "B/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/json-v2 - allocs/op",
+            "value": 1023805,
+            "unit": "allocs/op",
+            "extra": "8 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/msgpack",
+            "value": 141901544,
+            "unit": "ns/op\t 171.76 MB/s\t74391397 B/op\t 1425125 allocs/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/msgpack - ns/op",
+            "value": 141901544,
+            "unit": "ns/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/msgpack - MB/s",
+            "value": 171.76,
+            "unit": "MB/s",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/msgpack - B/op",
+            "value": 74391397,
+            "unit": "B/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/msgpack - allocs/op",
+            "value": 1425125,
+            "unit": "allocs/op",
+            "extra": "16 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_fast",
+            "value": 54836412,
+            "unit": "ns/op\t 439.69 MB/s\t48379546 B/op\t  875099 allocs/op",
+            "extra": "45 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_fast - ns/op",
+            "value": 54836412,
+            "unit": "ns/op",
+            "extra": "45 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_fast - MB/s",
+            "value": 439.69,
+            "unit": "MB/s",
+            "extra": "45 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_fast - B/op",
+            "value": 48379546,
+            "unit": "B/op",
+            "extra": "45 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_fast - allocs/op",
+            "value": 875099,
+            "unit": "allocs/op",
+            "extra": "45 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_qpack",
+            "value": 55634253,
+            "unit": "ns/op\t 418.52 MB/s\t50518527 B/op\t  913994 allocs/op",
+            "extra": "43 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_qpack - ns/op",
+            "value": 55634253,
+            "unit": "ns/op",
+            "extra": "43 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_qpack - MB/s",
+            "value": 418.52,
+            "unit": "MB/s",
+            "extra": "43 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_qpack - B/op",
+            "value": 50518527,
+            "unit": "B/op",
+            "extra": "43 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_qpack - allocs/op",
+            "value": 913994,
+            "unit": "allocs/op",
+            "extra": "43 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_dense",
+            "value": 51503724,
+            "unit": "ns/op\t 347.06 MB/s\t49666445 B/op\t  829769 allocs/op",
+            "extra": "42 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_dense - ns/op",
+            "value": 51503724,
+            "unit": "ns/op",
+            "extra": "42 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_dense - MB/s",
+            "value": 347.06,
+            "unit": "MB/s",
+            "extra": "42 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_dense - B/op",
+            "value": 49666445,
+            "unit": "B/op",
+            "extra": "42 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLargePayload_Decode/qdf_dense - allocs/op",
+            "value": 829769,
+            "unit": "allocs/op",
+            "extra": "42 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json",
+            "value": 994622,
+            "unit": "ns/op\t 246.36 MB/s\t    245037 wire-B\t  326213 B/op\t    4923 allocs/op",
+            "extra": "2331 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json - ns/op",
+            "value": 994622,
+            "unit": "ns/op",
+            "extra": "2331 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json - MB/s",
+            "value": 246.36,
+            "unit": "MB/s",
+            "extra": "2331 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json - wire-B",
+            "value": 245037,
+            "unit": "wire-B",
+            "extra": "2331 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json - B/op",
+            "value": 326213,
+            "unit": "B/op",
+            "extra": "2331 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json - allocs/op",
+            "value": 4923,
+            "unit": "allocs/op",
+            "extra": "2331 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json",
+            "value": 1716173,
+            "unit": "ns/op\t 142.78 MB/s\t  677298 B/op\t    7937 allocs/op",
+            "extra": "1393 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json - ns/op",
+            "value": 1716173,
+            "unit": "ns/op",
+            "extra": "1393 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json - MB/s",
+            "value": 142.78,
+            "unit": "MB/s",
+            "extra": "1393 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json - B/op",
+            "value": 677298,
+            "unit": "B/op",
+            "extra": "1393 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json - allocs/op",
+            "value": 7937,
+            "unit": "allocs/op",
+            "extra": "1393 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2",
+            "value": 845374,
+            "unit": "ns/op\t 289.86 MB/s\t    245037 wire-B\t  282027 B/op\t    2051 allocs/op",
+            "extra": "2802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2 - ns/op",
+            "value": 845374,
+            "unit": "ns/op",
+            "extra": "2802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2 - MB/s",
+            "value": 289.86,
+            "unit": "MB/s",
+            "extra": "2802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2 - wire-B",
+            "value": 245037,
+            "unit": "wire-B",
+            "extra": "2802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2 - B/op",
+            "value": 282027,
+            "unit": "B/op",
+            "extra": "2802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2 - allocs/op",
+            "value": 2051,
+            "unit": "allocs/op",
+            "extra": "2802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2",
+            "value": 1518528,
+            "unit": "ns/op\t 161.36 MB/s\t  677270 B/op\t    7935 allocs/op",
+            "extra": "1606 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2 - ns/op",
+            "value": 1518528,
+            "unit": "ns/op",
+            "extra": "1606 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2 - MB/s",
+            "value": 161.36,
+            "unit": "MB/s",
+            "extra": "1606 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2 - B/op",
+            "value": 677270,
+            "unit": "B/op",
+            "extra": "1606 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2 - allocs/op",
+            "value": 7935,
+            "unit": "allocs/op",
+            "extra": "1606 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2-compat",
+            "value": 995892,
+            "unit": "ns/op\t 246.05 MB/s\t    245037 wire-B\t  326692 B/op\t    4923 allocs/op",
+            "extra": "2368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2-compat - ns/op",
+            "value": 995892,
+            "unit": "ns/op",
+            "extra": "2368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2-compat - MB/s",
+            "value": 246.05,
+            "unit": "MB/s",
+            "extra": "2368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2-compat - wire-B",
+            "value": 245037,
+            "unit": "wire-B",
+            "extra": "2368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2-compat - B/op",
+            "value": 326692,
+            "unit": "B/op",
+            "extra": "2368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/json-v2-compat - allocs/op",
+            "value": 4923,
+            "unit": "allocs/op",
+            "extra": "2368 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2-compat",
+            "value": 1720578,
+            "unit": "ns/op\t 142.42 MB/s\t  677286 B/op\t    7937 allocs/op",
+            "extra": "1395 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2-compat - ns/op",
+            "value": 1720578,
+            "unit": "ns/op",
+            "extra": "1395 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2-compat - MB/s",
+            "value": 142.42,
+            "unit": "MB/s",
+            "extra": "1395 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2-compat - B/op",
+            "value": 677286,
+            "unit": "B/op",
+            "extra": "1395 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/json-v2-compat - allocs/op",
+            "value": 7937,
+            "unit": "allocs/op",
+            "extra": "1395 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/msgpack",
+            "value": 575225,
+            "unit": "ns/op\t 336.35 MB/s\t    193476 wire-B\t  532603 B/op\t    1039 allocs/op",
+            "extra": "4114 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/msgpack - ns/op",
+            "value": 575225,
+            "unit": "ns/op",
+            "extra": "4114 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/msgpack - MB/s",
+            "value": 336.35,
+            "unit": "MB/s",
+            "extra": "4114 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/msgpack - wire-B",
+            "value": 193476,
+            "unit": "wire-B",
+            "extra": "4114 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/msgpack - B/op",
+            "value": 532603,
+            "unit": "B/op",
+            "extra": "4114 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/msgpack - allocs/op",
+            "value": 1039,
+            "unit": "allocs/op",
+            "extra": "4114 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/msgpack",
+            "value": 1100562,
+            "unit": "ns/op\t 175.80 MB/s\t  685203 B/op\t   12987 allocs/op",
+            "extra": "2168 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/msgpack - ns/op",
+            "value": 1100562,
+            "unit": "ns/op",
+            "extra": "2168 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/msgpack - MB/s",
+            "value": 175.8,
+            "unit": "MB/s",
+            "extra": "2168 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/msgpack - B/op",
+            "value": 685203,
+            "unit": "B/op",
+            "extra": "2168 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/msgpack - allocs/op",
+            "value": 12987,
+            "unit": "allocs/op",
+            "extra": "2168 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_speed",
+            "value": 263596,
+            "unit": "ns/op\t 741.78 MB/s\t    195530 wire-B\t  196877 B/op\t       2 allocs/op",
+            "extra": "8878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_speed - ns/op",
+            "value": 263596,
+            "unit": "ns/op",
+            "extra": "8878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_speed - MB/s",
+            "value": 741.78,
+            "unit": "MB/s",
+            "extra": "8878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_speed - wire-B",
+            "value": 195530,
+            "unit": "wire-B",
+            "extra": "8878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_speed - B/op",
+            "value": 196877,
+            "unit": "B/op",
+            "extra": "8878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "8878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_speed",
+            "value": 599778,
+            "unit": "ns/op\t 326.00 MB/s\t  549147 B/op\t   10129 allocs/op",
+            "extra": "3954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_speed - ns/op",
+            "value": 599778,
+            "unit": "ns/op",
+            "extra": "3954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_speed - MB/s",
+            "value": 326,
+            "unit": "MB/s",
+            "extra": "3954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_speed - B/op",
+            "value": 549147,
+            "unit": "B/op",
+            "extra": "3954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_speed - allocs/op",
+            "value": 10129,
+            "unit": "allocs/op",
+            "extra": "3954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_balanced",
+            "value": 326277,
+            "unit": "ns/op\t 134.49 MB/s\t     43882 wire-B\t   49313 B/op\t       3 allocs/op",
+            "extra": "7272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_balanced - ns/op",
+            "value": 326277,
+            "unit": "ns/op",
+            "extra": "7272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_balanced - MB/s",
+            "value": 134.49,
+            "unit": "MB/s",
+            "extra": "7272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_balanced - wire-B",
+            "value": 43882,
+            "unit": "wire-B",
+            "extra": "7272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_balanced - B/op",
+            "value": 49313,
+            "unit": "B/op",
+            "extra": "7272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_balanced - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "7272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_balanced",
+            "value": 397736,
+            "unit": "ns/op\t 110.33 MB/s\t  504934 B/op\t    3492 allocs/op",
+            "extra": "5812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_balanced - ns/op",
+            "value": 397736,
+            "unit": "ns/op",
+            "extra": "5812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_balanced - MB/s",
+            "value": 110.33,
+            "unit": "MB/s",
+            "extra": "5812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_balanced - B/op",
+            "value": 504934,
+            "unit": "B/op",
+            "extra": "5812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_balanced - allocs/op",
+            "value": 3492,
+            "unit": "allocs/op",
+            "extra": "5812 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_qpack",
+            "value": 262245,
+            "unit": "ns/op\t 745.60 MB/s\t    195530 wire-B\t  196847 B/op\t       2 allocs/op",
+            "extra": "8908 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_qpack - ns/op",
+            "value": 262245,
+            "unit": "ns/op",
+            "extra": "8908 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_qpack - MB/s",
+            "value": 745.6,
+            "unit": "MB/s",
+            "extra": "8908 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_qpack - wire-B",
+            "value": 195530,
+            "unit": "wire-B",
+            "extra": "8908 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_qpack - B/op",
+            "value": 196847,
+            "unit": "B/op",
+            "extra": "8908 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "8908 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_qpack",
+            "value": 619220,
+            "unit": "ns/op\t 315.77 MB/s\t  552755 B/op\t   10457 allocs/op",
+            "extra": "3940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_qpack - ns/op",
+            "value": 619220,
+            "unit": "ns/op",
+            "extra": "3940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_qpack - MB/s",
+            "value": 315.77,
+            "unit": "MB/s",
+            "extra": "3940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_qpack - B/op",
+            "value": 552755,
+            "unit": "B/op",
+            "extra": "3940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_qpack - allocs/op",
+            "value": 10457,
+            "unit": "allocs/op",
+            "extra": "3940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_compression",
+            "value": 1863436,
+            "unit": "ns/op\t  23.91 MB/s\t     44554 wire-B\t  283789 B/op\t      10 allocs/op",
+            "extra": "1282 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_compression - ns/op",
+            "value": 1863436,
+            "unit": "ns/op",
+            "extra": "1282 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_compression - MB/s",
+            "value": 23.91,
+            "unit": "MB/s",
+            "extra": "1282 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_compression - wire-B",
+            "value": 44554,
+            "unit": "wire-B",
+            "extra": "1282 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_compression - B/op",
+            "value": 283789,
+            "unit": "B/op",
+            "extra": "1282 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/encode/qdf_compression - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "1282 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_compression",
+            "value": 634797,
+            "unit": "ns/op\t  70.19 MB/s\t  558234 B/op\t    3522 allocs/op",
+            "extra": "3794 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_compression - ns/op",
+            "value": 634797,
+            "unit": "ns/op",
+            "extra": "3794 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_compression - MB/s",
+            "value": 70.19,
+            "unit": "MB/s",
+            "extra": "3794 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_compression - B/op",
+            "value": 558234,
+            "unit": "B/op",
+            "extra": "3794 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_1024/decode/qdf_compression - allocs/op",
+            "value": 3522,
+            "unit": "allocs/op",
+            "extra": "3794 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json",
+            "value": 247154,
+            "unit": "ns/op\t 497.09 MB/s\t    122857 wire-B\t  123918 B/op\t       3 allocs/op",
+            "extra": "9027 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json - ns/op",
+            "value": 247154,
+            "unit": "ns/op",
+            "extra": "9027 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json - MB/s",
+            "value": 497.09,
+            "unit": "MB/s",
+            "extra": "9027 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json - wire-B",
+            "value": 122857,
+            "unit": "wire-B",
+            "extra": "9027 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json - B/op",
+            "value": 123918,
+            "unit": "B/op",
+            "extra": "9027 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "9027 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json",
+            "value": 582637,
+            "unit": "ns/op\t 210.86 MB/s\t  165350 B/op\t    1036 allocs/op",
+            "extra": "4005 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json - ns/op",
+            "value": 582637,
+            "unit": "ns/op",
+            "extra": "4005 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json - MB/s",
+            "value": 210.86,
+            "unit": "MB/s",
+            "extra": "4005 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json - B/op",
+            "value": 165350,
+            "unit": "B/op",
+            "extra": "4005 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json - allocs/op",
+            "value": 1036,
+            "unit": "allocs/op",
+            "extra": "4005 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2",
+            "value": 250952,
+            "unit": "ns/op\t 489.56 MB/s\t    122857 wire-B\t  123059 B/op\t       3 allocs/op",
+            "extra": "9266 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2 - ns/op",
+            "value": 250952,
+            "unit": "ns/op",
+            "extra": "9266 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2 - MB/s",
+            "value": 489.56,
+            "unit": "MB/s",
+            "extra": "9266 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2 - wire-B",
+            "value": 122857,
+            "unit": "wire-B",
+            "extra": "9266 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2 - B/op",
+            "value": 123059,
+            "unit": "B/op",
+            "extra": "9266 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2 - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "9266 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2",
+            "value": 463881,
+            "unit": "ns/op\t 264.85 MB/s\t  165351 B/op\t    1036 allocs/op",
+            "extra": "5029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2 - ns/op",
+            "value": 463881,
+            "unit": "ns/op",
+            "extra": "5029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2 - MB/s",
+            "value": 264.85,
+            "unit": "MB/s",
+            "extra": "5029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2 - B/op",
+            "value": 165351,
+            "unit": "B/op",
+            "extra": "5029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2 - allocs/op",
+            "value": 1036,
+            "unit": "allocs/op",
+            "extra": "5029 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2-compat",
+            "value": 246974,
+            "unit": "ns/op\t 497.45 MB/s\t    122857 wire-B\t  123329 B/op\t       3 allocs/op",
+            "extra": "9450 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2-compat - ns/op",
+            "value": 246974,
+            "unit": "ns/op",
+            "extra": "9450 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2-compat - MB/s",
+            "value": 497.45,
+            "unit": "MB/s",
+            "extra": "9450 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2-compat - wire-B",
+            "value": 122857,
+            "unit": "wire-B",
+            "extra": "9450 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2-compat - B/op",
+            "value": 123329,
+            "unit": "B/op",
+            "extra": "9450 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/json-v2-compat - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "9450 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2-compat",
+            "value": 583601,
+            "unit": "ns/op\t 210.52 MB/s\t  165351 B/op\t    1036 allocs/op",
+            "extra": "4012 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2-compat - ns/op",
+            "value": 583601,
+            "unit": "ns/op",
+            "extra": "4012 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2-compat - MB/s",
+            "value": 210.52,
+            "unit": "MB/s",
+            "extra": "4012 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2-compat - B/op",
+            "value": 165351,
+            "unit": "B/op",
+            "extra": "4012 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/json-v2-compat - allocs/op",
+            "value": 1036,
+            "unit": "allocs/op",
+            "extra": "4012 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/msgpack",
+            "value": 221790,
+            "unit": "ns/op\t 381.95 MB/s\t     84712 wire-B\t  262197 B/op\t      14 allocs/op",
+            "extra": "9608 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/msgpack - ns/op",
+            "value": 221790,
+            "unit": "ns/op",
+            "extra": "9608 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/msgpack - MB/s",
+            "value": 381.95,
+            "unit": "MB/s",
+            "extra": "9608 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/msgpack - wire-B",
+            "value": 84712,
+            "unit": "wire-B",
+            "extra": "9608 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/msgpack - B/op",
+            "value": 262197,
+            "unit": "B/op",
+            "extra": "9608 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/msgpack - allocs/op",
+            "value": 14,
+            "unit": "allocs/op",
+            "extra": "9608 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/msgpack",
+            "value": 333135,
+            "unit": "ns/op\t 254.29 MB/s\t  170348 B/op\t    2055 allocs/op",
+            "extra": "6940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/msgpack - ns/op",
+            "value": 333135,
+            "unit": "ns/op",
+            "extra": "6940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/msgpack - MB/s",
+            "value": 254.29,
+            "unit": "MB/s",
+            "extra": "6940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/msgpack - B/op",
+            "value": 170348,
+            "unit": "B/op",
+            "extra": "6940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/msgpack - allocs/op",
+            "value": 2055,
+            "unit": "allocs/op",
+            "extra": "6940 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_speed",
+            "value": 70327,
+            "unit": "ns/op\t1219.19 MB/s\t     85742 wire-B\t   90206 B/op\t       2 allocs/op",
+            "extra": "34233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_speed - ns/op",
+            "value": 70327,
+            "unit": "ns/op",
+            "extra": "34233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_speed - MB/s",
+            "value": 1219.19,
+            "unit": "MB/s",
+            "extra": "34233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_speed - wire-B",
+            "value": 85742,
+            "unit": "wire-B",
+            "extra": "34233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_speed - B/op",
+            "value": 90206,
+            "unit": "B/op",
+            "extra": "34233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "34233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_speed",
+            "value": 140984,
+            "unit": "ns/op\t 608.17 MB/s\t  112899 B/op\t    2051 allocs/op",
+            "extra": "17102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_speed - ns/op",
+            "value": 140984,
+            "unit": "ns/op",
+            "extra": "17102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_speed - MB/s",
+            "value": 608.17,
+            "unit": "MB/s",
+            "extra": "17102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_speed - B/op",
+            "value": 112899,
+            "unit": "B/op",
+            "extra": "17102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_speed - allocs/op",
+            "value": 2051,
+            "unit": "allocs/op",
+            "extra": "17102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_balanced",
+            "value": 65696,
+            "unit": "ns/op\t 603.54 MB/s\t     39650 wire-B\t   41070 B/op\t       2 allocs/op",
+            "extra": "36561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_balanced - ns/op",
+            "value": 65696,
+            "unit": "ns/op",
+            "extra": "36561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_balanced - MB/s",
+            "value": 603.54,
+            "unit": "MB/s",
+            "extra": "36561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_balanced - wire-B",
+            "value": 39650,
+            "unit": "wire-B",
+            "extra": "36561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_balanced - B/op",
+            "value": 41070,
+            "unit": "B/op",
+            "extra": "36561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_balanced - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "36561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_balanced",
+            "value": 74430,
+            "unit": "ns/op\t 532.72 MB/s\t  100344 B/op\t    1040 allocs/op",
+            "extra": "31982 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_balanced - ns/op",
+            "value": 74430,
+            "unit": "ns/op",
+            "extra": "31982 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_balanced - MB/s",
+            "value": 532.72,
+            "unit": "MB/s",
+            "extra": "31982 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_balanced - B/op",
+            "value": 100344,
+            "unit": "B/op",
+            "extra": "31982 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_balanced - allocs/op",
+            "value": 1040,
+            "unit": "allocs/op",
+            "extra": "31982 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_qpack",
+            "value": 70167,
+            "unit": "ns/op\t1221.97 MB/s\t     85742 wire-B\t   90206 B/op\t       2 allocs/op",
+            "extra": "34077 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_qpack - ns/op",
+            "value": 70167,
+            "unit": "ns/op",
+            "extra": "34077 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_qpack - MB/s",
+            "value": 1221.97,
+            "unit": "MB/s",
+            "extra": "34077 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_qpack - wire-B",
+            "value": 85742,
+            "unit": "wire-B",
+            "extra": "34077 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_qpack - B/op",
+            "value": 90206,
+            "unit": "B/op",
+            "extra": "34077 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "34077 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_qpack",
+            "value": 140379,
+            "unit": "ns/op\t 610.79 MB/s\t  112898 B/op\t    2051 allocs/op",
+            "extra": "17073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_qpack - ns/op",
+            "value": 140379,
+            "unit": "ns/op",
+            "extra": "17073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_qpack - MB/s",
+            "value": 610.79,
+            "unit": "MB/s",
+            "extra": "17073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_qpack - B/op",
+            "value": 112898,
+            "unit": "B/op",
+            "extra": "17073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_qpack - allocs/op",
+            "value": 2051,
+            "unit": "allocs/op",
+            "extra": "17073 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_compression",
+            "value": 283622,
+            "unit": "ns/op\t 139.80 MB/s\t     39650 wire-B\t  141588 B/op\t       5 allocs/op",
+            "extra": "8270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_compression - ns/op",
+            "value": 283622,
+            "unit": "ns/op",
+            "extra": "8270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_compression - MB/s",
+            "value": 139.8,
+            "unit": "MB/s",
+            "extra": "8270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_compression - wire-B",
+            "value": 39650,
+            "unit": "wire-B",
+            "extra": "8270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_compression - B/op",
+            "value": 141588,
+            "unit": "B/op",
+            "extra": "8270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/encode/qdf_compression - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "8270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_compression",
+            "value": 74595,
+            "unit": "ns/op\t 531.54 MB/s\t  100286 B/op\t    1040 allocs/op",
+            "extra": "31806 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_compression - ns/op",
+            "value": 74595,
+            "unit": "ns/op",
+            "extra": "31806 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_compression - MB/s",
+            "value": 531.54,
+            "unit": "MB/s",
+            "extra": "31806 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_compression - B/op",
+            "value": 100286,
+            "unit": "B/op",
+            "extra": "31806 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_1024/decode/qdf_compression - allocs/op",
+            "value": 1040,
+            "unit": "allocs/op",
+            "extra": "31806 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json",
+            "value": 5307,
+            "unit": "ns/op\t    1080 B/op\t      47 allocs/op",
+            "extra": "448510 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json - ns/op",
+            "value": 5307,
+            "unit": "ns/op",
+            "extra": "448510 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json - B/op",
+            "value": 1080,
+            "unit": "B/op",
+            "extra": "448510 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json - allocs/op",
+            "value": 47,
+            "unit": "allocs/op",
+            "extra": "448510 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json-v2",
+            "value": 3609,
+            "unit": "ns/op\t     600 B/op\t       7 allocs/op",
+            "extra": "683848 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json-v2 - ns/op",
+            "value": 3609,
+            "unit": "ns/op",
+            "extra": "683848 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json-v2 - B/op",
+            "value": 600,
+            "unit": "B/op",
+            "extra": "683848 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/json-v2 - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "683848 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/msgpack",
+            "value": 3116,
+            "unit": "ns/op\t    1536 B/op\t      46 allocs/op",
+            "extra": "773644 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/msgpack - ns/op",
+            "value": 3116,
+            "unit": "ns/op",
+            "extra": "773644 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/msgpack - B/op",
+            "value": 1536,
+            "unit": "B/op",
+            "extra": "773644 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/msgpack - allocs/op",
+            "value": 46,
+            "unit": "allocs/op",
+            "extra": "773644 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_fast",
+            "value": 1001,
+            "unit": "ns/op\t     368 B/op\t       2 allocs/op",
+            "extra": "2397181 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_fast - ns/op",
+            "value": 1001,
+            "unit": "ns/op",
+            "extra": "2397181 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_fast - B/op",
+            "value": 368,
+            "unit": "B/op",
+            "extra": "2397181 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2397181 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_dense",
+            "value": 1285,
+            "unit": "ns/op\t     368 B/op\t       2 allocs/op",
+            "extra": "1863816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_dense - ns/op",
+            "value": 1285,
+            "unit": "ns/op",
+            "extra": "1863816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_dense - B/op",
+            "value": 368,
+            "unit": "B/op",
+            "extra": "1863816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MapHeavy/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "1863816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json",
+            "value": 7977,
+            "unit": "ns/op\t    3920 B/op\t      35 allocs/op",
+            "extra": "296269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json - ns/op",
+            "value": 7977,
+            "unit": "ns/op",
+            "extra": "296269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json - B/op",
+            "value": 3920,
+            "unit": "B/op",
+            "extra": "296269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json - allocs/op",
+            "value": 35,
+            "unit": "allocs/op",
+            "extra": "296269 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json-v2",
+            "value": 7328,
+            "unit": "ns/op\t    3920 B/op\t      35 allocs/op",
+            "extra": "330657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json-v2 - ns/op",
+            "value": 7328,
+            "unit": "ns/op",
+            "extra": "330657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json-v2 - B/op",
+            "value": 3920,
+            "unit": "B/op",
+            "extra": "330657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/json-v2 - allocs/op",
+            "value": 35,
+            "unit": "allocs/op",
+            "extra": "330657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/msgpack",
+            "value": 5347,
+            "unit": "ns/op\t    3088 B/op\t     112 allocs/op",
+            "extra": "447220 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/msgpack - ns/op",
+            "value": 5347,
+            "unit": "ns/op",
+            "extra": "447220 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/msgpack - B/op",
+            "value": 3088,
+            "unit": "B/op",
+            "extra": "447220 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/msgpack - allocs/op",
+            "value": 112,
+            "unit": "allocs/op",
+            "extra": "447220 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/qdf_fast",
+            "value": 2407,
+            "unit": "ns/op\t    2358 B/op\t      33 allocs/op",
+            "extra": "978045 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/qdf_fast - ns/op",
+            "value": 2407,
+            "unit": "ns/op",
+            "extra": "978045 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/qdf_fast - B/op",
+            "value": 2358,
+            "unit": "B/op",
+            "extra": "978045 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy/qdf_fast - allocs/op",
+            "value": 33,
+            "unit": "allocs/op",
+            "extra": "978045 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json",
+            "value": 4335,
+            "unit": "ns/op\t    2333 B/op\t      34 allocs/op",
+            "extra": "549742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json - ns/op",
+            "value": 4335,
+            "unit": "ns/op",
+            "extra": "549742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json - B/op",
+            "value": 2333,
+            "unit": "B/op",
+            "extra": "549742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "549742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json-v2",
+            "value": 3946,
+            "unit": "ns/op\t    2333 B/op\t      34 allocs/op",
+            "extra": "605332 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json-v2 - ns/op",
+            "value": 3946,
+            "unit": "ns/op",
+            "extra": "605332 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json-v2 - B/op",
+            "value": 2333,
+            "unit": "B/op",
+            "extra": "605332 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/json-v2 - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "605332 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/msgpack",
+            "value": 1874,
+            "unit": "ns/op\t    1487 B/op\t      46 allocs/op",
+            "extra": "1278904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/msgpack - ns/op",
+            "value": 1874,
+            "unit": "ns/op",
+            "extra": "1278904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/msgpack - B/op",
+            "value": 1487,
+            "unit": "B/op",
+            "extra": "1278904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/msgpack - allocs/op",
+            "value": 46,
+            "unit": "allocs/op",
+            "extra": "1278904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/qdf_fast",
+            "value": 1434,
+            "unit": "ns/op\t    1403 B/op\t      26 allocs/op",
+            "extra": "1676161 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/qdf_fast - ns/op",
+            "value": 1434,
+            "unit": "ns/op",
+            "extra": "1676161 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/qdf_fast - B/op",
+            "value": 1403,
+            "unit": "B/op",
+            "extra": "1676161 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapHeavy_RepeatedKeys/qdf_fast - allocs/op",
+            "value": 26,
+            "unit": "allocs/op",
+            "extra": "1676161 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json",
+            "value": 0.1356,
+            "unit": "ns/op\t    401630 B/decode\t       0 B/op\t       0 allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json - ns/op",
+            "value": 0.1356,
+            "unit": "ns/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json - B/decode",
+            "value": 401630,
+            "unit": "B/decode",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json-v2",
+            "value": 0.1166,
+            "unit": "ns/op\t    401635 B/decode\t       0 B/op\t       0 allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json-v2 - ns/op",
+            "value": 0.1166,
+            "unit": "ns/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json-v2 - B/decode",
+            "value": 401635,
+            "unit": "B/decode",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json-v2 - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/json-v2 - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/msgpack",
+            "value": 0.08251,
+            "unit": "ns/op\t    407521 B/decode\t       0 B/op\t       0 allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/msgpack - ns/op",
+            "value": 0.08251,
+            "unit": "ns/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/msgpack - B/decode",
+            "value": 407521,
+            "unit": "B/decode",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/msgpack - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/msgpack - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/qdf_fast",
+            "value": 0.01257,
+            "unit": "ns/op\t    205995 B/decode\t       0 B/op\t       0 allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/qdf_fast - ns/op",
+            "value": 0.01257,
+            "unit": "ns/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/qdf_fast - B/decode",
+            "value": 205995,
+            "unit": "B/decode",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/qdf_fast - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMemory_DecodeLogBatch1k_Bytes/qdf_fast - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json",
+            "value": 2172,
+            "unit": "ns/op\t     504 B/op\t      21 allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json - ns/op",
+            "value": 2172,
+            "unit": "ns/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json - B/op",
+            "value": 504,
+            "unit": "B/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json - allocs/op",
+            "value": 21,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json-v2",
+            "value": 1544,
+            "unit": "ns/op\t     439 B/op\t      12 allocs/op",
+            "extra": "1553905 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json-v2 - ns/op",
+            "value": 1544,
+            "unit": "ns/op",
+            "extra": "1553905 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json-v2 - B/op",
+            "value": 439,
+            "unit": "B/op",
+            "extra": "1553905 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/json-v2 - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "1553905 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/qdf_fast",
+            "value": 586.8,
+            "unit": "ns/op\t     346 B/op\t       3 allocs/op",
+            "extra": "4016800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/qdf_fast - ns/op",
+            "value": 586.8,
+            "unit": "ns/op",
+            "extra": "4016800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/qdf_fast - B/op",
+            "value": 346,
+            "unit": "B/op",
+            "extra": "4016800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_MapStringAny_RepeatedKeys/qdf_fast - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "4016800 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNullableScatter",
+            "value": 153630,
+            "unit": "ns/op\t  393103 B/op\t      37 allocs/op",
+            "extra": "15709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNullableScatter - ns/op",
+            "value": 153630,
+            "unit": "ns/op",
+            "extra": "15709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNullableScatter - B/op",
+            "value": 393103,
+            "unit": "B/op",
+            "extra": "15709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNullableScatter - allocs/op",
+            "value": 37,
+            "unit": "allocs/op",
+            "extra": "15709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json",
+            "value": 399972,
+            "unit": "ns/op\t 383.13 MB/s\t    153243 wire-B\t  160352 B/op\t      23 allocs/op",
+            "extra": "5791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json - ns/op",
+            "value": 399972,
+            "unit": "ns/op",
+            "extra": "5791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json - MB/s",
+            "value": 383.13,
+            "unit": "MB/s",
+            "extra": "5791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json - wire-B",
+            "value": 153243,
+            "unit": "wire-B",
+            "extra": "5791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json - B/op",
+            "value": 160352,
+            "unit": "B/op",
+            "extra": "5791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json - allocs/op",
+            "value": 23,
+            "unit": "allocs/op",
+            "extra": "5791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json",
+            "value": 896216,
+            "unit": "ns/op\t 170.99 MB/s\t  244283 B/op\t    2334 allocs/op",
+            "extra": "2650 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json - ns/op",
+            "value": 896216,
+            "unit": "ns/op",
+            "extra": "2650 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json - MB/s",
+            "value": 170.99,
+            "unit": "MB/s",
+            "extra": "2650 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json - B/op",
+            "value": 244283,
+            "unit": "B/op",
+            "extra": "2650 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json - allocs/op",
+            "value": 2334,
+            "unit": "allocs/op",
+            "extra": "2650 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2",
+            "value": 405030,
+            "unit": "ns/op\t 378.35 MB/s\t    153243 wire-B\t  159591 B/op\t      11 allocs/op",
+            "extra": "5709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2 - ns/op",
+            "value": 405030,
+            "unit": "ns/op",
+            "extra": "5709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2 - MB/s",
+            "value": 378.35,
+            "unit": "MB/s",
+            "extra": "5709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2 - wire-B",
+            "value": 153243,
+            "unit": "wire-B",
+            "extra": "5709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2 - B/op",
+            "value": 159591,
+            "unit": "B/op",
+            "extra": "5709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2 - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "5709 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2",
+            "value": 727236,
+            "unit": "ns/op\t 210.72 MB/s\t  244283 B/op\t    2334 allocs/op",
+            "extra": "3272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2 - ns/op",
+            "value": 727236,
+            "unit": "ns/op",
+            "extra": "3272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2 - MB/s",
+            "value": 210.72,
+            "unit": "MB/s",
+            "extra": "3272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2 - B/op",
+            "value": 244283,
+            "unit": "B/op",
+            "extra": "3272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2 - allocs/op",
+            "value": 2334,
+            "unit": "allocs/op",
+            "extra": "3272 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2-compat",
+            "value": 402116,
+            "unit": "ns/op\t 381.09 MB/s\t    153243 wire-B\t  161395 B/op\t      23 allocs/op",
+            "extra": "5949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2-compat - ns/op",
+            "value": 402116,
+            "unit": "ns/op",
+            "extra": "5949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2-compat - MB/s",
+            "value": 381.09,
+            "unit": "MB/s",
+            "extra": "5949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2-compat - wire-B",
+            "value": 153243,
+            "unit": "wire-B",
+            "extra": "5949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2-compat - B/op",
+            "value": 161395,
+            "unit": "B/op",
+            "extra": "5949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/json-v2-compat - allocs/op",
+            "value": 23,
+            "unit": "allocs/op",
+            "extra": "5949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2-compat",
+            "value": 892661,
+            "unit": "ns/op\t 171.67 MB/s\t  244276 B/op\t    2334 allocs/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2-compat - ns/op",
+            "value": 892661,
+            "unit": "ns/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2-compat - MB/s",
+            "value": 171.67,
+            "unit": "MB/s",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2-compat - B/op",
+            "value": 244276,
+            "unit": "B/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/json-v2-compat - allocs/op",
+            "value": 2334,
+            "unit": "allocs/op",
+            "extra": "2630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/msgpack",
+            "value": 378968,
+            "unit": "ns/op\t 312.26 MB/s\t    118337 wire-B\t  262229 B/op\t      18 allocs/op",
+            "extra": "6211 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/msgpack - ns/op",
+            "value": 378968,
+            "unit": "ns/op",
+            "extra": "6211 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/msgpack - MB/s",
+            "value": 312.26,
+            "unit": "MB/s",
+            "extra": "6211 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/msgpack - wire-B",
+            "value": 118337,
+            "unit": "wire-B",
+            "extra": "6211 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/msgpack - B/op",
+            "value": 262229,
+            "unit": "B/op",
+            "extra": "6211 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/msgpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "6211 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/msgpack",
+            "value": 734593,
+            "unit": "ns/op\t 161.09 MB/s\t  303622 B/op\t    6931 allocs/op",
+            "extra": "3217 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/msgpack - ns/op",
+            "value": 734593,
+            "unit": "ns/op",
+            "extra": "3217 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/msgpack - MB/s",
+            "value": 161.09,
+            "unit": "MB/s",
+            "extra": "3217 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/msgpack - B/op",
+            "value": 303622,
+            "unit": "B/op",
+            "extra": "3217 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/msgpack - allocs/op",
+            "value": 6931,
+            "unit": "allocs/op",
+            "extra": "3217 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_speed",
+            "value": 131133,
+            "unit": "ns/op\t 918.39 MB/s\t    120431 wire-B\t  123836 B/op\t       2 allocs/op",
+            "extra": "18469 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_speed - ns/op",
+            "value": 131133,
+            "unit": "ns/op",
+            "extra": "18469 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_speed - MB/s",
+            "value": 918.39,
+            "unit": "MB/s",
+            "extra": "18469 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_speed - wire-B",
+            "value": 120431,
+            "unit": "wire-B",
+            "extra": "18469 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_speed - B/op",
+            "value": 123836,
+            "unit": "B/op",
+            "extra": "18469 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "18469 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_speed",
+            "value": 333984,
+            "unit": "ns/op\t 360.59 MB/s\t  180791 B/op\t    5733 allocs/op",
+            "extra": "6865 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_speed - ns/op",
+            "value": 333984,
+            "unit": "ns/op",
+            "extra": "6865 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_speed - MB/s",
+            "value": 360.59,
+            "unit": "MB/s",
+            "extra": "6865 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_speed - B/op",
+            "value": 180791,
+            "unit": "B/op",
+            "extra": "6865 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_speed - allocs/op",
+            "value": 5733,
+            "unit": "allocs/op",
+            "extra": "6865 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_balanced",
+            "value": 218144,
+            "unit": "ns/op\t 102.56 MB/s\t     22372 wire-B\t   24647 B/op\t       3 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_balanced - ns/op",
+            "value": 218144,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_balanced - MB/s",
+            "value": 102.56,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_balanced - wire-B",
+            "value": 22372,
+            "unit": "wire-B",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_balanced - B/op",
+            "value": 24647,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_balanced - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_balanced",
+            "value": 213333,
+            "unit": "ns/op\t 104.87 MB/s\t  130943 B/op\t    1623 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_balanced - ns/op",
+            "value": 213333,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_balanced - MB/s",
+            "value": 104.87,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_balanced - B/op",
+            "value": 130943,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_balanced - allocs/op",
+            "value": 1623,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_qpack",
+            "value": 128696,
+            "unit": "ns/op\t 935.78 MB/s\t    120431 wire-B\t  123757 B/op\t       2 allocs/op",
+            "extra": "18540 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_qpack - ns/op",
+            "value": 128696,
+            "unit": "ns/op",
+            "extra": "18540 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_qpack - MB/s",
+            "value": 935.78,
+            "unit": "MB/s",
+            "extra": "18540 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_qpack - wire-B",
+            "value": 120431,
+            "unit": "wire-B",
+            "extra": "18540 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_qpack - B/op",
+            "value": 123757,
+            "unit": "B/op",
+            "extra": "18540 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "18540 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_qpack",
+            "value": 331508,
+            "unit": "ns/op\t 363.28 MB/s\t  180785 B/op\t    5733 allocs/op",
+            "extra": "6993 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_qpack - ns/op",
+            "value": 331508,
+            "unit": "ns/op",
+            "extra": "6993 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_qpack - MB/s",
+            "value": 363.28,
+            "unit": "MB/s",
+            "extra": "6993 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_qpack - B/op",
+            "value": 180785,
+            "unit": "B/op",
+            "extra": "6993 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_qpack - allocs/op",
+            "value": 5733,
+            "unit": "allocs/op",
+            "extra": "6993 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_compression",
+            "value": 1057159,
+            "unit": "ns/op\t  20.34 MB/s\t     21499 wire-B\t  103117 B/op\t      21 allocs/op",
+            "extra": "2260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_compression - ns/op",
+            "value": 1057159,
+            "unit": "ns/op",
+            "extra": "2260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_compression - MB/s",
+            "value": 20.34,
+            "unit": "MB/s",
+            "extra": "2260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_compression - wire-B",
+            "value": 21499,
+            "unit": "wire-B",
+            "extra": "2260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_compression - B/op",
+            "value": 103117,
+            "unit": "B/op",
+            "extra": "2260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/encode/qdf_compression - allocs/op",
+            "value": 21,
+            "unit": "allocs/op",
+            "extra": "2260 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_compression",
+            "value": 316868,
+            "unit": "ns/op\t  67.85 MB/s\t  166666 B/op\t    2404 allocs/op",
+            "extra": "7279 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_compression - ns/op",
+            "value": 316868,
+            "unit": "ns/op",
+            "extra": "7279 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_compression - MB/s",
+            "value": 67.85,
+            "unit": "MB/s",
+            "extra": "7279 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_compression - B/op",
+            "value": 166666,
+            "unit": "B/op",
+            "extra": "7279 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x64/decode/qdf_compression - allocs/op",
+            "value": 2404,
+            "unit": "allocs/op",
+            "extra": "7279 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json",
+            "value": 2664348,
+            "unit": "ns/op\t 385.47 MB/s\t   1027033 wire-B\t 1044855 B/op\t      24 allocs/op",
+            "extra": "871 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json - ns/op",
+            "value": 2664348,
+            "unit": "ns/op",
+            "extra": "871 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json - MB/s",
+            "value": 385.47,
+            "unit": "MB/s",
+            "extra": "871 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json - wire-B",
+            "value": 1027033,
+            "unit": "wire-B",
+            "extra": "871 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json - B/op",
+            "value": 1044855,
+            "unit": "B/op",
+            "extra": "871 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json - allocs/op",
+            "value": 24,
+            "unit": "allocs/op",
+            "extra": "871 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json",
+            "value": 6136012,
+            "unit": "ns/op\t 167.38 MB/s\t 1644105 B/op\t   14881 allocs/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json - ns/op",
+            "value": 6136012,
+            "unit": "ns/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json - MB/s",
+            "value": 167.38,
+            "unit": "MB/s",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json - B/op",
+            "value": 1644105,
+            "unit": "B/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json - allocs/op",
+            "value": 14881,
+            "unit": "allocs/op",
+            "extra": "396 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2",
+            "value": 2668455,
+            "unit": "ns/op\t 384.88 MB/s\t   1027033 wire-B\t 1073993 B/op\t      11 allocs/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2 - ns/op",
+            "value": 2668455,
+            "unit": "ns/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2 - MB/s",
+            "value": 384.88,
+            "unit": "MB/s",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2 - wire-B",
+            "value": 1027033,
+            "unit": "wire-B",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2 - B/op",
+            "value": 1073993,
+            "unit": "B/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2 - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2",
+            "value": 4748459,
+            "unit": "ns/op\t 216.29 MB/s\t 1643986 B/op\t   14880 allocs/op",
+            "extra": "505 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2 - ns/op",
+            "value": 4748459,
+            "unit": "ns/op",
+            "extra": "505 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2 - MB/s",
+            "value": 216.29,
+            "unit": "MB/s",
+            "extra": "505 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2 - B/op",
+            "value": 1643986,
+            "unit": "B/op",
+            "extra": "505 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2 - allocs/op",
+            "value": 14880,
+            "unit": "allocs/op",
+            "extra": "505 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2-compat",
+            "value": 2656010,
+            "unit": "ns/op\t 386.68 MB/s\t   1027033 wire-B\t 1038749 B/op\t      24 allocs/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2-compat - ns/op",
+            "value": 2656010,
+            "unit": "ns/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2-compat - MB/s",
+            "value": 386.68,
+            "unit": "MB/s",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2-compat - wire-B",
+            "value": 1027033,
+            "unit": "wire-B",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2-compat - B/op",
+            "value": 1038749,
+            "unit": "B/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/json-v2-compat - allocs/op",
+            "value": 24,
+            "unit": "allocs/op",
+            "extra": "884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2-compat",
+            "value": 6028169,
+            "unit": "ns/op\t 170.37 MB/s\t 1644092 B/op\t   14881 allocs/op",
+            "extra": "394 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2-compat - ns/op",
+            "value": 6028169,
+            "unit": "ns/op",
+            "extra": "394 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2-compat - MB/s",
+            "value": 170.37,
+            "unit": "MB/s",
+            "extra": "394 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2-compat - B/op",
+            "value": 1644092,
+            "unit": "B/op",
+            "extra": "394 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/json-v2-compat - allocs/op",
+            "value": 14881,
+            "unit": "allocs/op",
+            "extra": "394 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/msgpack",
+            "value": 2425863,
+            "unit": "ns/op\t 326.97 MB/s\t    793192 wire-B\t 2097454 B/op\t      22 allocs/op",
+            "extra": "990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/msgpack - ns/op",
+            "value": 2425863,
+            "unit": "ns/op",
+            "extra": "990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/msgpack - MB/s",
+            "value": 326.97,
+            "unit": "MB/s",
+            "extra": "990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/msgpack - wire-B",
+            "value": 793192,
+            "unit": "wire-B",
+            "extra": "990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/msgpack - B/op",
+            "value": 2097454,
+            "unit": "B/op",
+            "extra": "990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/msgpack - allocs/op",
+            "value": 22,
+            "unit": "allocs/op",
+            "extra": "990 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/msgpack",
+            "value": 4939539,
+            "unit": "ns/op\t 160.58 MB/s\t 2024326 B/op\t   46058 allocs/op",
+            "extra": "483 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/msgpack - ns/op",
+            "value": 4939539,
+            "unit": "ns/op",
+            "extra": "483 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/msgpack - MB/s",
+            "value": 160.58,
+            "unit": "MB/s",
+            "extra": "483 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/msgpack - B/op",
+            "value": 2024326,
+            "unit": "B/op",
+            "extra": "483 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/msgpack - allocs/op",
+            "value": 46058,
+            "unit": "allocs/op",
+            "extra": "483 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_speed",
+            "value": 924841,
+            "unit": "ns/op\t 872.84 MB/s\t    807235 wire-B\t  959422 B/op\t       2 allocs/op",
+            "extra": "2476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_speed - ns/op",
+            "value": 924841,
+            "unit": "ns/op",
+            "extra": "2476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_speed - MB/s",
+            "value": 872.84,
+            "unit": "MB/s",
+            "extra": "2476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_speed - wire-B",
+            "value": 807235,
+            "unit": "wire-B",
+            "extra": "2476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_speed - B/op",
+            "value": 959422,
+            "unit": "B/op",
+            "extra": "2476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_speed - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2476 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_speed",
+            "value": 2318586,
+            "unit": "ns/op\t 348.16 MB/s\t 1205691 B/op\t   38334 allocs/op",
+            "extra": "1028 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_speed - ns/op",
+            "value": 2318586,
+            "unit": "ns/op",
+            "extra": "1028 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_speed - MB/s",
+            "value": 348.16,
+            "unit": "MB/s",
+            "extra": "1028 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_speed - B/op",
+            "value": 1205691,
+            "unit": "B/op",
+            "extra": "1028 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_speed - allocs/op",
+            "value": 38334,
+            "unit": "allocs/op",
+            "extra": "1028 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_balanced",
+            "value": 1170778,
+            "unit": "ns/op\t 117.69 MB/s\t    137785 wire-B\t  143903 B/op\t       3 allocs/op",
+            "extra": "1962 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_balanced - ns/op",
+            "value": 1170778,
+            "unit": "ns/op",
+            "extra": "1962 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_balanced - MB/s",
+            "value": 117.69,
+            "unit": "MB/s",
+            "extra": "1962 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_balanced - wire-B",
+            "value": 137785,
+            "unit": "wire-B",
+            "extra": "1962 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_balanced - B/op",
+            "value": 143903,
+            "unit": "B/op",
+            "extra": "1962 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_balanced - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "1962 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_balanced",
+            "value": 1497155,
+            "unit": "ns/op\t  92.03 MB/s\t  857403 B/op\t   10101 allocs/op",
+            "extra": "1603 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_balanced - ns/op",
+            "value": 1497155,
+            "unit": "ns/op",
+            "extra": "1603 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_balanced - MB/s",
+            "value": 92.03,
+            "unit": "MB/s",
+            "extra": "1603 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_balanced - B/op",
+            "value": 857403,
+            "unit": "B/op",
+            "extra": "1603 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_balanced - allocs/op",
+            "value": 10101,
+            "unit": "allocs/op",
+            "extra": "1603 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_qpack",
+            "value": 940258,
+            "unit": "ns/op\t 858.53 MB/s\t    807235 wire-B\t  959418 B/op\t       2 allocs/op",
+            "extra": "2490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_qpack - ns/op",
+            "value": 940258,
+            "unit": "ns/op",
+            "extra": "2490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_qpack - MB/s",
+            "value": 858.53,
+            "unit": "MB/s",
+            "extra": "2490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_qpack - wire-B",
+            "value": 807235,
+            "unit": "wire-B",
+            "extra": "2490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_qpack - B/op",
+            "value": 959418,
+            "unit": "B/op",
+            "extra": "2490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_qpack",
+            "value": 2359058,
+            "unit": "ns/op\t 342.19 MB/s\t 1205705 B/op\t   38334 allocs/op",
+            "extra": "1018 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_qpack - ns/op",
+            "value": 2359058,
+            "unit": "ns/op",
+            "extra": "1018 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_qpack - MB/s",
+            "value": 342.19,
+            "unit": "MB/s",
+            "extra": "1018 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_qpack - B/op",
+            "value": 1205705,
+            "unit": "B/op",
+            "extra": "1018 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_qpack - allocs/op",
+            "value": 38334,
+            "unit": "allocs/op",
+            "extra": "1018 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_compression",
+            "value": 3796984,
+            "unit": "ns/op\t  30.07 MB/s\t    114169 wire-B\t  632575 B/op\t      15 allocs/op",
+            "extra": "633 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_compression - ns/op",
+            "value": 3796984,
+            "unit": "ns/op",
+            "extra": "633 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_compression - MB/s",
+            "value": 30.07,
+            "unit": "MB/s",
+            "extra": "633 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_compression - wire-B",
+            "value": 114169,
+            "unit": "wire-B",
+            "extra": "633 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_compression - B/op",
+            "value": 632575,
+            "unit": "B/op",
+            "extra": "633 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/encode/qdf_compression - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "633 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_compression",
+            "value": 1839106,
+            "unit": "ns/op\t  62.08 MB/s\t 1038618 B/op\t   10108 allocs/op",
+            "extra": "1309 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_compression - ns/op",
+            "value": 1839106,
+            "unit": "ns/op",
+            "extra": "1309 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_compression - MB/s",
+            "value": 62.08,
+            "unit": "MB/s",
+            "extra": "1309 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_compression - B/op",
+            "value": 1038618,
+            "unit": "B/op",
+            "extra": "1309 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_4x512/decode/qdf_compression - allocs/op",
+            "value": 10108,
+            "unit": "allocs/op",
+            "extra": "1309 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/json",
+            "value": 469.3,
+            "unit": "ns/op\t 206.70 MB/s\t     272 B/op\t       3 allocs/op",
+            "extra": "5150630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/json - ns/op",
+            "value": 469.3,
+            "unit": "ns/op",
+            "extra": "5150630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/json - MB/s",
+            "value": 206.7,
+            "unit": "MB/s",
+            "extra": "5150630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/json - B/op",
+            "value": 272,
+            "unit": "B/op",
+            "extra": "5150630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "5150630 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/msgpack",
+            "value": 300.1,
+            "unit": "ns/op\t 209.91 MB/s\t     192 B/op\t       3 allocs/op",
+            "extra": "7999098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/msgpack - ns/op",
+            "value": 300.1,
+            "unit": "ns/op",
+            "extra": "7999098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/msgpack - MB/s",
+            "value": 209.91,
+            "unit": "MB/s",
+            "extra": "7999098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/msgpack - B/op",
+            "value": 192,
+            "unit": "B/op",
+            "extra": "7999098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/msgpack - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "7999098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/qdf",
+            "value": 187.3,
+            "unit": "ns/op\t 373.68 MB/s\t     160 B/op\t       2 allocs/op",
+            "extra": "12722118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/qdf - ns/op",
+            "value": 187.3,
+            "unit": "ns/op",
+            "extra": "12722118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/qdf - MB/s",
+            "value": 373.68,
+            "unit": "MB/s",
+            "extra": "12722118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/qdf - B/op",
+            "value": 160,
+            "unit": "B/op",
+            "extra": "12722118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "12722118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/json",
+            "value": 613.5,
+            "unit": "ns/op\t 158.12 MB/s\t      80 B/op\t       1 allocs/op",
+            "extra": "3899869 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/json - ns/op",
+            "value": 613.5,
+            "unit": "ns/op",
+            "extra": "3899869 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/json - MB/s",
+            "value": 158.12,
+            "unit": "MB/s",
+            "extra": "3899869 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/json - B/op",
+            "value": 80,
+            "unit": "B/op",
+            "extra": "3899869 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/json - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "3899869 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/msgpack",
+            "value": 411.6,
+            "unit": "ns/op\t 153.06 MB/s\t     160 B/op\t       4 allocs/op",
+            "extra": "5814261 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/msgpack - ns/op",
+            "value": 411.6,
+            "unit": "ns/op",
+            "extra": "5814261 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/msgpack - MB/s",
+            "value": 153.06,
+            "unit": "MB/s",
+            "extra": "5814261 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/msgpack - B/op",
+            "value": 160,
+            "unit": "B/op",
+            "extra": "5814261 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/msgpack - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "5814261 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/qdf",
+            "value": 190.9,
+            "unit": "ns/op\t 366.72 MB/s\t     112 B/op\t       3 allocs/op",
+            "extra": "12567009 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/qdf - ns/op",
+            "value": 190.9,
+            "unit": "ns/op",
+            "extra": "12567009 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/qdf - MB/s",
+            "value": 366.72,
+            "unit": "MB/s",
+            "extra": "12567009 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/qdf - B/op",
+            "value": 112,
+            "unit": "B/op",
+            "extra": "12567009 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_HotPath/hot_path/decode/qdf - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "12567009 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/json",
+            "value": 398501,
+            "unit": "ns/op\t 358.55 MB/s\t  149514 B/op\t       3 allocs/op",
+            "extra": "5894 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/json - ns/op",
+            "value": 398501,
+            "unit": "ns/op",
+            "extra": "5894 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/json - MB/s",
+            "value": 358.55,
+            "unit": "MB/s",
+            "extra": "5894 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/json - B/op",
+            "value": 149514,
+            "unit": "B/op",
+            "extra": "5894 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "5894 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/msgpack",
+            "value": 365036,
+            "unit": "ns/op\t 305.82 MB/s\t  286206 B/op\t    1014 allocs/op",
+            "extra": "6426 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/msgpack - ns/op",
+            "value": 365036,
+            "unit": "ns/op",
+            "extra": "6426 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/msgpack - MB/s",
+            "value": 305.82,
+            "unit": "MB/s",
+            "extra": "6426 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/msgpack - B/op",
+            "value": 286206,
+            "unit": "B/op",
+            "extra": "6426 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/msgpack - allocs/op",
+            "value": 1014,
+            "unit": "allocs/op",
+            "extra": "6426 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/qdf",
+            "value": 194680,
+            "unit": "ns/op\t 111.10 MB/s\t   21831 B/op\t       4 allocs/op",
+            "extra": "12884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/qdf - ns/op",
+            "value": 194680,
+            "unit": "ns/op",
+            "extra": "12884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/qdf - MB/s",
+            "value": 111.1,
+            "unit": "MB/s",
+            "extra": "12884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/qdf - B/op",
+            "value": 21831,
+            "unit": "B/op",
+            "extra": "12884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/encode/qdf - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "12884 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/json",
+            "value": 923691,
+            "unit": "ns/op\t 154.68 MB/s\t  473091 B/op\t    4082 allocs/op",
+            "extra": "2674 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/json - ns/op",
+            "value": 923691,
+            "unit": "ns/op",
+            "extra": "2674 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/json - MB/s",
+            "value": 154.68,
+            "unit": "MB/s",
+            "extra": "2674 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/json - B/op",
+            "value": 473091,
+            "unit": "B/op",
+            "extra": "2674 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/json - allocs/op",
+            "value": 4082,
+            "unit": "allocs/op",
+            "extra": "2674 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/msgpack",
+            "value": 631978,
+            "unit": "ns/op\t 176.65 MB/s\t  323894 B/op\t    8007 allocs/op",
+            "extra": "3807 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/msgpack - ns/op",
+            "value": 631978,
+            "unit": "ns/op",
+            "extra": "3807 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/msgpack - MB/s",
+            "value": 176.65,
+            "unit": "MB/s",
+            "extra": "3807 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/msgpack - B/op",
+            "value": 323894,
+            "unit": "B/op",
+            "extra": "3807 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/msgpack - allocs/op",
+            "value": 8007,
+            "unit": "allocs/op",
+            "extra": "3807 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/qdf",
+            "value": 121245,
+            "unit": "ns/op\t 178.38 MB/s\t  176314 B/op\t    2026 allocs/op",
+            "extra": "19892 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/qdf - ns/op",
+            "value": 121245,
+            "unit": "ns/op",
+            "extra": "19892 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/qdf - MB/s",
+            "value": 178.38,
+            "unit": "MB/s",
+            "extra": "19892 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/qdf - B/op",
+            "value": 176314,
+            "unit": "B/op",
+            "extra": "19892 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch/telemetry_1k/decode/qdf - allocs/op",
+            "value": 2026,
+            "unit": "allocs/op",
+            "extra": "19892 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch_PreIntern/telemetry_1k_preintern/encode/qdf",
+            "value": 117258,
+            "unit": "ns/op\t 184.45 MB/s\t      62 B/op\t       3 allocs/op",
+            "extra": "20545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch_PreIntern/telemetry_1k_preintern/encode/qdf - ns/op",
+            "value": 117258,
+            "unit": "ns/op",
+            "extra": "20545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch_PreIntern/telemetry_1k_preintern/encode/qdf - MB/s",
+            "value": 184.45,
+            "unit": "MB/s",
+            "extra": "20545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch_PreIntern/telemetry_1k_preintern/encode/qdf - B/op",
+            "value": 62,
+            "unit": "B/op",
+            "extra": "20545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_TelemetryBatch_PreIntern/telemetry_1k_preintern/encode/qdf - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "20545 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/json",
+            "value": 95761,
+            "unit": "ns/op\t 389.07 MB/s\t   41195 B/op\t       3 allocs/op",
+            "extra": "24975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/json - ns/op",
+            "value": 95761,
+            "unit": "ns/op",
+            "extra": "24975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/json - MB/s",
+            "value": 389.07,
+            "unit": "MB/s",
+            "extra": "24975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/json - B/op",
+            "value": 41195,
+            "unit": "B/op",
+            "extra": "24975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "24975 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/msgpack",
+            "value": 89349,
+            "unit": "ns/op\t 218.38 MB/s\t   65626 B/op\t      12 allocs/op",
+            "extra": "26776 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/msgpack - ns/op",
+            "value": 89349,
+            "unit": "ns/op",
+            "extra": "26776 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/msgpack - MB/s",
+            "value": 218.38,
+            "unit": "MB/s",
+            "extra": "26776 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/msgpack - B/op",
+            "value": 65626,
+            "unit": "B/op",
+            "extra": "26776 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/msgpack - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "26776 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/qdf",
+            "value": 3931,
+            "unit": "ns/op\t2134.53 MB/s\t    9573 B/op\t       2 allocs/op",
+            "extra": "613102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/qdf - ns/op",
+            "value": 3931,
+            "unit": "ns/op",
+            "extra": "613102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/qdf - MB/s",
+            "value": 2134.53,
+            "unit": "MB/s",
+            "extra": "613102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/qdf - B/op",
+            "value": 9573,
+            "unit": "B/op",
+            "extra": "613102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "613102 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/json",
+            "value": 215763,
+            "unit": "ns/op\t 172.68 MB/s\t   53843 B/op\t      34 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/json - ns/op",
+            "value": 215763,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/json - MB/s",
+            "value": 172.68,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/json - B/op",
+            "value": 53843,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/json - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/msgpack",
+            "value": 106773,
+            "unit": "ns/op\t 182.74 MB/s\t   35197 B/op\t      18 allocs/op",
+            "extra": "22442 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/msgpack - ns/op",
+            "value": 106773,
+            "unit": "ns/op",
+            "extra": "22442 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/msgpack - MB/s",
+            "value": 182.74,
+            "unit": "MB/s",
+            "extra": "22442 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/msgpack - B/op",
+            "value": 35197,
+            "unit": "B/op",
+            "extra": "22442 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/msgpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "22442 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/qdf",
+            "value": 4603,
+            "unit": "ns/op\t1822.97 MB/s\t   17523 B/op\t       5 allocs/op",
+            "extra": "523881 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/qdf - ns/op",
+            "value": 4603,
+            "unit": "ns/op",
+            "extra": "523881 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/qdf - MB/s",
+            "value": 1822.97,
+            "unit": "MB/s",
+            "extra": "523881 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/qdf - B/op",
+            "value": 17523,
+            "unit": "B/op",
+            "extra": "523881 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeries/metric_1024/decode/qdf - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "523881 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/json",
+            "value": 93178,
+            "unit": "ns/op\t 311.49 MB/s\t   32971 B/op\t       3 allocs/op",
+            "extra": "25556 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/json - ns/op",
+            "value": 93178,
+            "unit": "ns/op",
+            "extra": "25556 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/json - MB/s",
+            "value": 311.49,
+            "unit": "MB/s",
+            "extra": "25556 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/json - B/op",
+            "value": 32971,
+            "unit": "B/op",
+            "extra": "25556 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "25556 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/msgpack",
+            "value": 88173,
+            "unit": "ns/op\t 221.37 MB/s\t   65626 B/op\t      12 allocs/op",
+            "extra": "27190 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/msgpack - ns/op",
+            "value": 88173,
+            "unit": "ns/op",
+            "extra": "27190 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/msgpack - MB/s",
+            "value": 221.37,
+            "unit": "MB/s",
+            "extra": "27190 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/msgpack - B/op",
+            "value": 65626,
+            "unit": "B/op",
+            "extra": "27190 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/msgpack - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "27190 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/qdf",
+            "value": 3904,
+            "unit": "ns/op\t2150.97 MB/s\t    9573 B/op\t       2 allocs/op",
+            "extra": "603627 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/qdf - ns/op",
+            "value": 3904,
+            "unit": "ns/op",
+            "extra": "603627 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/qdf - MB/s",
+            "value": 2150.97,
+            "unit": "MB/s",
+            "extra": "603627 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/qdf - B/op",
+            "value": 9573,
+            "unit": "B/op",
+            "extra": "603627 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "603627 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/json",
+            "value": 184105,
+            "unit": "ns/op\t 157.65 MB/s\t   53842 B/op\t      34 allocs/op",
+            "extra": "12932 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/json - ns/op",
+            "value": 184105,
+            "unit": "ns/op",
+            "extra": "12932 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/json - MB/s",
+            "value": 157.65,
+            "unit": "MB/s",
+            "extra": "12932 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/json - B/op",
+            "value": 53842,
+            "unit": "B/op",
+            "extra": "12932 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/json - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "12932 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/msgpack",
+            "value": 105367,
+            "unit": "ns/op\t 185.25 MB/s\t   35205 B/op\t      18 allocs/op",
+            "extra": "22828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/msgpack - ns/op",
+            "value": 105367,
+            "unit": "ns/op",
+            "extra": "22828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/msgpack - MB/s",
+            "value": 185.25,
+            "unit": "MB/s",
+            "extra": "22828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/msgpack - B/op",
+            "value": 35205,
+            "unit": "B/op",
+            "extra": "22828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/msgpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "22828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/qdf",
+            "value": 4098,
+            "unit": "ns/op\t2049.49 MB/s\t   17531 B/op\t       5 allocs/op",
+            "extra": "580820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/qdf - ns/op",
+            "value": 4098,
+            "unit": "ns/op",
+            "extra": "580820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/qdf - MB/s",
+            "value": 2049.49,
+            "unit": "MB/s",
+            "extra": "580820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/qdf - B/op",
+            "value": 17531,
+            "unit": "B/op",
+            "extra": "580820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmooth/metric_smooth_1024/decode/qdf - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "580820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/json",
+            "value": 91580,
+            "unit": "ns/op\t 316.93 MB/s\t   32970 B/op\t       3 allocs/op",
+            "extra": "26169 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/json - ns/op",
+            "value": 91580,
+            "unit": "ns/op",
+            "extra": "26169 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/json - MB/s",
+            "value": 316.93,
+            "unit": "MB/s",
+            "extra": "26169 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/json - B/op",
+            "value": 32970,
+            "unit": "B/op",
+            "extra": "26169 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "26169 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/msgpack",
+            "value": 86840,
+            "unit": "ns/op\t 224.77 MB/s\t   65626 B/op\t      12 allocs/op",
+            "extra": "27818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/msgpack - ns/op",
+            "value": 86840,
+            "unit": "ns/op",
+            "extra": "27818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/msgpack - MB/s",
+            "value": 224.77,
+            "unit": "MB/s",
+            "extra": "27818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/msgpack - B/op",
+            "value": 65626,
+            "unit": "B/op",
+            "extra": "27818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/msgpack - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "27818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/qdf",
+            "value": 25659,
+            "unit": "ns/op\t  61.54 MB/s\t    6402 B/op\t       4 allocs/op",
+            "extra": "92949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/qdf - ns/op",
+            "value": 25659,
+            "unit": "ns/op",
+            "extra": "92949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/qdf - MB/s",
+            "value": 61.54,
+            "unit": "MB/s",
+            "extra": "92949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/qdf - B/op",
+            "value": 6402,
+            "unit": "B/op",
+            "extra": "92949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/encode/qdf - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "92949 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/json",
+            "value": 179256,
+            "unit": "ns/op\t 161.91 MB/s\t   53843 B/op\t      34 allocs/op",
+            "extra": "13410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/json - ns/op",
+            "value": 179256,
+            "unit": "ns/op",
+            "extra": "13410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/json - MB/s",
+            "value": 161.91,
+            "unit": "MB/s",
+            "extra": "13410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/json - B/op",
+            "value": 53843,
+            "unit": "B/op",
+            "extra": "13410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/json - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "13410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/msgpack",
+            "value": 104837,
+            "unit": "ns/op\t 186.18 MB/s\t   35205 B/op\t      18 allocs/op",
+            "extra": "22831 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/msgpack - ns/op",
+            "value": 104837,
+            "unit": "ns/op",
+            "extra": "22831 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/msgpack - MB/s",
+            "value": 186.18,
+            "unit": "MB/s",
+            "extra": "22831 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/msgpack - B/op",
+            "value": 35205,
+            "unit": "B/op",
+            "extra": "22831 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/msgpack - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "22831 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/qdf",
+            "value": 6755,
+            "unit": "ns/op\t 233.75 MB/s\t   17598 B/op\t       6 allocs/op",
+            "extra": "354728 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/qdf - ns/op",
+            "value": 6755,
+            "unit": "ns/op",
+            "extra": "354728 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/qdf - MB/s",
+            "value": 233.75,
+            "unit": "MB/s",
+            "extra": "354728 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/qdf - B/op",
+            "value": 17598,
+            "unit": "B/op",
+            "extra": "354728 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_MetricSeriesSmoothCompress/metric_smooth_1024_compress/decode/qdf - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "354728 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/json",
+            "value": 14852,
+            "unit": "ns/op\t 278.48 MB/s\t    4961 B/op\t       3 allocs/op",
+            "extra": "161328 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/json - ns/op",
+            "value": 14852,
+            "unit": "ns/op",
+            "extra": "161328 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/json - MB/s",
+            "value": 278.48,
+            "unit": "MB/s",
+            "extra": "161328 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/json - B/op",
+            "value": 4961,
+            "unit": "B/op",
+            "extra": "161328 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "161328 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/msgpack",
+            "value": 32905,
+            "unit": "ns/op\t 281.14 MB/s\t   32805 B/op\t      11 allocs/op",
+            "extra": "71995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/msgpack - ns/op",
+            "value": 32905,
+            "unit": "ns/op",
+            "extra": "71995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/msgpack - MB/s",
+            "value": 281.14,
+            "unit": "MB/s",
+            "extra": "71995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/msgpack - B/op",
+            "value": 32805,
+            "unit": "B/op",
+            "extra": "71995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/msgpack - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "71995 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/qdf",
+            "value": 4251,
+            "unit": "ns/op\t  23.29 MB/s\t     160 B/op\t       2 allocs/op",
+            "extra": "566270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/qdf - ns/op",
+            "value": 4251,
+            "unit": "ns/op",
+            "extra": "566270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/qdf - MB/s",
+            "value": 23.29,
+            "unit": "MB/s",
+            "extra": "566270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/qdf - B/op",
+            "value": 160,
+            "unit": "B/op",
+            "extra": "566270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "566270 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/json",
+            "value": 40805,
+            "unit": "ns/op\t 101.36 MB/s\t   25261 B/op\t      13 allocs/op",
+            "extra": "60128 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/json - ns/op",
+            "value": 40805,
+            "unit": "ns/op",
+            "extra": "60128 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/json - MB/s",
+            "value": 101.36,
+            "unit": "MB/s",
+            "extra": "60128 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/json - B/op",
+            "value": 25261,
+            "unit": "B/op",
+            "extra": "60128 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/json - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "60128 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/msgpack",
+            "value": 41048,
+            "unit": "ns/op\t 225.37 MB/s\t   16570 B/op\t       8 allocs/op",
+            "extra": "58668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/msgpack - ns/op",
+            "value": 41048,
+            "unit": "ns/op",
+            "extra": "58668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/msgpack - MB/s",
+            "value": 225.37,
+            "unit": "MB/s",
+            "extra": "58668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/msgpack - B/op",
+            "value": 16570,
+            "unit": "B/op",
+            "extra": "58668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/msgpack - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "58668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/qdf",
+            "value": 1998,
+            "unit": "ns/op\t  49.54 MB/s\t    8257 B/op\t       3 allocs/op",
+            "extra": "1200598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/qdf - ns/op",
+            "value": 1998,
+            "unit": "ns/op",
+            "extra": "1200598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/qdf - MB/s",
+            "value": 49.54,
+            "unit": "MB/s",
+            "extra": "1200598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/qdf - B/op",
+            "value": 8257,
+            "unit": "B/op",
+            "extra": "1200598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_StatusBatch/status_1024/decode/qdf - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "1200598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/json",
+            "value": 33929,
+            "unit": "ns/op\t 247.13 MB/s\t    9570 B/op\t       3 allocs/op",
+            "extra": "71037 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/json - ns/op",
+            "value": 33929,
+            "unit": "ns/op",
+            "extra": "71037 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/json - MB/s",
+            "value": 247.13,
+            "unit": "MB/s",
+            "extra": "71037 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/json - B/op",
+            "value": 9570,
+            "unit": "B/op",
+            "extra": "71037 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "71037 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/msgpack",
+            "value": 21024,
+            "unit": "ns/op\t 183.79 MB/s\t    8225 B/op\t       9 allocs/op",
+            "extra": "113251 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/msgpack - ns/op",
+            "value": 21024,
+            "unit": "ns/op",
+            "extra": "113251 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/msgpack - MB/s",
+            "value": 183.79,
+            "unit": "MB/s",
+            "extra": "113251 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/msgpack - B/op",
+            "value": 8225,
+            "unit": "B/op",
+            "extra": "113251 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/msgpack - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "113251 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/qdf",
+            "value": 676.8,
+            "unit": "ns/op\t4585.02 MB/s\t    3249 B/op\t       2 allocs/op",
+            "extra": "3445557 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/qdf - ns/op",
+            "value": 676.8,
+            "unit": "ns/op",
+            "extra": "3445557 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/qdf - MB/s",
+            "value": 4585.02,
+            "unit": "MB/s",
+            "extra": "3445557 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/qdf - B/op",
+            "value": 3249,
+            "unit": "B/op",
+            "extra": "3445557 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "3445557 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/json",
+            "value": 65436,
+            "unit": "ns/op\t 128.14 MB/s\t    7593 B/op\t      11 allocs/op",
+            "extra": "36663 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/json - ns/op",
+            "value": 65436,
+            "unit": "ns/op",
+            "extra": "36663 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/json - MB/s",
+            "value": 128.14,
+            "unit": "MB/s",
+            "extra": "36663 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/json - B/op",
+            "value": 7593,
+            "unit": "B/op",
+            "extra": "36663 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/json - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "36663 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/msgpack",
+            "value": 27772,
+            "unit": "ns/op\t 139.13 MB/s\t    6321 B/op\t       8 allocs/op",
+            "extra": "86118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/msgpack - ns/op",
+            "value": 27772,
+            "unit": "ns/op",
+            "extra": "86118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/msgpack - MB/s",
+            "value": 139.13,
+            "unit": "MB/s",
+            "extra": "86118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/msgpack - B/op",
+            "value": 6321,
+            "unit": "B/op",
+            "extra": "86118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/msgpack - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "86118 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/qdf",
+            "value": 627.7,
+            "unit": "ns/op\t4943.60 MB/s\t    3128 B/op\t       3 allocs/op",
+            "extra": "3797313 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/qdf - ns/op",
+            "value": 627.7,
+            "unit": "ns/op",
+            "extra": "3797313 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/qdf - MB/s",
+            "value": 4943.6,
+            "unit": "MB/s",
+            "extra": "3797313 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/qdf - B/op",
+            "value": 3128,
+            "unit": "B/op",
+            "extra": "3797313 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_EmbeddingVec/embed_768/decode/qdf - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3797313 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/json",
+            "value": 1789,
+            "unit": "ns/op\t 139.71 MB/s\t     544 B/op\t      16 allocs/op",
+            "extra": "1338306 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/json - ns/op",
+            "value": 1789,
+            "unit": "ns/op",
+            "extra": "1338306 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/json - MB/s",
+            "value": 139.71,
+            "unit": "MB/s",
+            "extra": "1338306 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/json - B/op",
+            "value": 544,
+            "unit": "B/op",
+            "extra": "1338306 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/json - allocs/op",
+            "value": 16,
+            "unit": "allocs/op",
+            "extra": "1338306 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/msgpack",
+            "value": 1121,
+            "unit": "ns/op\t 175.78 MB/s\t     680 B/op\t      15 allocs/op",
+            "extra": "2148097 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/msgpack - ns/op",
+            "value": 1121,
+            "unit": "ns/op",
+            "extra": "2148097 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/msgpack - MB/s",
+            "value": 175.78,
+            "unit": "MB/s",
+            "extra": "2148097 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/msgpack - B/op",
+            "value": 680,
+            "unit": "B/op",
+            "extra": "2148097 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/msgpack - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "2148097 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/qdf",
+            "value": 871.6,
+            "unit": "ns/op\t 258.14 MB/s\t     304 B/op\t       2 allocs/op",
+            "extra": "2773069 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/qdf - ns/op",
+            "value": 871.6,
+            "unit": "ns/op",
+            "extra": "2773069 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/qdf - MB/s",
+            "value": 258.14,
+            "unit": "MB/s",
+            "extra": "2773069 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/qdf - B/op",
+            "value": 304,
+            "unit": "B/op",
+            "extra": "2773069 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/encode/qdf - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "2773069 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/json",
+            "value": 2425,
+            "unit": "ns/op\t 103.11 MB/s\t     880 B/op\t      17 allocs/op",
+            "extra": "927038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/json - ns/op",
+            "value": 2425,
+            "unit": "ns/op",
+            "extra": "927038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/json - MB/s",
+            "value": 103.11,
+            "unit": "MB/s",
+            "extra": "927038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/json - B/op",
+            "value": 880,
+            "unit": "B/op",
+            "extra": "927038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/json - allocs/op",
+            "value": 17,
+            "unit": "allocs/op",
+            "extra": "927038 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/msgpack",
+            "value": 1828,
+            "unit": "ns/op\t 107.79 MB/s\t    1064 B/op\t      34 allocs/op",
+            "extra": "1301482 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/msgpack - ns/op",
+            "value": 1828,
+            "unit": "ns/op",
+            "extra": "1301482 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/msgpack - MB/s",
+            "value": 107.79,
+            "unit": "MB/s",
+            "extra": "1301482 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/msgpack - B/op",
+            "value": 1064,
+            "unit": "B/op",
+            "extra": "1301482 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/msgpack - allocs/op",
+            "value": 34,
+            "unit": "allocs/op",
+            "extra": "1301482 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/qdf",
+            "value": 1169,
+            "unit": "ns/op\t 192.46 MB/s\t     874 B/op\t      15 allocs/op",
+            "extra": "2056057 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/qdf - ns/op",
+            "value": 1169,
+            "unit": "ns/op",
+            "extra": "2056057 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/qdf - MB/s",
+            "value": 192.46,
+            "unit": "MB/s",
+            "extra": "2056057 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/qdf - B/op",
+            "value": 874,
+            "unit": "B/op",
+            "extra": "2056057 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Config/config/decode/qdf - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "2056057 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/json",
+            "value": 1951583,
+            "unit": "ns/op\t 366.26 MB/s\t  744902 B/op\t       3 allocs/op",
+            "extra": "1213 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/json - ns/op",
+            "value": 1951583,
+            "unit": "ns/op",
+            "extra": "1213 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/json - MB/s",
+            "value": 366.26,
+            "unit": "MB/s",
+            "extra": "1213 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/json - B/op",
+            "value": 744902,
+            "unit": "B/op",
+            "extra": "1213 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "1213 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/msgpack",
+            "value": 2031426,
+            "unit": "ns/op\t 274.93 MB/s\t 2217455 B/op\t    5018 allocs/op",
+            "extra": "1153 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/msgpack - ns/op",
+            "value": 2031426,
+            "unit": "ns/op",
+            "extra": "1153 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/msgpack - MB/s",
+            "value": 274.93,
+            "unit": "MB/s",
+            "extra": "1153 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/msgpack - B/op",
+            "value": 2217455,
+            "unit": "B/op",
+            "extra": "1153 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/msgpack - allocs/op",
+            "value": 5018,
+            "unit": "allocs/op",
+            "extra": "1153 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/qdf",
+            "value": 3111097,
+            "unit": "ns/op\t  26.06 MB/s\t  359511 B/op\t       9 allocs/op",
+            "extra": "763 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/qdf - ns/op",
+            "value": 3111097,
+            "unit": "ns/op",
+            "extra": "763 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/qdf - MB/s",
+            "value": 26.06,
+            "unit": "MB/s",
+            "extra": "763 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/qdf - B/op",
+            "value": 359511,
+            "unit": "B/op",
+            "extra": "763 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/encode/qdf - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "763 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/json",
+            "value": 5052479,
+            "unit": "ns/op\t 141.47 MB/s\t 2924940 B/op\t   20437 allocs/op",
+            "extra": "478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/json - ns/op",
+            "value": 5052479,
+            "unit": "ns/op",
+            "extra": "478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/json - MB/s",
+            "value": 141.47,
+            "unit": "MB/s",
+            "extra": "478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/json - B/op",
+            "value": 2924940,
+            "unit": "B/op",
+            "extra": "478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/json - allocs/op",
+            "value": 20437,
+            "unit": "allocs/op",
+            "extra": "478 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/msgpack",
+            "value": 3184012,
+            "unit": "ns/op\t 175.41 MB/s\t 1602202 B/op\t   40008 allocs/op",
+            "extra": "747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/msgpack - ns/op",
+            "value": 3184012,
+            "unit": "ns/op",
+            "extra": "747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/msgpack - MB/s",
+            "value": 175.41,
+            "unit": "MB/s",
+            "extra": "747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/msgpack - B/op",
+            "value": 1602202,
+            "unit": "B/op",
+            "extra": "747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/msgpack - allocs/op",
+            "value": 40008,
+            "unit": "allocs/op",
+            "extra": "747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/qdf",
+            "value": 912882,
+            "unit": "ns/op\t  88.82 MB/s\t  979861 B/op\t   10032 allocs/op",
+            "extra": "2605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/qdf - ns/op",
+            "value": 912882,
+            "unit": "ns/op",
+            "extra": "2605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/qdf - MB/s",
+            "value": 88.82,
+            "unit": "MB/s",
+            "extra": "2605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/qdf - B/op",
+            "value": 979861,
+            "unit": "B/op",
+            "extra": "2605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkProfile_Archive/archive_5k/decode/qdf - allocs/op",
+            "value": 10032,
+            "unit": "allocs/op",
+            "extra": "2605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/encode/protobuf",
+            "value": 127797,
+            "unit": "ns/op\t 164.19 MB/s\t     20983 wire-B\t   43584 B/op\t    1365 allocs/op",
+            "extra": "18801 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/encode/protobuf - ns/op",
+            "value": 127797,
+            "unit": "ns/op",
+            "extra": "18801 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/encode/protobuf - MB/s",
+            "value": 164.19,
+            "unit": "MB/s",
+            "extra": "18801 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/encode/protobuf - wire-B",
+            "value": 20983,
+            "unit": "wire-B",
+            "extra": "18801 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/encode/protobuf - B/op",
+            "value": 43584,
+            "unit": "B/op",
+            "extra": "18801 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/encode/protobuf - allocs/op",
+            "value": 1365,
+            "unit": "allocs/op",
+            "extra": "18801 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/decode/protobuf",
+            "value": 166823,
+            "unit": "ns/op\t 125.78 MB/s\t  137672 B/op\t    3893 allocs/op",
+            "extra": "14340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/decode/protobuf - ns/op",
+            "value": 166823,
+            "unit": "ns/op",
+            "extra": "14340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/decode/protobuf - MB/s",
+            "value": 125.78,
+            "unit": "MB/s",
+            "extra": "14340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/decode/protobuf - B/op",
+            "value": 137672,
+            "unit": "B/op",
+            "extra": "14340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64_PB/RTB_64/decode/protobuf - allocs/op",
+            "value": 3893,
+            "unit": "allocs/op",
+            "extra": "14340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/encode/protobuf",
+            "value": 2120888,
+            "unit": "ns/op\t 154.51 MB/s\t    327700 wire-B\t  677058 B/op\t   21325 allocs/op",
+            "extra": "1123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/encode/protobuf - ns/op",
+            "value": 2120888,
+            "unit": "ns/op",
+            "extra": "1123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/encode/protobuf - MB/s",
+            "value": 154.51,
+            "unit": "MB/s",
+            "extra": "1123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/encode/protobuf - wire-B",
+            "value": 327700,
+            "unit": "wire-B",
+            "extra": "1123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/encode/protobuf - B/op",
+            "value": 677058,
+            "unit": "B/op",
+            "extra": "1123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/encode/protobuf - allocs/op",
+            "value": 21325,
+            "unit": "allocs/op",
+            "extra": "1123 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/decode/protobuf",
+            "value": 2761528,
+            "unit": "ns/op\t 118.67 MB/s\t 2172585 B/op\t   60617 allocs/op",
+            "extra": "872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/decode/protobuf - ns/op",
+            "value": 2761528,
+            "unit": "ns/op",
+            "extra": "872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/decode/protobuf - MB/s",
+            "value": 118.67,
+            "unit": "MB/s",
+            "extra": "872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/decode/protobuf - B/op",
+            "value": 2172585,
+            "unit": "B/op",
+            "extra": "872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024_PB/RTB_1024/decode/protobuf - allocs/op",
+            "value": 60617,
+            "unit": "allocs/op",
+            "extra": "872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/encode/protobuf",
+            "value": 129317,
+            "unit": "ns/op\t1605.07 MB/s\t    207562 wire-B\t  219136 B/op\t     385 allocs/op",
+            "extra": "18546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/encode/protobuf - ns/op",
+            "value": 129317,
+            "unit": "ns/op",
+            "extra": "18546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/encode/protobuf - MB/s",
+            "value": 1605.07,
+            "unit": "MB/s",
+            "extra": "18546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/encode/protobuf - wire-B",
+            "value": 207562,
+            "unit": "wire-B",
+            "extra": "18546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/encode/protobuf - B/op",
+            "value": 219136,
+            "unit": "B/op",
+            "extra": "18546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/encode/protobuf - allocs/op",
+            "value": 385,
+            "unit": "allocs/op",
+            "extra": "18546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/decode/protobuf",
+            "value": 180076,
+            "unit": "ns/op\t1152.63 MB/s\t  220937 B/op\t     807 allocs/op",
+            "extra": "13053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/decode/protobuf - ns/op",
+            "value": 180076,
+            "unit": "ns/op",
+            "extra": "13053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/decode/protobuf - MB/s",
+            "value": 1152.63,
+            "unit": "MB/s",
+            "extra": "13053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/decode/protobuf - B/op",
+            "value": 220937,
+            "unit": "B/op",
+            "extra": "13053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkIoT_PB/IoT_32x256/decode/protobuf - allocs/op",
+            "value": 807,
+            "unit": "allocs/op",
+            "extra": "13053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/encode/protobuf",
+            "value": 1343755,
+            "unit": "ns/op\t 418.13 MB/s\t    561860 wire-B\t  566016 B/op\t      49 allocs/op",
+            "extra": "1750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/encode/protobuf - ns/op",
+            "value": 1343755,
+            "unit": "ns/op",
+            "extra": "1750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/encode/protobuf - MB/s",
+            "value": 418.13,
+            "unit": "MB/s",
+            "extra": "1750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/encode/protobuf - wire-B",
+            "value": 561860,
+            "unit": "wire-B",
+            "extra": "1750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/encode/protobuf - B/op",
+            "value": 566016,
+            "unit": "B/op",
+            "extra": "1750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/encode/protobuf - allocs/op",
+            "value": 49,
+            "unit": "allocs/op",
+            "extra": "1750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/decode/protobuf",
+            "value": 2634327,
+            "unit": "ns/op\t 213.28 MB/s\t 2047668 B/op\t   56278 allocs/op",
+            "extra": "915 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/decode/protobuf - ns/op",
+            "value": 2634327,
+            "unit": "ns/op",
+            "extra": "915 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/decode/protobuf - MB/s",
+            "value": 213.28,
+            "unit": "MB/s",
+            "extra": "915 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/decode/protobuf - B/op",
+            "value": 2047668,
+            "unit": "B/op",
+            "extra": "915 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOTLP_PB/OTLP_4x512/decode/protobuf - allocs/op",
+            "value": 56278,
+            "unit": "allocs/op",
+            "extra": "915 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/encode/protobuf",
+            "value": 977991,
+            "unit": "ns/op\t 160.00 MB/s\t    156479 wire-B\t  349826 B/op\t   11625 allocs/op",
+            "extra": "2430 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/encode/protobuf - ns/op",
+            "value": 977991,
+            "unit": "ns/op",
+            "extra": "2430 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/encode/protobuf - MB/s",
+            "value": 160,
+            "unit": "MB/s",
+            "extra": "2430 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/encode/protobuf - wire-B",
+            "value": 156479,
+            "unit": "wire-B",
+            "extra": "2430 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/encode/protobuf - B/op",
+            "value": 349826,
+            "unit": "B/op",
+            "extra": "2430 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/encode/protobuf - allocs/op",
+            "value": 11625,
+            "unit": "allocs/op",
+            "extra": "2430 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/decode/protobuf",
+            "value": 1114974,
+            "unit": "ns/op\t 140.34 MB/s\t  835061 B/op\t   25641 allocs/op",
+            "extra": "2106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/decode/protobuf - ns/op",
+            "value": 1114974,
+            "unit": "ns/op",
+            "extra": "2106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/decode/protobuf - MB/s",
+            "value": 140.34,
+            "unit": "MB/s",
+            "extra": "2106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/decode/protobuf - B/op",
+            "value": 835061,
+            "unit": "B/op",
+            "extra": "2106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLogs_PB/Logs_1024/decode/protobuf - allocs/op",
+            "value": 25641,
+            "unit": "allocs/op",
+            "extra": "2106 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/encode/protobuf",
+            "value": 81998,
+            "unit": "ns/op\t 792.43 MB/s\t     64978 wire-B\t   65536 B/op\t       1 allocs/op",
+            "extra": "29224 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/encode/protobuf - ns/op",
+            "value": 81998,
+            "unit": "ns/op",
+            "extra": "29224 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/encode/protobuf - MB/s",
+            "value": 792.43,
+            "unit": "MB/s",
+            "extra": "29224 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/encode/protobuf - wire-B",
+            "value": 64978,
+            "unit": "wire-B",
+            "extra": "29224 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/encode/protobuf - B/op",
+            "value": 65536,
+            "unit": "B/op",
+            "extra": "29224 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/encode/protobuf - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "29224 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/decode/protobuf",
+            "value": 179164,
+            "unit": "ns/op\t 362.67 MB/s\t  183832 B/op\t    3085 allocs/op",
+            "extra": "13407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/decode/protobuf - ns/op",
+            "value": 179164,
+            "unit": "ns/op",
+            "extra": "13407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/decode/protobuf - MB/s",
+            "value": 362.67,
+            "unit": "MB/s",
+            "extra": "13407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/decode/protobuf - B/op",
+            "value": 183832,
+            "unit": "B/op",
+            "extra": "13407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvents_PB/Events_1024/decode/protobuf - allocs/op",
+            "value": 3085,
+            "unit": "allocs/op",
+            "extra": "13407 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json",
+            "value": 34413,
+            "unit": "ns/op\t   11075 B/op\t       3 allocs/op",
+            "extra": "69578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json - ns/op",
+            "value": 34413,
+            "unit": "ns/op",
+            "extra": "69578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json - B/op",
+            "value": 11075,
+            "unit": "B/op",
+            "extra": "69578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "69578 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json-v2",
+            "value": 34537,
+            "unit": "ns/op\t   11075 B/op\t       3 allocs/op",
+            "extra": "70222 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json-v2 - ns/op",
+            "value": 34537,
+            "unit": "ns/op",
+            "extra": "70222 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json-v2 - B/op",
+            "value": 11075,
+            "unit": "B/op",
+            "extra": "70222 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/json-v2 - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "70222 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/msgpack",
+            "value": 46182,
+            "unit": "ns/op\t   32853 B/op\t      11 allocs/op",
+            "extra": "49845 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/msgpack - ns/op",
+            "value": 46182,
+            "unit": "ns/op",
+            "extra": "49845 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/msgpack - B/op",
+            "value": 32853,
+            "unit": "B/op",
+            "extra": "49845 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/msgpack - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "49845 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_fast",
+            "value": 6023,
+            "unit": "ns/op\t    6881 B/op\t       2 allocs/op",
+            "extra": "389094 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_fast - ns/op",
+            "value": 6023,
+            "unit": "ns/op",
+            "extra": "389094 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_fast - B/op",
+            "value": 6881,
+            "unit": "B/op",
+            "extra": "389094 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_fast - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "389094 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_qpack",
+            "value": 2290,
+            "unit": "ns/op\t    2400 B/op\t       2 allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_qpack - ns/op",
+            "value": 2290,
+            "unit": "ns/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_qpack - B/op",
+            "value": 2400,
+            "unit": "B/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_qpack - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_dense",
+            "value": 2480,
+            "unit": "ns/op\t    2401 B/op\t       2 allocs/op",
+            "extra": "966040 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_dense - ns/op",
+            "value": 2480,
+            "unit": "ns/op",
+            "extra": "966040 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_dense - B/op",
+            "value": 2401,
+            "unit": "B/op",
+            "extra": "966040 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Encode/qdf_dense - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "966040 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json",
+            "value": 76050,
+            "unit": "ns/op\t   21059 B/op\t      36 allocs/op",
+            "extra": "31816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json - ns/op",
+            "value": 76050,
+            "unit": "ns/op",
+            "extra": "31816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json - B/op",
+            "value": 21059,
+            "unit": "B/op",
+            "extra": "31816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json - allocs/op",
+            "value": 36,
+            "unit": "allocs/op",
+            "extra": "31816 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json-v2",
+            "value": 58781,
+            "unit": "ns/op\t   21059 B/op\t      36 allocs/op",
+            "extra": "41014 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json-v2 - ns/op",
+            "value": 58781,
+            "unit": "ns/op",
+            "extra": "41014 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json-v2 - B/op",
+            "value": 21059,
+            "unit": "B/op",
+            "extra": "41014 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/json-v2 - allocs/op",
+            "value": 36,
+            "unit": "allocs/op",
+            "extra": "41014 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/msgpack",
+            "value": 57666,
+            "unit": "ns/op\t   21427 B/op\t      22 allocs/op",
+            "extra": "41582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/msgpack - ns/op",
+            "value": 57666,
+            "unit": "ns/op",
+            "extra": "41582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/msgpack - B/op",
+            "value": 21427,
+            "unit": "B/op",
+            "extra": "41582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/msgpack - allocs/op",
+            "value": 22,
+            "unit": "allocs/op",
+            "extra": "41582 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_fast",
+            "value": 9226,
+            "unit": "ns/op\t   10593 B/op\t       5 allocs/op",
+            "extra": "263322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_fast - ns/op",
+            "value": 9226,
+            "unit": "ns/op",
+            "extra": "263322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_fast - B/op",
+            "value": 10593,
+            "unit": "B/op",
+            "extra": "263322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_fast - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "263322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_qpack",
+            "value": 2786,
+            "unit": "ns/op\t   10594 B/op\t       5 allocs/op",
+            "extra": "860242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_qpack - ns/op",
+            "value": 2786,
+            "unit": "ns/op",
+            "extra": "860242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_qpack - B/op",
+            "value": 10594,
+            "unit": "B/op",
+            "extra": "860242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_qpack - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "860242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_dense",
+            "value": 3105,
+            "unit": "ns/op\t   10660 B/op\t       6 allocs/op",
+            "extra": "789643 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_dense - ns/op",
+            "value": 3105,
+            "unit": "ns/op",
+            "extra": "789643 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_dense - B/op",
+            "value": 10660,
+            "unit": "B/op",
+            "extra": "789643 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQPack_Decode/qdf_dense - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "789643 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_1pct",
+            "value": 21636,
+            "unit": "ns/op\t  10.54 MB/s\t   51620 B/op\t      26 allocs/op",
+            "extra": "112322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_1pct - ns/op",
+            "value": 21636,
+            "unit": "ns/op",
+            "extra": "112322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_1pct - MB/s",
+            "value": 10.54,
+            "unit": "MB/s",
+            "extra": "112322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_1pct - B/op",
+            "value": 51620,
+            "unit": "B/op",
+            "extra": "112322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_1pct - allocs/op",
+            "value": 26,
+            "unit": "allocs/op",
+            "extra": "112322 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_50pct",
+            "value": 42940,
+            "unit": "ns/op\t   9.22 MB/s\t   76035 B/op\t      31 allocs/op",
+            "extra": "55662 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_50pct - ns/op",
+            "value": 42940,
+            "unit": "ns/op",
+            "extra": "55662 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_50pct - MB/s",
+            "value": 9.22,
+            "unit": "MB/s",
+            "extra": "55662 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_50pct - B/op",
+            "value": 76035,
+            "unit": "B/op",
+            "extra": "55662 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_50pct - allocs/op",
+            "value": 31,
+            "unit": "allocs/op",
+            "extra": "55662 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_100pct",
+            "value": 74852,
+            "unit": "ns/op\t  28.55 MB/s\t  159956 B/op\t      33 allocs/op",
+            "extra": "31968 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_100pct - ns/op",
+            "value": 74852,
+            "unit": "ns/op",
+            "extra": "31968 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_100pct - MB/s",
+            "value": 28.55,
+            "unit": "MB/s",
+            "extra": "31968 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_100pct - B/op",
+            "value": 159956,
+            "unit": "B/op",
+            "extra": "31968 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_Selectivity/hit_100pct - allocs/op",
+            "value": 33,
+            "unit": "allocs/op",
+            "extra": "31968 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQueryOrNot",
+            "value": 48396,
+            "unit": "ns/op\t   4.71 MB/s\t   95782 B/op\t      62 allocs/op",
+            "extra": "49960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQueryOrNot - ns/op",
+            "value": 48396,
+            "unit": "ns/op",
+            "extra": "49960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQueryOrNot - MB/s",
+            "value": 4.71,
+            "unit": "MB/s",
+            "extra": "49960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQueryOrNot - B/op",
+            "value": 95782,
+            "unit": "B/op",
+            "extra": "49960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQueryOrNot - allocs/op",
+            "value": 62,
+            "unit": "allocs/op",
+            "extra": "49960 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkColumnarFullDecode",
+            "value": 63651,
+            "unit": "ns/op\t  180618 B/op\t      10 allocs/op",
+            "extra": "36903 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkColumnarFullDecode - ns/op",
+            "value": 63651,
+            "unit": "ns/op",
+            "extra": "36903 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkColumnarFullDecode - B/op",
+            "value": 180618,
+            "unit": "B/op",
+            "extra": "36903 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkColumnarFullDecode - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "36903 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/pushdown",
+            "value": 21538,
+            "unit": "ns/op\t   51618 B/op\t      26 allocs/op",
+            "extra": "109550 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/pushdown - ns/op",
+            "value": 21538,
+            "unit": "ns/op",
+            "extra": "109550 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/pushdown - B/op",
+            "value": 51618,
+            "unit": "B/op",
+            "extra": "109550 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/pushdown - allocs/op",
+            "value": 26,
+            "unit": "allocs/op",
+            "extra": "109550 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/full_then_filter",
+            "value": 68942,
+            "unit": "ns/op\t  186974 B/op\t      16 allocs/op",
+            "extra": "34742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/full_then_filter - ns/op",
+            "value": 68942,
+            "unit": "ns/op",
+            "extra": "34742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/full_then_filter - B/op",
+            "value": 186974,
+            "unit": "B/op",
+            "extra": "34742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkQuery_VsFullManual/full_then_filter - allocs/op",
+            "value": 16,
+            "unit": "allocs/op",
+            "extra": "34742 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Balanced",
+            "value": 4850622,
+            "unit": "ns/op\t 2784375 B/op\t       3 allocs/op",
+            "extra": "484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Balanced - ns/op",
+            "value": 4850622,
+            "unit": "ns/op",
+            "extra": "484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Balanced - B/op",
+            "value": 2784375,
+            "unit": "B/op",
+            "extra": "484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Balanced - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "484 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Balanced",
+            "value": 6218134,
+            "unit": "ns/op\t 301.33 MB/s\t 4769300 B/op\t   89787 allocs/op",
+            "extra": "387 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Balanced - ns/op",
+            "value": 6218134,
+            "unit": "ns/op",
+            "extra": "387 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Balanced - MB/s",
+            "value": 301.33,
+            "unit": "MB/s",
+            "extra": "387 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Balanced - B/op",
+            "value": 4769300,
+            "unit": "B/op",
+            "extra": "387 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Balanced - allocs/op",
+            "value": 89787,
+            "unit": "allocs/op",
+            "extra": "387 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Compression",
+            "value": 16727034,
+            "unit": "ns/op\t 5558787 B/op\t      50 allocs/op",
+            "extra": "142 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Compression - ns/op",
+            "value": 16727034,
+            "unit": "ns/op",
+            "extra": "142 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Compression - B/op",
+            "value": 5558787,
+            "unit": "B/op",
+            "extra": "142 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Encode_Compression - allocs/op",
+            "value": 50,
+            "unit": "allocs/op",
+            "extra": "142 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Compression",
+            "value": 7029573,
+            "unit": "ns/op\t 116.20 MB/s\t 6601077 B/op\t   30715 allocs/op",
+            "extra": "340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Compression - ns/op",
+            "value": 7029573,
+            "unit": "ns/op",
+            "extra": "340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Compression - MB/s",
+            "value": 116.2,
+            "unit": "MB/s",
+            "extra": "340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Compression - B/op",
+            "value": 6601077,
+            "unit": "B/op",
+            "extra": "340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRealisticAD_Decode_Compression - allocs/op",
+            "value": 30715,
+            "unit": "allocs/op",
+            "extra": "340 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json",
+            "value": 1435,
+            "unit": "ns/op\t     263 B/op\t       7 allocs/op",
+            "extra": "1671756 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json - ns/op",
+            "value": 1435,
+            "unit": "ns/op",
+            "extra": "1671756 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json - B/op",
+            "value": 263,
+            "unit": "B/op",
+            "extra": "1671756 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "1671756 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json-v2",
+            "value": 1168,
+            "unit": "ns/op\t     263 B/op\t       7 allocs/op",
+            "extra": "2053724 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json-v2 - ns/op",
+            "value": 1168,
+            "unit": "ns/op",
+            "extra": "2053724 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json-v2 - B/op",
+            "value": 263,
+            "unit": "B/op",
+            "extra": "2053724 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/json-v2 - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "2053724 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/msgpack",
+            "value": 837.9,
+            "unit": "ns/op\t     312 B/op\t       9 allocs/op",
+            "extra": "2754672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/msgpack - ns/op",
+            "value": 837.9,
+            "unit": "ns/op",
+            "extra": "2754672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/msgpack - B/op",
+            "value": 312,
+            "unit": "B/op",
+            "extra": "2754672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/msgpack - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "2754672 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/qdf_fast",
+            "value": 661.9,
+            "unit": "ns/op\t     426 B/op\t       9 allocs/op",
+            "extra": "3645004 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/qdf_fast - ns/op",
+            "value": 661.9,
+            "unit": "ns/op",
+            "extra": "3645004 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/qdf_fast - B/op",
+            "value": 426,
+            "unit": "B/op",
+            "extra": "3645004 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecode_UniqueLog/qdf_fast - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "3645004 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json",
+            "value": 698,
+            "unit": "ns/op\t     263 B/op\t       7 allocs/op",
+            "extra": "3493836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json - ns/op",
+            "value": 698,
+            "unit": "ns/op",
+            "extra": "3493836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json - B/op",
+            "value": 263,
+            "unit": "B/op",
+            "extra": "3493836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "3493836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json-v2",
+            "value": 577.1,
+            "unit": "ns/op\t     263 B/op\t       7 allocs/op",
+            "extra": "4196916 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json-v2 - ns/op",
+            "value": 577.1,
+            "unit": "ns/op",
+            "extra": "4196916 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json-v2 - B/op",
+            "value": 263,
+            "unit": "B/op",
+            "extra": "4196916 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/json-v2 - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "4196916 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/msgpack",
+            "value": 447.6,
+            "unit": "ns/op\t     312 B/op\t       9 allocs/op",
+            "extra": "5622370 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/msgpack - ns/op",
+            "value": 447.6,
+            "unit": "ns/op",
+            "extra": "5622370 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/msgpack - B/op",
+            "value": 312,
+            "unit": "B/op",
+            "extra": "5622370 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/msgpack - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "5622370 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/qdf_fast",
+            "value": 424.4,
+            "unit": "ns/op\t     427 B/op\t       9 allocs/op",
+            "extra": "5606802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/qdf_fast - ns/op",
+            "value": 424.4,
+            "unit": "ns/op",
+            "extra": "5606802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/qdf_fast - B/op",
+            "value": 427,
+            "unit": "B/op",
+            "extra": "5606802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDecodeParallel_UniqueLog/qdf_fast - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "5606802 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStream_LogBatch1k_Dense/encode_stream_dense",
+            "value": 459749,
+            "unit": "ns/op\t 191.72 MB/s\t  625616 B/op\t    1052 allocs/op",
+            "extra": "5188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStream_LogBatch1k_Dense/encode_stream_dense - ns/op",
+            "value": 459749,
+            "unit": "ns/op",
+            "extra": "5188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStream_LogBatch1k_Dense/encode_stream_dense - MB/s",
+            "value": 191.72,
+            "unit": "MB/s",
+            "extra": "5188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStream_LogBatch1k_Dense/encode_stream_dense - B/op",
+            "value": 625616,
+            "unit": "B/op",
+            "extra": "5188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStream_LogBatch1k_Dense/encode_stream_dense - allocs/op",
+            "value": 1052,
+            "unit": "allocs/op",
+            "extra": "5188 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json",
+            "value": 1741,
+            "unit": "ns/op\t     752 B/op\t      13 allocs/op",
+            "extra": "1380598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json - ns/op",
+            "value": 1741,
+            "unit": "ns/op",
+            "extra": "1380598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json - B/op",
+            "value": 752,
+            "unit": "B/op",
+            "extra": "1380598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1380598 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json-v2",
+            "value": 1754,
+            "unit": "ns/op\t     752 B/op\t      13 allocs/op",
+            "extra": "1367810 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json-v2 - ns/op",
+            "value": 1754,
+            "unit": "ns/op",
+            "extra": "1367810 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json-v2 - B/op",
+            "value": 752,
+            "unit": "B/op",
+            "extra": "1367810 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/json-v2 - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1367810 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/msgpack",
+            "value": 1621,
+            "unit": "ns/op\t    1008 B/op\t      17 allocs/op",
+            "extra": "1480635 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/msgpack - ns/op",
+            "value": 1621,
+            "unit": "ns/op",
+            "extra": "1480635 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/msgpack - B/op",
+            "value": 1008,
+            "unit": "B/op",
+            "extra": "1480635 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/msgpack - allocs/op",
+            "value": 17,
+            "unit": "allocs/op",
+            "extra": "1480635 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/qdf_fast",
+            "value": 1320,
+            "unit": "ns/op\t     697 B/op\t      13 allocs/op",
+            "extra": "1813818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/qdf_fast - ns/op",
+            "value": 1320,
+            "unit": "ns/op",
+            "extra": "1813818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/qdf_fast - B/op",
+            "value": 697,
+            "unit": "B/op",
+            "extra": "1813818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_UniqueLog/qdf_fast - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1813818 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json",
+            "value": 1012,
+            "unit": "ns/op\t     426 B/op\t       5 allocs/op",
+            "extra": "2372036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json - ns/op",
+            "value": 1012,
+            "unit": "ns/op",
+            "extra": "2372036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json - B/op",
+            "value": 426,
+            "unit": "B/op",
+            "extra": "2372036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "2372036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json-v2",
+            "value": 1010,
+            "unit": "ns/op\t     426 B/op\t       5 allocs/op",
+            "extra": "2383384 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json-v2 - ns/op",
+            "value": 1010,
+            "unit": "ns/op",
+            "extra": "2383384 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json-v2 - B/op",
+            "value": 426,
+            "unit": "B/op",
+            "extra": "2383384 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/json-v2 - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "2383384 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/msgpack",
+            "value": 822.7,
+            "unit": "ns/op\t     538 B/op\t       7 allocs/op",
+            "extra": "2922078 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/msgpack - ns/op",
+            "value": 822.7,
+            "unit": "ns/op",
+            "extra": "2922078 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/msgpack - B/op",
+            "value": 538,
+            "unit": "B/op",
+            "extra": "2922078 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/msgpack - allocs/op",
+            "value": 7,
+            "unit": "allocs/op",
+            "extra": "2922078 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/qdf_fast",
+            "value": 584.1,
+            "unit": "ns/op\t     314 B/op\t       4 allocs/op",
+            "extra": "4117948 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/qdf_fast - ns/op",
+            "value": 584.1,
+            "unit": "ns/op",
+            "extra": "4117948 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/qdf_fast - B/op",
+            "value": 314,
+            "unit": "B/op",
+            "extra": "4117948 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_MixedTypes/qdf_fast - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "4117948 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json",
+            "value": 288406,
+            "unit": "ns/op\t  178914 B/op\t       5 allocs/op",
+            "extra": "7862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json - ns/op",
+            "value": 288406,
+            "unit": "ns/op",
+            "extra": "7862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json - B/op",
+            "value": 178914,
+            "unit": "B/op",
+            "extra": "7862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "7862 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json-v2",
+            "value": 286835,
+            "unit": "ns/op\t  179431 B/op\t       5 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json-v2 - ns/op",
+            "value": 286835,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json-v2 - B/op",
+            "value": 179431,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/json-v2 - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/msgpack",
+            "value": 195525,
+            "unit": "ns/op\t  191759 B/op\t      10 allocs/op",
+            "extra": "12289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/msgpack - ns/op",
+            "value": 195525,
+            "unit": "ns/op",
+            "extra": "12289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/msgpack - B/op",
+            "value": 191759,
+            "unit": "B/op",
+            "extra": "12289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/msgpack - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "12289 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/qdf_fast",
+            "value": 76892,
+            "unit": "ns/op\t   92912 B/op\t       3 allocs/op",
+            "extra": "31423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/qdf_fast - ns/op",
+            "value": 76892,
+            "unit": "ns/op",
+            "extra": "31423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/qdf_fast - B/op",
+            "value": 92912,
+            "unit": "B/op",
+            "extra": "31423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncode_RandomSize/qdf_fast - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "31423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json",
+            "value": 919.8,
+            "unit": "ns/op\t     752 B/op\t      13 allocs/op",
+            "extra": "2584782 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json - ns/op",
+            "value": 919.8,
+            "unit": "ns/op",
+            "extra": "2584782 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json - B/op",
+            "value": 752,
+            "unit": "B/op",
+            "extra": "2584782 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "2584782 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json-v2",
+            "value": 907.7,
+            "unit": "ns/op\t     752 B/op\t      13 allocs/op",
+            "extra": "2579359 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json-v2 - ns/op",
+            "value": 907.7,
+            "unit": "ns/op",
+            "extra": "2579359 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json-v2 - B/op",
+            "value": 752,
+            "unit": "B/op",
+            "extra": "2579359 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/json-v2 - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "2579359 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/msgpack",
+            "value": 887,
+            "unit": "ns/op\t    1008 B/op\t      17 allocs/op",
+            "extra": "2738767 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/msgpack - ns/op",
+            "value": 887,
+            "unit": "ns/op",
+            "extra": "2738767 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/msgpack - B/op",
+            "value": 1008,
+            "unit": "B/op",
+            "extra": "2738767 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/msgpack - allocs/op",
+            "value": 17,
+            "unit": "allocs/op",
+            "extra": "2738767 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/qdf_fast",
+            "value": 790.2,
+            "unit": "ns/op\t     697 B/op\t      13 allocs/op",
+            "extra": "3278420 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/qdf_fast - ns/op",
+            "value": 790.2,
+            "unit": "ns/op",
+            "extra": "3278420 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/qdf_fast - B/op",
+            "value": 697,
+            "unit": "B/op",
+            "extra": "3278420 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEncodeParallel_UniqueLog/qdf_fast - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "3278420 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json",
+            "value": 177288,
+            "unit": "ns/op\t 200.93 MB/s\t     35623 wire-B\t   51341 B/op\t     647 allocs/op",
+            "extra": "13479 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json - ns/op",
+            "value": 177288,
+            "unit": "ns/op",
+            "extra": "13479 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json - MB/s",
+            "value": 200.93,
+            "unit": "MB/s",
+            "extra": "13479 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json - wire-B",
+            "value": 35623,
+            "unit": "wire-B",
+            "extra": "13479 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json - B/op",
+            "value": 51341,
+            "unit": "B/op",
+            "extra": "13479 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json - allocs/op",
+            "value": 647,
+            "unit": "allocs/op",
+            "extra": "13479 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json",
+            "value": 344480,
+            "unit": "ns/op\t 103.41 MB/s\t  121027 B/op\t    1676 allocs/op",
+            "extra": "6760 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json - ns/op",
+            "value": 344480,
+            "unit": "ns/op",
+            "extra": "6760 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json - MB/s",
+            "value": 103.41,
+            "unit": "MB/s",
+            "extra": "6760 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json - B/op",
+            "value": 121027,
+            "unit": "B/op",
+            "extra": "6760 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json - allocs/op",
+            "value": 1676,
+            "unit": "allocs/op",
+            "extra": "6760 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2",
+            "value": 162395,
+            "unit": "ns/op\t 219.36 MB/s\t     35623 wire-B\t   46156 B/op\t     323 allocs/op",
+            "extra": "14850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2 - ns/op",
+            "value": 162395,
+            "unit": "ns/op",
+            "extra": "14850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2 - MB/s",
+            "value": 219.36,
+            "unit": "MB/s",
+            "extra": "14850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2 - wire-B",
+            "value": 35623,
+            "unit": "wire-B",
+            "extra": "14850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2 - B/op",
+            "value": 46156,
+            "unit": "B/op",
+            "extra": "14850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2 - allocs/op",
+            "value": 323,
+            "unit": "allocs/op",
+            "extra": "14850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2",
+            "value": 302103,
+            "unit": "ns/op\t 117.92 MB/s\t  121026 B/op\t    1674 allocs/op",
+            "extra": "7648 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2 - ns/op",
+            "value": 302103,
+            "unit": "ns/op",
+            "extra": "7648 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2 - MB/s",
+            "value": 117.92,
+            "unit": "MB/s",
+            "extra": "7648 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2 - B/op",
+            "value": 121026,
+            "unit": "B/op",
+            "extra": "7648 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2 - allocs/op",
+            "value": 1674,
+            "unit": "allocs/op",
+            "extra": "7648 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2-compat",
+            "value": 177293,
+            "unit": "ns/op\t 200.93 MB/s\t     35623 wire-B\t   51342 B/op\t     647 allocs/op",
+            "extra": "13489 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2-compat - ns/op",
+            "value": 177293,
+            "unit": "ns/op",
+            "extra": "13489 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2-compat - MB/s",
+            "value": 200.93,
+            "unit": "MB/s",
+            "extra": "13489 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2-compat - wire-B",
+            "value": 35623,
+            "unit": "wire-B",
+            "extra": "13489 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2-compat - B/op",
+            "value": 51342,
+            "unit": "B/op",
+            "extra": "13489 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/json-v2-compat - allocs/op",
+            "value": 647,
+            "unit": "allocs/op",
+            "extra": "13489 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2-compat",
+            "value": 344246,
+            "unit": "ns/op\t 103.48 MB/s\t  121026 B/op\t    1676 allocs/op",
+            "extra": "6722 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2-compat - ns/op",
+            "value": 344246,
+            "unit": "ns/op",
+            "extra": "6722 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2-compat - MB/s",
+            "value": 103.48,
+            "unit": "MB/s",
+            "extra": "6722 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2-compat - B/op",
+            "value": 121026,
+            "unit": "B/op",
+            "extra": "6722 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/json-v2-compat - allocs/op",
+            "value": 1676,
+            "unit": "allocs/op",
+            "extra": "6722 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/msgpack",
+            "value": 112273,
+            "unit": "ns/op\t 243.14 MB/s\t     27298 wire-B\t   72213 B/op\t     396 allocs/op",
+            "extra": "21318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/msgpack - ns/op",
+            "value": 112273,
+            "unit": "ns/op",
+            "extra": "21318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/msgpack - MB/s",
+            "value": 243.14,
+            "unit": "MB/s",
+            "extra": "21318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/msgpack - wire-B",
+            "value": 27298,
+            "unit": "wire-B",
+            "extra": "21318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/msgpack - B/op",
+            "value": 72213,
+            "unit": "B/op",
+            "extra": "21318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/msgpack - allocs/op",
+            "value": 396,
+            "unit": "allocs/op",
+            "extra": "21318 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/msgpack",
+            "value": 213116,
+            "unit": "ns/op\t 128.09 MB/s\t  122439 B/op\t    2224 allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/msgpack - ns/op",
+            "value": 213116,
+            "unit": "ns/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/msgpack - MB/s",
+            "value": 128.09,
+            "unit": "MB/s",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/msgpack - B/op",
+            "value": 122439,
+            "unit": "B/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/msgpack - allocs/op",
+            "value": 2224,
+            "unit": "allocs/op",
+            "extra": "10000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_speed",
+            "value": 43877,
+            "unit": "ns/op\t 633.93 MB/s\t     27815 wire-B\t   28733 B/op\t       3 allocs/op",
+            "extra": "54091 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_speed - ns/op",
+            "value": 43877,
+            "unit": "ns/op",
+            "extra": "54091 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_speed - MB/s",
+            "value": 633.93,
+            "unit": "MB/s",
+            "extra": "54091 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_speed - wire-B",
+            "value": 27815,
+            "unit": "wire-B",
+            "extra": "54091 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_speed - B/op",
+            "value": 28733,
+            "unit": "B/op",
+            "extra": "54091 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_speed - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "54091 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_speed",
+            "value": 110549,
+            "unit": "ns/op\t 251.61 MB/s\t   94330 B/op\t    1690 allocs/op",
+            "extra": "22023 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_speed - ns/op",
+            "value": 110549,
+            "unit": "ns/op",
+            "extra": "22023 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_speed - MB/s",
+            "value": 251.61,
+            "unit": "MB/s",
+            "extra": "22023 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_speed - B/op",
+            "value": 94330,
+            "unit": "B/op",
+            "extra": "22023 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_speed - allocs/op",
+            "value": 1690,
+            "unit": "allocs/op",
+            "extra": "22023 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_balanced",
+            "value": 60364,
+            "unit": "ns/op\t 271.21 MB/s\t     16371 wire-B\t   16455 B/op\t       4 allocs/op",
+            "extra": "38992 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_balanced - ns/op",
+            "value": 60364,
+            "unit": "ns/op",
+            "extra": "38992 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_balanced - MB/s",
+            "value": 271.21,
+            "unit": "MB/s",
+            "extra": "38992 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_balanced - wire-B",
+            "value": 16371,
+            "unit": "wire-B",
+            "extra": "38992 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_balanced - B/op",
+            "value": 16455,
+            "unit": "B/op",
+            "extra": "38992 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_balanced - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "38992 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_balanced",
+            "value": 108320,
+            "unit": "ns/op\t 151.14 MB/s\t   93139 B/op\t    1429 allocs/op",
+            "extra": "22203 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_balanced - ns/op",
+            "value": 108320,
+            "unit": "ns/op",
+            "extra": "22203 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_balanced - MB/s",
+            "value": 151.14,
+            "unit": "MB/s",
+            "extra": "22203 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_balanced - B/op",
+            "value": 93139,
+            "unit": "B/op",
+            "extra": "22203 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_balanced - allocs/op",
+            "value": 1429,
+            "unit": "allocs/op",
+            "extra": "22203 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_qpack",
+            "value": 43533,
+            "unit": "ns/op\t 638.94 MB/s\t     27815 wire-B\t   28734 B/op\t       3 allocs/op",
+            "extra": "54513 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_qpack - ns/op",
+            "value": 43533,
+            "unit": "ns/op",
+            "extra": "54513 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_qpack - MB/s",
+            "value": 638.94,
+            "unit": "MB/s",
+            "extra": "54513 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_qpack - wire-B",
+            "value": 27815,
+            "unit": "wire-B",
+            "extra": "54513 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_qpack - B/op",
+            "value": 28734,
+            "unit": "B/op",
+            "extra": "54513 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_qpack - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "54513 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_qpack",
+            "value": 108862,
+            "unit": "ns/op\t 255.51 MB/s\t   94309 B/op\t    1687 allocs/op",
+            "extra": "22086 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_qpack - ns/op",
+            "value": 108862,
+            "unit": "ns/op",
+            "extra": "22086 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_qpack - MB/s",
+            "value": 255.51,
+            "unit": "MB/s",
+            "extra": "22086 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_qpack - B/op",
+            "value": 94309,
+            "unit": "B/op",
+            "extra": "22086 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_qpack - allocs/op",
+            "value": 1687,
+            "unit": "allocs/op",
+            "extra": "22086 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_compression",
+            "value": 154877,
+            "unit": "ns/op\t  89.61 MB/s\t     13879 wire-B\t   60974 B/op\t       5 allocs/op",
+            "extra": "15561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_compression - ns/op",
+            "value": 154877,
+            "unit": "ns/op",
+            "extra": "15561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_compression - MB/s",
+            "value": 89.61,
+            "unit": "MB/s",
+            "extra": "15561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_compression - wire-B",
+            "value": 13879,
+            "unit": "wire-B",
+            "extra": "15561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_compression - B/op",
+            "value": 60974,
+            "unit": "B/op",
+            "extra": "15561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/encode/qdf_compression - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "15561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_compression",
+            "value": 158156,
+            "unit": "ns/op\t  87.76 MB/s\t  111933 B/op\t    1468 allocs/op",
+            "extra": "15304 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_compression - ns/op",
+            "value": 158156,
+            "unit": "ns/op",
+            "extra": "15304 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_compression - MB/s",
+            "value": 87.76,
+            "unit": "MB/s",
+            "extra": "15304 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_compression - B/op",
+            "value": 111933,
+            "unit": "B/op",
+            "extra": "15304 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_64/decode/qdf_compression - allocs/op",
+            "value": 1468,
+            "unit": "allocs/op",
+            "extra": "15304 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json",
+            "value": 2891819,
+            "unit": "ns/op\t 193.41 MB/s\t    559294 wire-B\t  745703 B/op\t   10050 allocs/op",
+            "extra": "834 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json - ns/op",
+            "value": 2891819,
+            "unit": "ns/op",
+            "extra": "834 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json - MB/s",
+            "value": 193.41,
+            "unit": "MB/s",
+            "extra": "834 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json - wire-B",
+            "value": 559294,
+            "unit": "wire-B",
+            "extra": "834 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json - B/op",
+            "value": 745703,
+            "unit": "B/op",
+            "extra": "834 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json - allocs/op",
+            "value": 10050,
+            "unit": "allocs/op",
+            "extra": "834 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json",
+            "value": 5893971,
+            "unit": "ns/op\t  94.89 MB/s\t 2098832 B/op\t   26717 allocs/op",
+            "extra": "410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json - ns/op",
+            "value": 5893971,
+            "unit": "ns/op",
+            "extra": "410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json - MB/s",
+            "value": 94.89,
+            "unit": "MB/s",
+            "extra": "410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json - B/op",
+            "value": 2098832,
+            "unit": "B/op",
+            "extra": "410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json - allocs/op",
+            "value": 26717,
+            "unit": "allocs/op",
+            "extra": "410 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2",
+            "value": 2576782,
+            "unit": "ns/op\t 217.05 MB/s\t    559294 wire-B\t  649774 B/op\t    5039 allocs/op",
+            "extra": "850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2 - ns/op",
+            "value": 2576782,
+            "unit": "ns/op",
+            "extra": "850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2 - MB/s",
+            "value": 217.05,
+            "unit": "MB/s",
+            "extra": "850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2 - wire-B",
+            "value": 559294,
+            "unit": "wire-B",
+            "extra": "850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2 - B/op",
+            "value": 649774,
+            "unit": "B/op",
+            "extra": "850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2 - allocs/op",
+            "value": 5039,
+            "unit": "allocs/op",
+            "extra": "850 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2",
+            "value": 5071195,
+            "unit": "ns/op\t 110.29 MB/s\t 2098660 B/op\t   26710 allocs/op",
+            "extra": "471 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2 - ns/op",
+            "value": 5071195,
+            "unit": "ns/op",
+            "extra": "471 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2 - MB/s",
+            "value": 110.29,
+            "unit": "MB/s",
+            "extra": "471 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2 - B/op",
+            "value": 2098660,
+            "unit": "B/op",
+            "extra": "471 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2 - allocs/op",
+            "value": 26710,
+            "unit": "allocs/op",
+            "extra": "471 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2-compat",
+            "value": 2892682,
+            "unit": "ns/op\t 193.35 MB/s\t    559294 wire-B\t  738117 B/op\t   10050 allocs/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2-compat - ns/op",
+            "value": 2892682,
+            "unit": "ns/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2-compat - MB/s",
+            "value": 193.35,
+            "unit": "MB/s",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2-compat - wire-B",
+            "value": 559294,
+            "unit": "wire-B",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2-compat - B/op",
+            "value": 738117,
+            "unit": "B/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/json-v2-compat - allocs/op",
+            "value": 10050,
+            "unit": "allocs/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2-compat",
+            "value": 5923398,
+            "unit": "ns/op\t  94.42 MB/s\t 2098834 B/op\t   26717 allocs/op",
+            "extra": "402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2-compat - ns/op",
+            "value": 5923398,
+            "unit": "ns/op",
+            "extra": "402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2-compat - MB/s",
+            "value": 94.42,
+            "unit": "MB/s",
+            "extra": "402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2-compat - B/op",
+            "value": 2098834,
+            "unit": "B/op",
+            "extra": "402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/json-v2-compat - allocs/op",
+            "value": 26717,
+            "unit": "allocs/op",
+            "extra": "402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/msgpack",
+            "value": 1784032,
+            "unit": "ns/op\t 240.13 MB/s\t    428404 wire-B\t 1153914 B/op\t    6076 allocs/op",
+            "extra": "1329 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/msgpack - ns/op",
+            "value": 1784032,
+            "unit": "ns/op",
+            "extra": "1329 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/msgpack - MB/s",
+            "value": 240.13,
+            "unit": "MB/s",
+            "extra": "1329 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/msgpack - wire-B",
+            "value": 428404,
+            "unit": "wire-B",
+            "extra": "1329 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/msgpack - B/op",
+            "value": 1153914,
+            "unit": "B/op",
+            "extra": "1329 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/msgpack - allocs/op",
+            "value": 6076,
+            "unit": "allocs/op",
+            "extra": "1329 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/msgpack",
+            "value": 3747816,
+            "unit": "ns/op\t 114.31 MB/s\t 1919708 B/op\t   34662 allocs/op",
+            "extra": "636 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/msgpack - ns/op",
+            "value": 3747816,
+            "unit": "ns/op",
+            "extra": "636 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/msgpack - MB/s",
+            "value": 114.31,
+            "unit": "MB/s",
+            "extra": "636 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/msgpack - B/op",
+            "value": 1919708,
+            "unit": "B/op",
+            "extra": "636 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/msgpack - allocs/op",
+            "value": 34662,
+            "unit": "allocs/op",
+            "extra": "636 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_speed",
+            "value": 744931,
+            "unit": "ns/op\t 585.98 MB/s\t    436517 wire-B\t  557195 B/op\t       3 allocs/op",
+            "extra": "3243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_speed - ns/op",
+            "value": 744931,
+            "unit": "ns/op",
+            "extra": "3243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_speed - MB/s",
+            "value": 585.98,
+            "unit": "MB/s",
+            "extra": "3243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_speed - wire-B",
+            "value": 436517,
+            "unit": "wire-B",
+            "extra": "3243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_speed - B/op",
+            "value": 557195,
+            "unit": "B/op",
+            "extra": "3243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_speed - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3243 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_speed",
+            "value": 2010612,
+            "unit": "ns/op\t 217.11 MB/s\t 1478587 B/op\t   26255 allocs/op",
+            "extra": "1170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_speed - ns/op",
+            "value": 2010612,
+            "unit": "ns/op",
+            "extra": "1170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_speed - MB/s",
+            "value": 217.11,
+            "unit": "MB/s",
+            "extra": "1170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_speed - B/op",
+            "value": 1478587,
+            "unit": "B/op",
+            "extra": "1170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_speed - allocs/op",
+            "value": 26255,
+            "unit": "allocs/op",
+            "extra": "1170 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_balanced",
+            "value": 978823,
+            "unit": "ns/op\t 249.46 MB/s\t    244175 wire-B\t  279650 B/op\t       4 allocs/op",
+            "extra": "2374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_balanced - ns/op",
+            "value": 978823,
+            "unit": "ns/op",
+            "extra": "2374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_balanced - MB/s",
+            "value": 249.46,
+            "unit": "MB/s",
+            "extra": "2374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_balanced - wire-B",
+            "value": 244175,
+            "unit": "wire-B",
+            "extra": "2374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_balanced - B/op",
+            "value": 279650,
+            "unit": "B/op",
+            "extra": "2374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_balanced - allocs/op",
+            "value": 4,
+            "unit": "allocs/op",
+            "extra": "2374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_balanced",
+            "value": 1959704,
+            "unit": "ns/op\t 124.60 MB/s\t 1446755 B/op\t   21283 allocs/op",
+            "extra": "1206 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_balanced - ns/op",
+            "value": 1959704,
+            "unit": "ns/op",
+            "extra": "1206 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_balanced - MB/s",
+            "value": 124.6,
+            "unit": "MB/s",
+            "extra": "1206 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_balanced - B/op",
+            "value": 1446755,
+            "unit": "B/op",
+            "extra": "1206 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_balanced - allocs/op",
+            "value": 21283,
+            "unit": "allocs/op",
+            "extra": "1206 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_qpack",
+            "value": 746093,
+            "unit": "ns/op\t 585.07 MB/s\t    436517 wire-B\t  557211 B/op\t       3 allocs/op",
+            "extra": "3177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_qpack - ns/op",
+            "value": 746093,
+            "unit": "ns/op",
+            "extra": "3177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_qpack - MB/s",
+            "value": 585.07,
+            "unit": "MB/s",
+            "extra": "3177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_qpack - wire-B",
+            "value": 436517,
+            "unit": "wire-B",
+            "extra": "3177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_qpack - B/op",
+            "value": 557211,
+            "unit": "B/op",
+            "extra": "3177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_qpack - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "3177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_qpack",
+            "value": 2047098,
+            "unit": "ns/op\t 213.24 MB/s\t 1478676 B/op\t   26255 allocs/op",
+            "extra": "1177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_qpack - ns/op",
+            "value": 2047098,
+            "unit": "ns/op",
+            "extra": "1177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_qpack - MB/s",
+            "value": 213.24,
+            "unit": "MB/s",
+            "extra": "1177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_qpack - B/op",
+            "value": 1478676,
+            "unit": "B/op",
+            "extra": "1177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_qpack - allocs/op",
+            "value": 26255,
+            "unit": "allocs/op",
+            "extra": "1177 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_compression",
+            "value": 2849874,
+            "unit": "ns/op\t  70.73 MB/s\t    201567 wire-B\t 1077795 B/op\t      13 allocs/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_compression - ns/op",
+            "value": 2849874,
+            "unit": "ns/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_compression - MB/s",
+            "value": 70.73,
+            "unit": "MB/s",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_compression - wire-B",
+            "value": 201567,
+            "unit": "wire-B",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_compression - B/op",
+            "value": 1077795,
+            "unit": "B/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/encode/qdf_compression - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "820 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_compression",
+            "value": 2650664,
+            "unit": "ns/op\t  76.04 MB/s\t 1707474 B/op\t   21289 allocs/op",
+            "extra": "904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_compression - ns/op",
+            "value": 2650664,
+            "unit": "ns/op",
+            "extra": "904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_compression - MB/s",
+            "value": 76.04,
+            "unit": "MB/s",
+            "extra": "904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_compression - B/op",
+            "value": 1707474,
+            "unit": "B/op",
+            "extra": "904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_1024/decode/qdf_compression - allocs/op",
+            "value": 21289,
+            "unit": "allocs/op",
+            "extra": "904 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_JSONText_1024/encode/jsontext",
+            "value": 2462343,
+            "unit": "ns/op\t 227.14 MB/s\t    559294 wire-B\t    2143 B/op\t       0 allocs/op",
+            "extra": "979 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_JSONText_1024/encode/jsontext - ns/op",
+            "value": 2462343,
+            "unit": "ns/op",
+            "extra": "979 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_JSONText_1024/encode/jsontext - MB/s",
+            "value": 227.14,
+            "unit": "MB/s",
+            "extra": "979 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_JSONText_1024/encode/jsontext - wire-B",
+            "value": 559294,
+            "unit": "wire-B",
+            "extra": "979 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_JSONText_1024/encode/jsontext - B/op",
+            "value": 2143,
+            "unit": "B/op",
+            "extra": "979 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRTB_JSONText_1024/encode/jsontext - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "979 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/full",
+            "value": 82202,
+            "unit": "ns/op\t 364.02 MB/s\t  172817 B/op\t      39 allocs/op",
+            "extra": "28954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/full - ns/op",
+            "value": 82202,
+            "unit": "ns/op",
+            "extra": "28954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/full - MB/s",
+            "value": 364.02,
+            "unit": "MB/s",
+            "extra": "28954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/full - B/op",
+            "value": 172817,
+            "unit": "B/op",
+            "extra": "28954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/full - allocs/op",
+            "value": 39,
+            "unit": "allocs/op",
+            "extra": "28954 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/subset",
+            "value": 14297,
+            "unit": "ns/op\t2092.89 MB/s\t   33291 B/op\t      27 allocs/op",
+            "extra": "165637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/subset - ns/op",
+            "value": 14297,
+            "unit": "ns/op",
+            "extra": "165637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/subset - MB/s",
+            "value": 2092.89,
+            "unit": "MB/s",
+            "extra": "165637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/subset - B/op",
+            "value": 33291,
+            "unit": "B/op",
+            "extra": "165637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSelect_FullVsSubset/subset - allocs/op",
+            "value": 27,
+            "unit": "allocs/op",
+            "extra": "165637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkVarDeltaDecode",
+            "value": 26814,
+            "unit": "ns/op\t   49295 B/op\t       6 allocs/op",
+            "extra": "88441 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkVarDeltaDecode - ns/op",
+            "value": 26814,
+            "unit": "ns/op",
+            "extra": "88441 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkVarDeltaDecode - B/op",
+            "value": 49295,
+            "unit": "B/op",
+            "extra": "88441 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkVarDeltaDecode - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "88441 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWidePredicateEval",
+            "value": 126454,
+            "unit": "ns/op\t  205955 B/op\t      61 allocs/op",
+            "extra": "19010 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWidePredicateEval - ns/op",
+            "value": 126454,
+            "unit": "ns/op",
+            "extra": "19010 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWidePredicateEval - B/op",
+            "value": 205955,
+            "unit": "B/op",
+            "extra": "19010 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWidePredicateEval - allocs/op",
+            "value": 61,
+            "unit": "allocs/op",
+            "extra": "19010 times\n4 procs"
           }
         ]
       }
