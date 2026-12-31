@@ -13,7 +13,9 @@
 name: pr-label
 
 on:
-  pull_request_target:
+  # Labels PRs from forks, which needs a write token; it reads only the PR
+  # title through the API and checks out nothing.
+  pull_request_target: # zizmor: ignore[dangerous-triggers]
     types: [opened, edited, reopened]
 
 # Least-privilege default; the label job elevates the writes it needs.

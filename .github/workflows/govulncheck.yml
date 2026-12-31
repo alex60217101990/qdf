@@ -39,6 +39,8 @@ jobs:
             working-directory: internal/codegen_test
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         with:

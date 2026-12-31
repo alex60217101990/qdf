@@ -31,6 +31,8 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         id: setup-go
@@ -145,6 +147,8 @@ jobs:
             working-directory: cmd/qdf-bench
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         with:
@@ -188,6 +192,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         id: setup-go
@@ -232,11 +238,11 @@ jobs:
           code=$?
           echo "$out"
           [ $code -eq 0 ] && exit 0
-          if echo "$out" | grep -q 'Failing input written to'; then
+          if grep -q 'Failing input written to' <<<"$out"; then
             echo "::error::FuzzDecoder_NeverPanics: reproducer written — real fuzz finding"
             exit 1
           fi
-          if echo "$out" | grep -q 'context deadline exceeded'; then
+          if grep -q 'context deadline exceeded' <<<"$out"; then
             echo "::warning::FuzzDecoder_NeverPanics: fuzztime-boundary flake (golang/go#51484), no reproducer written — tolerated"
             exit 0
           fi
@@ -258,11 +264,11 @@ jobs:
           code=$?
           echo "$out"
           [ $code -eq 0 ] && exit 0
-          if echo "$out" | grep -q 'Failing input written to'; then
+          if grep -q 'Failing input written to' <<<"$out"; then
             echo "::error::FuzzRoundTrip_StringSlice: reproducer written — real fuzz finding"
             exit 1
           fi
-          if echo "$out" | grep -q 'context deadline exceeded'; then
+          if grep -q 'context deadline exceeded' <<<"$out"; then
             echo "::warning::FuzzRoundTrip_StringSlice: fuzztime-boundary flake (golang/go#51484), no reproducer written — tolerated"
             exit 0
           fi
@@ -283,6 +289,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         with:
@@ -319,7 +327,8 @@ jobs:
         working-directory: bench
         run: |
           set -euo pipefail
-          export PATH="$HOME/.codegen-tools/bin:$(go env GOPATH)/bin:$PATH"
+          gopath="$(go env GOPATH)"
+          export PATH="$HOME/.codegen-tools/bin:$gopath/bin:$PATH"
           protoc --go_out=. --go_opt=paths=source_relative pb/bench.proto
           flatc --go --gen-onefile -o fbs fbs/bench.fbs
           sed -i.bak 's/^package[[:space:]]*$/package benchfbs/' fbs/bench_generated.go

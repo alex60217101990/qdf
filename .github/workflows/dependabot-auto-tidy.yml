@@ -22,7 +22,9 @@
 name: dependabot auto-tidy
 
 on:
-  pull_request_target:
+  # Needs the write token to push the tidy
+  # commit; it runs go mod tidy only, never the PR's code (see header).
+  pull_request_target: # zizmor: ignore[dangerous-triggers]
     paths:
       - "**/go.mod"
       - "**/go.sum"
@@ -43,7 +45,7 @@ jobs:
     permissions:
       contents: write
     if: >-
-      github.actor == 'dependabot[bot]' &&
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
       github.event.pull_request.head.repo.full_name == github.repository
     steps:
       - uses: actions/checkout@v7.0.1

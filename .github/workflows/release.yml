@@ -39,18 +39,23 @@ jobs:
       - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
-          cache: true
-          cache-dependency-path: go.sum
+          # No build cache in a workflow that publishes: a cache another
+          # workflow wrote could feed the release build (cache poisoning).
+          cache: false
 
       - name: Resolve and validate version
         id: ver
+        env:
+          # Through the environment, not ${{ }} in the script: a dispatch input
+          # spliced into shell text runs as code before the regex sees it.
+          INPUT_VERSION: ${{ inputs.version }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            VERSION="${{ inputs.version }}"
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            VERSION="$INPUT_VERSION"
           else
             VERSION="${GITHUB_REF_NAME}"
           fi
-          if ! printf '%s' "$VERSION" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$'; then
+          if ! grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$' <<<"$VERSION"; then
             echo "::error::'$VERSION' is not a vMAJOR.MINOR.PATCH[-prerelease] tag"
             exit 1
           fi
@@ -63,8 +68,9 @@ jobs:
 
       - name: Create and push tag (workflow_dispatch only)
         if: github.event_name == 'workflow_dispatch'
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
         run: |
-          VERSION="${{ steps.ver.outputs.version }}"
           if git ls-remote --exit-code --tags origin "refs/tags/$VERSION" >/dev/null 2>&1; then
             echo "::error::tag $VERSION already exists on origin"
             exit 1
@@ -76,17 +82,18 @@ jobs:
 
       - name: Create GitHub release
         env:
+          VERSION: ${{ steps.ver.outputs.version }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          VERSION="${{ steps.ver.outputs.version }}"
           gh release create "$VERSION" \
             --title "$VERSION" \
             --generate-notes \
             --verify-tag
 
       - name: Warm pkg.go.dev via the module proxy
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
         run: |
-          VERSION="${{ steps.ver.outputs.version }}"
           # Fetching the version through the public proxy triggers
           # indexing on pkg.go.dev. Best-effort: the proxy can lag a
           # few minutes behind the tag, so a miss here is not fatal.

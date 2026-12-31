@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7.1.0
         with:
@@ -50,13 +52,14 @@ jobs:
           # qdf_simd builds use the experimental simd package; harmless for the
           # other combos. run.sh builds one binary per tag combination.
           GOEXPERIMENT: simd
+          ITERS: ${{ inputs.iters }}
         run: |
           set -euo pipefail
           {
             echo "qdf-bench matrix — commit ${GITHUB_SHA} — $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             echo "go: $(go version)"
             echo
-            ./cmd/qdf-bench/run.sh -iters "${{ inputs.iters }}"
+            ./cmd/qdf-bench/run.sh -iters "$ITERS"
           } 2>&1 | tee qdf-bench-matrix.txt
 
       - name: Upload benchmark output
