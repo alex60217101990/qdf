@@ -73,7 +73,7 @@ func plane16Project(s []uint16) int {
 	// Sum -p*log2(p) over the sampled high bytes.
 	var bits float64
 	inv := 1 / float64(sampled)
-	for _, c := range hist {
+	for _, c := range &hist {
 		if c == 0 {
 			continue
 		}

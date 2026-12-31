@@ -106,9 +106,24 @@ linters:
     # panic.
     - gosec
 
-    # Modernisation, cheap and matched to this module's Go version.
+    # Modernisation, cheap and matched to this module's Go version. modernize
+    # runs as a diagnostic only: its -fix rewrites are not applied blindly,
+    # because some (slices.Backward over a value slice) change behaviour.
     - copyloopvar
     - intrange
+    - modernize
+    - exptostd      # x/exp helpers that the standard library now provides
+
+    # Logic that compiles and is still wrong.
+    - nilnesserr     # returns a nil error after checking a different, non-nil one
+    - predeclared    # a variable named new, len, copy... hides the builtin
+    - gochecksumtype # a type switch over a sealed interface that misses a case
+    - iface          # duplicate or never-satisfied interfaces
+    - dupword        # "the the" — in comments it is a typo, in strings a bug
+
+    # Allocation. This is a serialization library: a slice grown by append in a
+    # loop whose length was known up front is a measurable cost on every call.
+    - prealloc
 
   # Deliberately absent because they fail working code rather than broken code:
   #   wrapcheck, exhaustruct, varnamelen, wsl, nlreturn, lll, godox,
@@ -191,6 +206,14 @@ linters:
         - qpackCodec
         - reflect\.Kind
 
+    modernize:
+      disable:
+        # NumField/Field loops stay: the reflect Fields() iterator allocates a
+        # closure per call, and both such loops here sit on hot paths (the Diff
+        # fingerprint hash, the per-decode reuse gate) — measured, and noted at
+        # each site, after an earlier modernize pass reintroduced the allocation.
+        - stditerators
+
     gocritic:
       disable-all: true
       # The diagnostic tag is the bug-finding half: offBy1, dupArg, dupSubExpr,
@@ -198,6 +221,10 @@ linters:
       # filepathJoin, truncateCmp, argOrder, mapKey and about twenty more.
       enabled-tags:
         - diagnostic
+        # performance: hugeParam, rangeValCopy, rangeExprCopy, appendCombine,
+        # indexAlloc, preferStringWriter and the rest — copies and allocations
+        # the compiler does not remove.
+        - performance
       enabled-checks:
         - commentFormatting
         - paramTypeCombine
@@ -378,6 +405,26 @@ linters:
           - staticcheck
           - unparam
           - unused
+
+      # gocritic's copy-cost checks matter where code runs per call. The CLIs,
+      # the map-codec generator and the examples run once per invocation: a
+      # stat struct passed by value to a table printer costs nothing anyone can
+      # measure, and rewriting every call site to pointers buys only churn.
+      - path: (cmd/|internal/mapsgen/|examples/)
+        text: "(hugeParam|rangeValCopy):"
+        linters:
+          - gocritic
+
+      # Test data and output layouts that repeat a word on purpose: an
+      # "A A B B" token sequence, "hello hello" rANS input, a benchmark table
+      # with encode/decode columns, and the generator's "return nil, nil".
+      - path: (_test\.go|internal/mapsgen/main\.go)$
+        linters:
+          - dupword
+      - path: qdf\.go$
+        text: "Duplicate words \\(decode,encode\\) found"
+        linters:
+          - dupword
 
       # The codegen fixture module exists to be compiled and diffed, not read.
       - path: internal/codegen_test/

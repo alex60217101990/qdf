@@ -351,7 +351,7 @@ func reconstructE8(coords []int32, cosets []byte, pdim, dim, count int, delta fl
 }
 
 // Decode inverts the pipeline from the on-wire block.
-func (bl Block) Decode() [][]float64 {
+func (bl *Block) Decode() [][]float64 {
 	if bl.Count <= 0 || bl.Dim <= 0 {
 		return nil
 	}
