@@ -27,6 +27,34 @@ func TestFSSTDictImpliesPrerequisites(t *testing.T) {
 	}
 }
 
+// TrainFSSTDict is the [][]byte entry point and GUIDE.md documents it, yet no
+// test called it until deadcode reported it unreachable. It must learn the same
+// dictionary as the string form over the same samples: same wire, same decode.
+func TestTrainFSSTDictBytesMatchesStrings(t *testing.T) {
+	urls := genURLs(1000)
+	samples := make([][]byte, len(urls))
+	for i, u := range urls {
+		samples[i] = []byte(u)
+	}
+	rows := mkRows(urls)
+	fromBytes, err := TrainFSSTDict(samples).Marshal(rows, OptBalanced)
+	if err != nil {
+		t.Fatal(err)
+	}
+	fromStrings, err := TrainFSSTDictStrings(urls).Marshal(rows, OptBalanced)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if string(fromBytes) != string(fromStrings) {
+		t.Fatalf("TrainFSSTDict and TrainFSSTDictStrings disagree: %d vs %d bytes", len(fromBytes), len(fromStrings))
+	}
+	var back []fsstRow
+	if err := Unmarshal(fromBytes, &back); err != nil {
+		t.Fatal(err)
+	}
+	assertRowsEqual(t, "bytes-trained", rows, back)
+}
+
 func TestFSSTDictRoundTrip(t *testing.T) {
 	rows := mkRows(genURLs(1000))
 	d := TrainFSSTDictStrings(genURLs(1000))
