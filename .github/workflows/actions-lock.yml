@@ -1,0 +1,32 @@
+name: actions-lock
+
+# Fails when .github/workflows/actions.lock is out of sync with the workflows,
+# or when a locked commit is no longer reachable from the ref it was pinned to.
+# Regenerate with `gh actions-lock` after editing any workflow.
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/**"
+      - "**/action.yml"
+      - "**/action.yaml"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/**"
+      - "**/action.yml"
+      - "**/action.yaml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/gh-actions-lock@verify/v0.5.1
